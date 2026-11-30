@@ -1,0 +1,514 @@
+[
+  {
+    "title": "Mousse de 3 ingredientes",
+    "category": "doces",
+    "moment": "lanche",
+    "time": 15,
+    "emoji": "🍫",
+    "media": "media-berry",
+    "nutrients": [
+      "Proteínas",
+      "Cálcio",
+      "Compostos fenólicos",
+      "Gorduras boas"
+    ],
+    "steps": [
+      "Misture o iogurte com o leite em pó até ficar liso.",
+      "Derreta o chocolate, junte à mistura e mexa até homogeneizar.",
+      "Distribua em potes e leve à geladeira até firmar."
+    ],
+    "substitutions": "Troque o chocolate 70% por chocolate 85% para reduzir o açúcar.",
+    "source": "Mousse de 3 ingredientes — YouTube",
+    "source_url": "https://youtu.be/WLb1VqfkrKI"
+  },
+  {
+    "title": "Panqueca de banana e coco",
+    "category": "doces",
+    "moment": "café",
+    "time": 10,
+    "emoji": "🥞",
+    "media": "media-gold",
+    "nutrients": [
+      "Proteínas",
+      "Fibras",
+      "Potássio",
+      "Gorduras do coco"
+    ],
+    "steps": [
+      "Amasse a banana e misture com coco ralado e ovos.",
+      "Cozinhe porções em frigideira untada, virando para dourar.",
+      "Sirva pura ou com mel opcional."
+    ],
+    "substitutions": "Troque o coco por farelo de aveia para aumentar as fibras.",
+    "source": "Panqueca sem pão — YouTube",
+    "source_url": "https://www.youtube.com/watch?v=Yv3vONoyNRo&list=PL-ktTVxBNcQZYBDGDXtx-5MRUoXR6NI5I"
+  },
+  {
+    "title": "Balinhas de goma de chia",
+    "category": "doces",
+    "moment": "lanche",
+    "time": 30,
+    "emoji": "🍬",
+    "media": "media-berry",
+    "nutrients": [
+      "Fibras da chia",
+      "Proteínas",
+      "Antioxidantes",
+      "Gengibre e canela"
+    ],
+    "steps": [
+      "Hidrate a chia no café e prepare uma infusão de gengibre, canela e chá verde.",
+      "Dissolva a gelatina no chá quente e misture a chia.",
+      "Distribua em formas e leve à geladeira até firmar."
+    ],
+    "substitutions": "Troque o café por café descafeinado para reduzir a cafeína.",
+    "source": "Balinhas funcionais — YouTube",
+    "source_url": "https://www.youtube.com/watch?v=Ejd_WA99xRY"
+  },
+  {
+    "title": "Doce de leite vegano",
+    "category": "doces",
+    "moment": "lanche",
+    "time": 15,
+    "emoji": "🍯",
+    "media": "media-sand",
+    "nutrients": [
+      "Fibras da aveia",
+      "Gorduras do coco",
+      "Energia",
+      "Sem leite animal"
+    ],
+    "steps": [
+      "Bata água e aveia até ficar liso e transfira para a panela sem coar.",
+      "Com o fogo desligado, misture leite de coco, açúcar e baunilha.",
+      "Cozinhe mexendo até engrossar e atingir ponto de fita."
+    ],
+    "substitutions": "Troque o açúcar de coco por demerara ou mascavo.",
+    "source": "Doce de leite vegano — YouTube",
+    "source_url": "https://www.youtube.com/watch?v=bf0Jh0U9trE"
+  },
+  {
+    "title": "Mingau de aveia com banana",
+    "category": "doces",
+    "moment": "café",
+    "time": 10,
+    "emoji": "🥣",
+    "media": "media-sand",
+    "nutrients": [
+      "Aveia",
+      "Fibras",
+      "Banana",
+      "Energia estável"
+    ],
+    "steps": [
+      "Cozinhe a aveia até formar um mingau cremoso.",
+      "Junte a banana e misture ou finalize em rodelas.",
+      "Sirva quente."
+    ],
+    "substitutions": "Troque parte da banana por maçã picada e canela.",
+    "source": "Receitas fit — Receiteria",
+    "source_url": "https://www.receiteria.com.br/receitas-fit/"
+  },
+  {
+    "title": "Panqueca fit de whey e cacau",
+    "category": "doces",
+    "moment": "café",
+    "time": 15,
+    "emoji": "🥞",
+    "media": "media-berry",
+    "nutrients": [
+      "Proteínas",
+      "Cacau",
+      "Whey protein",
+      "Energia"
+    ],
+    "steps": [
+      "Misture os ingredientes até obter uma massa.",
+      "Cozinhe porções em frigideira até firmarem.",
+      "Sirva no café da manhã."
+    ],
+    "substitutions": "Use proteína vegetal sabor chocolate no lugar do whey.",
+    "source": "Receitas fit — Receiteria",
+    "source_url": "https://www.receiteria.com.br/receitas-fit/"
+  },
+  {
+    "title": "Panqueca fit de banana e ovo",
+    "category": "doces",
+    "moment": "café",
+    "time": 10,
+    "emoji": "🍌",
+    "media": "media-gold",
+    "nutrients": [
+      "Proteínas",
+      "Potássio",
+      "Fibras",
+      "Vitaminas"
+    ],
+    "steps": [
+      "Bata os ovos e a banana no liquidificador ou mixer.",
+      "Despeje em frigideira antiaderente em fogo baixo.",
+      "Doure os dois lados e sirva."
+    ],
+    "substitutions": "Use frigideira antiaderente sem óleo ou unte com óleo de coco.",
+    "source": "Receitas fit — G Suplementos",
+    "source_url": "https://blog.gsuplementos.com.br/receitas-fit/"
+  },
+  {
+    "title": "Brownie de whey com banana e cacau",
+    "category": "doces",
+    "moment": "lanche",
+    "time": 35,
+    "emoji": "🍫",
+    "media": "media-berry",
+    "nutrients": [
+      "Proteínas",
+      "Fibras",
+      "Banana",
+      "Gorduras boas"
+    ],
+    "steps": [
+      "Misture banana, ovos, whey, farinha de coco, óleo de coco e sal.",
+      "Asse a 180 °C por 20 a 25 minutos.",
+      "Finalize com cobertura de whey, cacau e leite vegetal."
+    ],
+    "substitutions": "Use leite de amêndoas no lugar do leite de coco na cobertura.",
+    "source": "Brownie proteico — G Suplementos",
+    "source_url": "https://blog.gsuplementos.com.br/receitas-fit/"
+  },
+  {
+    "title": "Massa de chia com queijo e tomate",
+    "category": "salgadas",
+    "moment": "café",
+    "time": 15,
+    "emoji": "🌯",
+    "media": "media-sage",
+    "nutrients": [
+      "Fibras",
+      "Ômega-3 vegetal",
+      "Saciedade",
+      "Cálcio"
+    ],
+    "steps": [
+      "Hidrate a chia com água até formar um gel.",
+      "Espalhe uma porção fina em frigideira e cozinhe até firmar.",
+      "Recheie com queijo e tomate e aqueça novamente."
+    ],
+    "substitutions": "Troque o queijo por frango desfiado ou patê caseiro.",
+    "source": "Substituto do pão com chia — YouTube",
+    "source_url": "https://www.youtube.com/watch?v=-TldeWRoyyo"
+  },
+  {
+    "title": "Caldo de grão-de-bico com ovos",
+    "category": "salgadas",
+    "moment": "almoço/jantar",
+    "time": 35,
+    "emoji": "🍲",
+    "media": "media-sand",
+    "nutrients": [
+      "Proteínas",
+      "Fibras",
+      "Vegetais",
+      "Cúrcuma"
+    ],
+    "steps": [
+      "Refogue cebola, alho, tomate, cenoura e brócolis com temperos.",
+      "Cubra com água, cozinhe e misture o grão-de-bico amassado.",
+      "Adicione ovos batidos em fio e finalize com cebolinha."
+    ],
+    "substitutions": "Troque o brócolis por couve-flor.",
+    "source": "Caldo de grão-de-bico — YouTube",
+    "source_url": "https://www.youtube.com/watch?v=khGfKZGHgbI"
+  },
+  {
+    "title": "Torta salgada de sardinha e legumes",
+    "category": "salgadas",
+    "moment": "almoço/jantar",
+    "time": 25,
+    "emoji": "🥧",
+    "media": "media-gold",
+    "nutrients": [
+      "Proteínas",
+      "Cálcio",
+      "Fibras",
+      "Gorduras insaturadas"
+    ],
+    "steps": [
+      "Misture ovos, iogurte, azeite, temperos e farinha; incorpore o fermento.",
+      "Misture sardinha, tomate, pimentão, cebola, azeitonas e milho.",
+      "Monte massa e recheio e asse por 25 minutos."
+    ],
+    "substitutions": "Troque a farinha de grão-de-bico por farinha de aveia.",
+    "source": "Torta proteica de sardinha — YouTube",
+    "source_url": "https://www.youtube.com/watch?v=OeUBTzxz7XE"
+  },
+  {
+    "title": "Pizza low carb de couve-flor",
+    "category": "salgadas",
+    "moment": "almoço/jantar",
+    "time": 35,
+    "emoji": "🍕",
+    "media": "media-sage",
+    "nutrients": [
+      "Couve-flor",
+      "Fibras",
+      "Baixo carboidrato",
+      "Proteínas do recheio"
+    ],
+    "steps": [
+      "Prepare a base de couve-flor e leve ao forno para firmar.",
+      "Cubra com o recheio escolhido.",
+      "Asse novamente até dourar."
+    ],
+    "substitutions": "Varie o recheio por frango, palmito ou presunto e queijo.",
+    "source": "Receitas fit — Receiteria",
+    "source_url": "https://www.receiteria.com.br/receitas-fit/"
+  },
+  {
+    "title": "Peixe na airfryer com limão",
+    "category": "salgadas",
+    "moment": "almoço/jantar",
+    "time": 30,
+    "emoji": "🐟",
+    "media": "media-sage",
+    "nutrients": [
+      "Proteínas",
+      "Peixe",
+      "Limão",
+      "Pouca gordura"
+    ],
+    "steps": [
+      "Tempere o peixe e coloque-o na airfryer.",
+      "Asse até cozinhar e dourar.",
+      "Finalize com limão ao servir."
+    ],
+    "substitutions": "Use ervas secas e limão no lugar de temperos prontos.",
+    "source": "Receitas fit — Receiteria",
+    "source_url": "https://www.receiteria.com.br/receitas-fit/"
+  },
+  {
+    "title": "Omelete rápido",
+    "category": "salgadas",
+    "moment": "café",
+    "time": 4,
+    "emoji": "🍳",
+    "media": "media-gold",
+    "nutrients": [
+      "Proteínas",
+      "Gorduras naturais",
+      "Saciedade",
+      "Baixo carboidrato"
+    ],
+    "steps": [
+      "Bata os ovos e tempere.",
+      "Cozinhe em frigideira até firmar.",
+      "Dobre e sirva imediatamente."
+    ],
+    "substitutions": "Troque parte dos ovos por claras para variar a textura.",
+    "source": "25 receitas fitness — TudoGostoso",
+    "source_url": "https://www.tudogostoso.com.br/noticias/receitas-fitness-a5188.htm"
+  },
+  {
+    "title": "Salada de quinoa com vegetais",
+    "category": "salgadas",
+    "moment": "almoço/jantar",
+    "time": 20,
+    "emoji": "🥗",
+    "media": "media-sage",
+    "nutrients": [
+      "Proteínas vegetais",
+      "Fibras",
+      "Gorduras boas",
+      "Micronutrientes"
+    ],
+    "steps": [
+      "Cozinhe a quinoa e deixe esfriar.",
+      "Misture com cebola, cogumelos, cenoura, azeitona, tomate e salsinha.",
+      "Tempere e sirva."
+    ],
+    "substitutions": "Troque o shitake por champignon fresco.",
+    "source": "25 receitas fitness — TudoGostoso",
+    "source_url": "https://www.tudogostoso.com.br/noticias/receitas-fitness-a5188.htm"
+  },
+  {
+    "title": "Salada de atum com feijão-fradinho",
+    "category": "salgadas",
+    "moment": "almoço/jantar",
+    "time": 15,
+    "emoji": "🐟",
+    "media": "media-berry",
+    "nutrients": [
+      "Proteínas",
+      "Fibras",
+      "Carboidrato complexo",
+      "Vitaminas"
+    ],
+    "steps": [
+      "Misture o atum e o feijão-fradinho.",
+      "Junte cebola roxa, tomate e milho.",
+      "Tempere e sirva fria."
+    ],
+    "substitutions": "Troque o atum em óleo por atum em água, bem escorrido.",
+    "source": "25 receitas fitness — TudoGostoso",
+    "source_url": "https://www.tudogostoso.com.br/noticias/receitas-fitness-a5188.htm"
+  },
+  {
+    "id": "salada-crocante",
+    "category": "salgadas",
+    "title": "Bowl crocante de grão-de-bico",
+    "moment": "almoço/jantar",
+    "time": 12,
+    "emoji": "🥗",
+    "media": "media-sage",
+    "nutrients": [
+      "Fibras prebióticas",
+      "Magnésio",
+      "Proteínas magras"
+    ],
+    "steps": [
+      "Doure o grão-de-bico com azeite e páprica por 8 min.",
+      "Junte folhas, pepino e tomate em uma tigela.",
+      "Finalize com limão, tahine e sementes."
+    ],
+    "substitutions": "Sem tahine? Use iogurte natural com limão. Sem grão-de-bico? Feijão-branco funciona super bem."
+  },
+  {
+    "id": "tosta-abacate",
+    "category": "salgadas",
+    "title": "Tosta verde de abacate",
+    "moment": "café",
+    "time": 7,
+    "emoji": "🥑",
+    "media": "media-sage",
+    "nutrients": [
+      "Gorduras boas",
+      "Fibras",
+      "Magnésio"
+    ],
+    "steps": [
+      "Amasse o abacate com limão e uma pitada de sal.",
+      "Espalhe sobre o pão integral tostado.",
+      "Cubra com ovo, sementes e pimenta."
+    ],
+    "substitutions": "Troque o abacate por homus ou ricota temperada. A semente de abóbora pode virar gergelim."
+  },
+  {
+    "id": "omelete",
+    "category": "salgadas",
+    "title": "Omelete de verdes em 10 min",
+    "moment": "pré/pós-treino",
+    "time": 10,
+    "emoji": "🍳",
+    "media": "media-gold",
+    "nutrients": [
+      "Proteínas magras",
+      "Ferro",
+      "Colina"
+    ],
+    "steps": [
+      "Bata os ovos e misture folhas picadas.",
+      "Cozinhe em frigideira antiaderente até firmar.",
+      "Sirva com tomate e uma fatia de pão integral."
+    ],
+    "substitutions": "Sem espinafre? Couve, rúcula ou brócolis picadinho entram no lugar sem complicar."
+  },
+  {
+    "id": "cuscuz",
+    "category": "salgadas",
+    "title": "Cuscuz de panela com sardinha",
+    "moment": "almoço/jantar",
+    "time": 18,
+    "emoji": "🍲",
+    "media": "media-sand",
+    "nutrients": [
+      "Ômega-3",
+      "Proteínas magras",
+      "Fibras"
+    ],
+    "steps": [
+      "Hidrate o cuscuz com água quente e uma pitada de sal.",
+      "Misture sardinha, milho, tomate e cheiro-verde.",
+      "Deixe descansar 5 min e solte com garfo."
+    ],
+    "substitutions": "Atum ou ovos cozidos substituem a sardinha. No lugar do milho, use ervilha ou cenoura."
+  },
+  {
+    "id": "overnight",
+    "category": "doces",
+    "title": "Overnight de cacau & chia",
+    "moment": "café",
+    "time": 5,
+    "emoji": "🍫",
+    "media": "media-berry",
+    "nutrients": [
+      "Fibras prebióticas",
+      "Magnésio",
+      "Proteínas"
+    ],
+    "steps": [
+      "Misture aveia, chia, leite e cacau num pote.",
+      "Leve à geladeira por pelo menos 30 min (ou de um dia para o outro).",
+      "Finalize com banana e pasta de amendoim."
+    ],
+    "substitutions": "Não tem chia? Use linhaça ou semente de girassol. Leite pode ser iogurte diluído."
+  },
+  {
+    "id": "iogurte",
+    "category": "doces",
+    "title": "Iogurte com frutas & crocância",
+    "moment": "lanche",
+    "time": 4,
+    "emoji": "🍓",
+    "media": "media-berry",
+    "nutrients": [
+      "Antioxidantes",
+      "Proteínas",
+      "Gorduras boas"
+    ],
+    "steps": [
+      "Coloque iogurte natural em uma tigela.",
+      "Adicione frutas da estação e aveia.",
+      "Finalize com castanhas picadas e canela."
+    ],
+    "substitutions": "Use banana congelada se não tiver frutas frescas. Castanhas podem virar sementes de abóbora."
+  },
+  {
+    "id": "banana",
+    "category": "doces",
+    "title": "Banana quente com tahine",
+    "moment": "pré/pós-treino",
+    "time": 8,
+    "emoji": "🍌",
+    "media": "media-gold",
+    "nutrients": [
+      "Magnésio",
+      "Fibras",
+      "Energia estável"
+    ],
+    "steps": [
+      "Corte a banana ao meio e aqueça na frigideira.",
+      "Regue com tahine e polvilhe canela.",
+      "Acrescente cacau nibs ou aveia para crocância."
+    ],
+    "substitutions": "Tahine pode ser pasta de amendoim ou de castanha. Cacau nibs podem virar coco sem açúcar."
+  },
+  {
+    "id": "mousse",
+    "category": "doces",
+    "title": "Mousse rápida de abacate",
+    "moment": "lanche",
+    "time": 6,
+    "emoji": "🥑",
+    "media": "media-sage",
+    "nutrients": [
+      "Gorduras boas",
+      "Fibras",
+      "Antioxidantes"
+    ],
+    "steps": [
+      "Bata abacate, cacau e banana madura.",
+      "Ajuste a textura com um gole de leite.",
+      "Finalize com coco ralado e sirva gelado."
+    ],
+    "substitutions": "Sem abacate? Use iogurte grego e banana congelada para manter a cremosidade."
+  }
+]
