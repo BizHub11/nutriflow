@@ -23,6 +23,8 @@ TEXTOS_MODELO = (
     "Ficha técnica incorporada",
 )
 ORIGENS_PREPARO = {"fonte", "nutriflow"}
+LISTAS_DE_TEXTO = ("ingredientes", "passos", "nutrientes", "resumo", "utensilios")
+TEXTOS = ("rendimento", "calor", "antesDeComecar", "substituicoes")
 LIMITE_CALOR = 160
 FOTOS_PADRAO = ("fotos/_padrao-salgadas.webp", "fotos/_padrao-doces.webp")
 ID_VALIDO = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -49,8 +51,19 @@ def validar_receita(r, pasta_site):
 
     if not isinstance(r.get("id"), str) or not ID_VALIDO.match(r["id"]):
         erro("id deve ter só letras minúsculas, números e hífens")
-    if not (r.get("titulo") or "").strip():
+    if not isinstance(r.get("titulo"), str) or not r["titulo"].strip():
         erro("sem título")
+    for campo in LISTAS_DE_TEXTO:
+        valor = r.get(campo)
+        if not isinstance(valor, list) or not all(isinstance(i, str) and i.strip() for i in valor):
+            erro(f"{campo} deve ser lista de textos")
+    for campo in TEXTOS:
+        if not isinstance(r.get(campo, ""), str):
+            erro(f"{campo} deve ser texto")
+    if r.get("dica") is not None and not isinstance(r["dica"], str):
+        erro("dica deve ser texto ou null")
+    if _e_numero(r.get("tempoTotal")) and r["tempoTotal"] <= 0:
+        erro("tempoTotal deve ser maior que zero")
     if r.get("categoria") not in CATEGORIAS:
         erro(f"categoria inválida ({r.get('categoria')!r})")
     if r.get("momento") not in MOMENTOS:
@@ -66,7 +79,7 @@ def validar_receita(r, pasta_site):
         erro("sem ingredientes")
     if not r.get("passos"):
         erro("sem passos")
-    if not 1 <= len(r.get("resumo") or []) <= 3:
+    if isinstance(r.get("resumo"), list) and not 1 <= len(r["resumo"]) <= 3:
         erro("resumo deve ter de 1 a 3 passos")
     if not r.get("nutrientes"):
         erro("sem nutrientes")
@@ -74,7 +87,7 @@ def validar_receita(r, pasta_site):
         if any(modelo in texto for modelo in TEXTOS_MODELO):
             erro(f"texto-modelo: {texto[:60]!r}")
             break
-    if len(r.get("calor") or "") > LIMITE_CALOR:
+    if isinstance(r.get("calor"), str) and len(r["calor"]) > LIMITE_CALOR:
         erro("calor longo demais (texto colado?)")
     if r.get("origemPreparo", "fonte") not in ORIGENS_PREPARO:
         erro("origemPreparo inválida")

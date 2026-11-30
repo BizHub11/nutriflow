@@ -29,7 +29,12 @@ export function filtrar(receitas, { categoria, tempo, momento, busca }) {
 
 export function lerRota(hash) {
   const achado = /^#receita\/(.+)$/.exec(hash || '');
-  return achado ? { tela: 'receita', id: decodeURIComponent(achado[1]) } : { tela: 'lista' };
+  if (!achado) return { tela: 'lista' };
+  try {
+    return { tela: 'receita', id: decodeURIComponent(achado[1]) };
+  } catch {
+    return { tela: 'receita', id: achado[1] }; // link truncado: vira "Receita não encontrada"
+  }
 }
 
 const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
@@ -45,6 +50,7 @@ const NOTA_PREPARO_NUTRIFLOW = 'Preparo elaborado pelo NutriFlow a partir dos in
 
 export function montarSecoes(r) {
   const secoes = [
+    ['Em resumo', 'passos', r.resumo, temLista],
     ['Ingredientes', 'lista', r.ingredientes, temLista],
     ['Utensílios', 'lista', r.utensilios, temLista],
     ['Antes de começar', 'texto', r.antesDeComecar, temTexto],

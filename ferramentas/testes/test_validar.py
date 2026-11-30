@@ -94,6 +94,26 @@ class TestValidar(unittest.TestCase):
     def test_origem_do_preparo_invalida(self):
         self.assertErro(self.erros_com(origemPreparo="outro"), "origemPreparo inválida")
 
+    def test_listas_precisam_ser_listas_de_texto(self):
+        for campo in ("ingredientes", "passos", "nutrientes", "resumo", "utensilios"):
+            with self.subTest(campo=campo):
+                self.assertErro(self.erros_com(**{campo: "texto solto"}), f"{campo} deve ser lista de textos")
+                self.assertErro(self.erros_com(**{campo: ["ok", 3]}), f"{campo} deve ser lista de textos")
+
+    def test_textos_precisam_ser_texto(self):
+        for campo in ("rendimento", "calor", "antesDeComecar", "substituicoes"):
+            with self.subTest(campo=campo):
+                self.assertErro(self.erros_com(**{campo: 5}), f"{campo} deve ser texto")
+
+    def test_titulo_que_nao_e_texto_nao_quebra(self):
+        self.assertErro(self.erros_com(titulo=42), "sem título")
+
+    def test_dica_texto_ou_nulo(self):
+        self.assertErro(self.erros_com(dica=["x"]), "dica deve ser texto ou null")
+
+    def test_tempo_total_positivo(self):
+        self.assertErro(self.erros_com(tempoTotal=-5), "tempoTotal deve ser maior que zero")
+
     def test_url_da_fonte_invalida(self):
         self.assertErro(self.erros_com(fonte={"nome": "X", "url": "javascript:alert(1)"}),
                         "url da fonte inválida")

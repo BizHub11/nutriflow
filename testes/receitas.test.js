@@ -57,6 +57,15 @@ test('lerRota manda endereços vazios, antigos ou incompletos para a lista', () 
   }
 });
 
+test('lerRota não quebra com link truncado', () => {
+  assert.deepEqual(lerRota('#receita/%E0%A4%A'), { tela: 'receita', id: '%E0%A4%A' });
+});
+
+test('montarSecoes abre com o resumo da receita', () => {
+  const secoes = montarSecoes({ resumo: ['Bata.', 'Asse.'], ingredientes: ['2 ovos'], passos: ['Bata tudo.'] });
+  assert.deepEqual(secoes[0], { titulo: 'Em resumo', tipo: 'passos', conteudo: ['Bata.', 'Asse.'] });
+});
+
 test('escaparHtml neutraliza HTML', () => {
   assert.equal(escaparHtml('<b>"A&B"</b>'), '&lt;b&gt;&quot;A&amp;B&quot;&lt;/b&gt;');
   assert.equal(escaparHtml(null), '');

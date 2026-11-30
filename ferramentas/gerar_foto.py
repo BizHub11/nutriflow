@@ -11,6 +11,7 @@ As chaves vêm do .env na raiz do projeto (CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API
 import argparse
 import base64
 import json
+import shlex
 import ssl
 import subprocess
 import urllib.error
@@ -39,6 +40,17 @@ def ler_env(raiz=RAIZ):
             chave, valor = linha.split("=", 1)
             env[chave.strip()] = valor.strip().strip('"').strip("'")
     return env
+
+
+CHAVES_CLOUDFLARE = ("CLOUDFLARE_ACCOUNT_ID", "CLOUDFLARE_API_TOKEN")
+
+
+def exportacoes(env):
+    """Linhas `export CHAVE=valor` seguras para o shell (usado pelo publicar.sh; nunca executa o .env)."""
+    faltando = [c for c in CHAVES_CLOUDFLARE if not env.get(c)]
+    if faltando:
+        raise SystemExit(f"Falta {', '.join(faltando)} no .env da raiz do projeto.")
+    return "\n".join(f"export {c}={shlex.quote(env[c])}" for c in CHAVES_CLOUDFLARE)
 
 
 def ler_estilo():
@@ -125,8 +137,11 @@ def main():
     f = sub.add_parser("finalizar")
     f.add_argument("arquivo")
     f.add_argument("id")
+    sub.add_parser("exportar-env")
     args = p.parse_args()
-    if args.comando == "gerar":
+    if args.comando == "exportar-env":
+        print(exportacoes(ler_env()))
+    elif args.comando == "gerar":
         gerar_opcoes(args.id, args.descricao, args.n)
     else:
         finalizar(Path(args.arquivo), args.id)

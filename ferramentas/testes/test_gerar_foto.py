@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from ferramentas.gerar_foto import achar_imagem_base64, ler_env, ler_estilo, montar_prompt
+from ferramentas.gerar_foto import achar_imagem_base64, exportacoes, ler_env, ler_estilo, montar_prompt
 
 
 class TestGerarFoto(unittest.TestCase):
@@ -14,6 +14,17 @@ class TestGerarFoto(unittest.TestCase):
     def test_ler_env_sem_arquivo(self):
         with tempfile.TemporaryDirectory() as pasta:
             self.assertEqual(ler_env(Path(pasta)), {})
+
+    def test_exportacoes_seguras_para_o_shell(self):
+        env = {"CLOUDFLARE_ACCOUNT_ID": "abc", "CLOUDFLARE_API_TOKEN": "t$ok'en; rm -rf x", "OUTRA": "y"}
+        linhas = exportacoes(env).splitlines()
+        self.assertEqual(linhas[0], "export CLOUDFLARE_ACCOUNT_ID=abc")
+        self.assertEqual(linhas[1], "export CLOUDFLARE_API_TOKEN='t$ok'\"'\"'en; rm -rf x'")
+        self.assertEqual(len(linhas), 2)
+
+    def test_exportacoes_sem_chave_falha(self):
+        with self.assertRaises(SystemExit):
+            exportacoes({"CLOUDFLARE_ACCOUNT_ID": "abc"})
 
     def test_montar_prompt(self):
         prompt = montar_prompt("A bowl.", "Food photography.")
