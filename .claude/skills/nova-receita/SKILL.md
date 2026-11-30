@@ -57,4 +57,4 @@ git add site/
 git commit -m "Receita: <título>"
 ferramentas/publicar.sh
 ```
-Diga ao dono o link da receita: `https://<projeto>.pages.dev/#receita/<id>`.
+Diga ao dono o link da receita: `https://nutriflow-c0x.pages.dev/#receita/<id>`.

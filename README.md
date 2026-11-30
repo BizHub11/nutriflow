@@ -1,7 +1,7 @@
 # NutriFlow
 
 Receitas saudáveis e fitness, rápidas e fáceis, sempre à mão. App estático (HTML, CSS e JavaScript puro),
-publicado no Cloudflare Pages.
+publicado no Cloudflare Pages: https://nutriflow-c0x.pages.dev
 
 ## Pastas
 - `site/` — o app publicado. As receitas ficam em `site/dados/receitas.json` e as fotos em `site/fotos/`.
