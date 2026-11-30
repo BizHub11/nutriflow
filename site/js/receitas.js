@@ -41,6 +41,8 @@ export function escaparHtml(valor) {
 const temTexto = (v) => typeof v === 'string' && v.trim() !== '';
 const temLista = (v) => Array.isArray(v) && v.length > 0;
 
+const NOTA_PREPARO_NUTRIFLOW = 'Preparo elaborado pelo NutriFlow a partir dos ingredientes.';
+
 export function montarSecoes(r) {
   const secoes = [
     ['Ingredientes', 'lista', r.ingredientes, temLista],
@@ -53,5 +55,9 @@ export function montarSecoes(r) {
   ];
   return secoes
     .filter(([, , conteudo, tem]) => tem(conteudo))
-    .map(([titulo, tipo, conteudo]) => ({ titulo, tipo, conteudo }));
+    .map(([titulo, tipo, conteudo]) => {
+      const secao = { titulo, tipo, conteudo };
+      if (titulo === 'Modo de preparo' && r.origemPreparo === 'nutriflow') secao.nota = NOTA_PREPARO_NUTRIFLOW;
+      return secao;
+    });
 }

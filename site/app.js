@@ -30,12 +30,13 @@ function renderizarLista() {
   $('#vazio').hidden = achadas.length !== 0;
 }
 
-function secaoHtml({ titulo, tipo, conteudo }) {
+function secaoHtml({ titulo, tipo, conteudo, nota }) {
   let corpo;
   if (tipo === 'lista') corpo = `<ul>${conteudo.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
   else if (tipo === 'passos') corpo = `<ol class="passos">${conteudo.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>`;
   else corpo = `<p>${esc(conteudo)}</p>`;
-  return `<section class="secao"><h2>${esc(titulo)}</h2>${corpo}</section>`;
+  const aviso = nota ? `<p class="nota-secao">${esc(nota)}</p>` : '';
+  return `<section class="secao"><h2>${esc(titulo)}</h2>${corpo}${aviso}</section>`;
 }
 
 function renderizarReceita(r) {

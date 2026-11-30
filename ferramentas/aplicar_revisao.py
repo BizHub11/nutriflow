@@ -1,14 +1,15 @@
 """Aplica uma revisão editorial (nutrientes e resumo) ao receitas.json.
 
 Uso: python3 -m ferramentas.aplicar_revisao rascunhos/revisao-<lote>.json
-O arquivo de revisão é {"<id>": {"nutrientes": [...], "resumo": [...]}, ...}.
+O arquivo de revisão é {"<id>": {"nutrientes": [...], "resumo": [...], ...}, ...}.
+Só os campos de CAMPOS são trocados; ingredientes, título, tempos e fotos nunca mudam aqui.
 """
 import json
 import sys
 from pathlib import Path
 
 ARQUIVO = Path(__file__).resolve().parent.parent / "site" / "dados" / "receitas.json"
-CAMPOS = ("nutrientes", "resumo")
+CAMPOS = ("nutrientes", "resumo", "passos", "antesDeComecar", "substituicoes", "calor", "dica", "origemPreparo")
 
 
 def aplicar(receitas, revisao):

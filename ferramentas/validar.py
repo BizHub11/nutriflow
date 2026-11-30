@@ -16,7 +16,14 @@ TEXTOS_MODELO = (
     "Variedade no prato",
     "Separe os ingredientes e deixe",
     "Adapte os ingredientes conforme sua rotina",
+    "Organize e pese os ingredientes",
+    "Execute o preparo usando os utensílios",
+    "Finalize e sirva após o tempo informado",
+    "Separe os ingredientes e organize os utensílios",
+    "Ficha técnica incorporada",
 )
+ORIGENS_PREPARO = {"fonte", "nutriflow"}
+LIMITE_CALOR = 160
 FOTOS_PADRAO = ("fotos/_padrao-salgadas.webp", "fotos/_padrao-doces.webp")
 ID_VALIDO = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
@@ -28,7 +35,7 @@ def _e_numero(valor):
 def _textos(receita):
     for campo in ("nutrientes", "resumo", "passos"):
         yield from (t for t in receita.get(campo) or [] if isinstance(t, str))
-    for campo in ("substituicoes", "antesDeComecar"):
+    for campo in ("substituicoes", "antesDeComecar", "dica"):
         if isinstance(receita.get(campo), str):
             yield receita[campo]
 
@@ -67,6 +74,10 @@ def validar_receita(r, pasta_site):
         if any(modelo in texto for modelo in TEXTOS_MODELO):
             erro(f"texto-modelo: {texto[:60]!r}")
             break
+    if len(r.get("calor") or "") > LIMITE_CALOR:
+        erro("calor longo demais (texto colado?)")
+    if r.get("origemPreparo", "fonte") not in ORIGENS_PREPARO:
+        erro("origemPreparo inválida")
     fonte = r.get("fonte")
     if fonte is not None:
         url = fonte.get("url") if isinstance(fonte, dict) else None

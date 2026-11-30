@@ -81,6 +81,19 @@ class TestValidar(unittest.TestCase):
     def test_texto_modelo(self):
         self.assertErro(self.erros_com(nutrientes=["Ingredientes da receita"]), "texto-modelo")
 
+    def test_passos_modelo(self):
+        self.assertErro(self.erros_com(passos=["Organize e pese os ingredientes conforme a ficha técnica."]),
+                        "texto-modelo")
+
+    def test_nota_interna_na_dica(self):
+        self.assertErro(self.erros_com(dica="Ficha técnica incorporada do catálogo anexado."), "texto-modelo")
+
+    def test_calor_longo_demais(self):
+        self.assertErro(self.erros_com(calor="x" * 161), "calor longo demais")
+
+    def test_origem_do_preparo_invalida(self):
+        self.assertErro(self.erros_com(origemPreparo="outro"), "origemPreparo inválida")
+
     def test_url_da_fonte_invalida(self):
         self.assertErro(self.erros_com(fonte={"nome": "X", "url": "javascript:alert(1)"}),
                         "url da fonte inválida")

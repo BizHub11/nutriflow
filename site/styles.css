@@ -138,6 +138,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 20px 48px; }
 .secao { border: 1px solid var(--linha); border-radius: var(--raio); padding: 18px 20px; }
 .secao h2 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
 .secao ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.nota-secao { margin-top: 14px; font-size: 13px; color: var(--suave); font-style: italic; }
 .passos { margin: 0; padding: 0; list-style: none; counter-reset: passo; display: grid; gap: 12px; }
 .passos li { counter-increment: passo; display: grid; grid-template-columns: 30px 1fr; gap: 10px; }
 .passos li::before {
