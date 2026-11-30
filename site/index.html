@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="NutriFlow: receitas saudáveis e fitness, rápidas e fáceis, sempre à mão.">
+  <title>NutriFlow — receitas saudáveis sem complicar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#" aria-label="NutriFlow, início">
+      <img src="marca/Logo_NutriFlow_com_Folha_e_Ondas-removebg-preview.png" alt="NutriFlow" width="150" height="67">
+    </a>
+  </header>
+
+  <main>
+    <section id="tela-lista" class="tela">
+      <div class="abertura">
+        <h1>Comer bem pode caber no seu dia.</h1>
+        <p>Receitas saudáveis e fitness, rápidas e gostosas, sempre à mão.</p>
+      </div>
+
+      <div class="controles">
+        <label class="busca">
+          <span class="visualmente-oculto">Buscar receitas</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="busca" type="search" autocomplete="off" placeholder="Buscar por receita ou ingrediente">
+        </label>
+
+        <div class="abas" role="tablist" aria-label="Tipo de receita">
+          <button class="aba ativa" type="button" role="tab" aria-selected="true" data-categoria="salgadas">Salgadas</button>
+          <button class="aba" type="button" role="tab" aria-selected="false" data-categoria="doces">Doces</button>
+        </div>
+
+        <div class="filtro">
+          <span class="filtro-rotulo">Tempo</span>
+          <div class="chips" id="filtro-tempo">
+            <button class="chip ativo" type="button" data-valor="todos">Tudo</button>
+            <button class="chip" type="button" data-valor="10">&lt; 10 min</button>
+            <button class="chip" type="button" data-valor="20">&lt; 20 min</button>
+            <button class="chip" type="button" data-valor="30">&lt; 30 min</button>
+            <button class="chip" type="button" data-valor="mais-30">&gt; 30 min</button>
+          </div>
+        </div>
+        <div class="filtro">
+          <span class="filtro-rotulo">Momento</span>
+          <div class="chips" id="filtro-momento">
+            <button class="chip ativo" type="button" data-valor="todos">Todos</button>
+            <button class="chip" type="button" data-valor="café">Café</button>
+            <button class="chip" type="button" data-valor="almoço/jantar">Almoço/Jantar</button>
+            <button class="chip" type="button" data-valor="lanche">Lanche</button>
+            <button class="chip" type="button" data-valor="pré/pós-treino">Pré/Pós-Treino</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="aviso" id="aviso" role="status" hidden></p>
+      <p class="contagem" id="contagem" aria-live="polite"></p>
+      <div class="lista" id="lista"></div>
+      <div class="vazio" id="vazio" hidden>
+        <h2>Nenhuma receita encontrada</h2>
+        <p>Tente outra palavra ou mude o tempo e o momento.</p>
+        <button class="botao" type="button" id="limpar">Limpar filtros</button>
+      </div>
+    </section>
+
+    <article id="tela-receita" class="tela receita" hidden></article>
+  </main>
+
+  <footer class="rodape">NutriFlow · fotos ilustrativas</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
