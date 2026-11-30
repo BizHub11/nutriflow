@@ -1,0 +1,57 @@
+// Lógica pura do app: sem acesso ao DOM, para poder ser testada no Node.
+
+export function normalizar(texto) {
+  return String(texto ?? '')
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .toLowerCase()
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function passaNoTempo(receita, tempo) {
+  if (tempo === 'todos') return true;
+  if (tempo === 'mais-30') return receita.tempoTotal > 30;
+  return receita.tempoTotal <= Number(tempo);
+}
+
+export function filtrar(receitas, { categoria, tempo, momento, busca }) {
+  const palavras = normalizar(busca).split(' ').filter(Boolean);
+  return receitas.filter((r) => {
+    if (r.categoria !== categoria) return false;
+    if (!passaNoTempo(r, tempo)) return false;
+    if (momento !== 'todos' && r.momento !== momento) return false;
+    if (!palavras.length) return true;
+    const texto = normalizar(`${r.titulo} ${(r.ingredientes || []).join(' ')}`);
+    return palavras.every((p) => texto.includes(p));
+  });
+}
+
+export function lerRota(hash) {
+  const achado = /^#receita\/(.+)$/.exec(hash || '');
+  return achado ? { tela: 'receita', id: decodeURIComponent(achado[1]) } : { tela: 'lista' };
+}
+
+const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' };
+
+export function escaparHtml(valor) {
+  return String(valor ?? '').replace(/[&<>"']/g, (c) => ESCAPES[c]);
+}
+
+const temTexto = (v) => typeof v === 'string' && v.trim() !== '';
+const temLista = (v) => Array.isArray(v) && v.length > 0;
+
+export function montarSecoes(r) {
+  const secoes = [
+    ['Ingredientes', 'lista', r.ingredientes, temLista],
+    ['Utensílios', 'lista', r.utensilios, temLista],
+    ['Antes de começar', 'texto', r.antesDeComecar, temTexto],
+    ['Forno / calor', 'texto', r.calor, temTexto],
+    ['Modo de preparo', 'passos', r.passos, temLista],
+    ['Substituições', 'texto', r.substituicoes, temTexto],
+    ['Dica', 'texto', r.dica, temTexto],
+  ];
+  return secoes
+    .filter(([, , conteudo, tem]) => tem(conteudo))
+    .map(([titulo, tipo, conteudo]) => ({ titulo, tipo, conteudo }));
+}

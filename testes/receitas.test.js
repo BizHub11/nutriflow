@@ -1,0 +1,76 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes } from '../site/js/receitas.js';
+
+const r = (titulo, extra = {}) => ({
+  id: titulo, titulo, categoria: 'salgadas', momento: 'lanche', tempoTotal: 15,
+  ingredientes: [], ...extra,
+});
+const RECEITAS = [
+  r('Pão de Aveia com Iogurte', { ingredientes: ['farelo de aveia', 'ovos'], tempoTotal: 40 }),
+  r('Frango com cenoura', { ingredientes: ['peito de frango', 'cenoura'], tempoTotal: 10, momento: 'almoço/jantar' }),
+  r('Frango grelhado', { ingredientes: ['frango'], tempoTotal: 20 }),
+  r('Brigadeiro Fit', { categoria: 'doces', ingredientes: ['banana', 'cacau'], tempoTotal: 30 }),
+];
+const TODOS = { categoria: 'salgadas', tempo: 'todos', momento: 'todos', busca: '' };
+const titulos = (lista) => lista.map((x) => x.titulo);
+
+test('normalizar tira acentos, maiúsculas e espaços extras', () => {
+  assert.equal(normalizar('  PÃO  de Açúcar '), 'pao de acucar');
+});
+
+test('busca ignora acento, maiúsculas e espaços', () => {
+  assert.deepEqual(titulos(filtrar(RECEITAS, { ...TODOS, busca: '  PAO ' })), ['Pão de Aveia com Iogurte']);
+});
+
+test('busca com várias palavras exige todas, em título ou ingredientes', () => {
+  assert.deepEqual(titulos(filtrar(RECEITAS, { ...TODOS, busca: 'frango cenoura' })), ['Frango com cenoura']);
+});
+
+test('busca vazia não filtra', () => {
+  assert.equal(filtrar(RECEITAS, TODOS).length, 3);
+});
+
+test('filtro de tempo até 10 minutos', () => {
+  assert.deepEqual(titulos(filtrar(RECEITAS, { ...TODOS, tempo: '10' })), ['Frango com cenoura']);
+});
+
+test('filtro de tempo acima de 30 minutos', () => {
+  assert.deepEqual(titulos(filtrar(RECEITAS, { ...TODOS, tempo: 'mais-30' })), ['Pão de Aveia com Iogurte']);
+});
+
+test('categoria sempre filtra', () => {
+  assert.deepEqual(titulos(filtrar(RECEITAS, { ...TODOS, categoria: 'doces' })), ['Brigadeiro Fit']);
+});
+
+test('momento filtra, e "todos" não filtra', () => {
+  assert.deepEqual(titulos(filtrar(RECEITAS, { ...TODOS, momento: 'almoço/jantar' })), ['Frango com cenoura']);
+});
+
+test('lerRota reconhece a tela da receita', () => {
+  assert.deepEqual(lerRota('#receita/file-de-tilapia'), { tela: 'receita', id: 'file-de-tilapia' });
+});
+
+test('lerRota manda endereços vazios, antigos ou incompletos para a lista', () => {
+  for (const hash of ['', '#descomplica', '#receita/']) {
+    assert.deepEqual(lerRota(hash), { tela: 'lista' }, hash);
+  }
+});
+
+test('escaparHtml neutraliza HTML', () => {
+  assert.equal(escaparHtml('<b>"A&B"</b>'), '&lt;b&gt;&quot;A&amp;B&quot;&lt;/b&gt;');
+  assert.equal(escaparHtml(null), '');
+});
+
+test('montarSecoes omite seções vazias', () => {
+  const secoes = montarSecoes({
+    ingredientes: ['2 ovos'], utensilios: [], antesDeComecar: '', calor: 'Forno a 180 °C',
+    passos: ['Bata.'], substituicoes: 'Troque X.', dica: null,
+  });
+  const nomes = secoes.map((s) => s.titulo);
+  assert.ok(!nomes.includes('Utensílios'));
+  assert.ok(!nomes.includes('Antes de começar'));
+  assert.ok(!nomes.includes('Dica'));
+  assert.ok(nomes.includes('Substituições'));
+  assert.deepEqual(nomes, ['Ingredientes', 'Forno / calor', 'Modo de preparo', 'Substituições']);
+});
