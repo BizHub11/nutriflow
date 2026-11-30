@@ -1,0 +1,663 @@
+{
+  "Bowl crocante de grão-de-bico": {
+    "image": "/recipes/01-bowl-crocante-de-gr-o-de-bico.webp",
+    "yield": "1 bowl",
+    "ingredients": [
+      "120 g de grão-de-bico cozido e escorrido",
+      "2 xícaras de folhas verdes",
+      "½ pepino em meias-luas",
+      "8 tomates-cereja cortados ao meio",
+      "1 colher (chá) de azeite",
+      "½ colher (chá) de páprica defumada",
+      "1 colher (sopa) de tahine",
+      "1 colher (sopa) de suco de limão",
+      "1 colher (sopa) de sementes de abóbora",
+      "Sal e pimenta-do-reino a gosto"
+    ],
+    "utensils": [
+      "Tigela grande",
+      "Frigideira antiaderente",
+      "Colher medidora",
+      "Espátula"
+    ],
+    "prep": "Separe e seque bem o grão-de-bico. Lave e corte os vegetais antes de começar.",
+    "oven": "Não vai ao forno. Doure o grão-de-bico na frigideira por 8–10 minutos em fogo médio.",
+    "detailedSteps": [
+      "Aqueça o azeite na frigideira, junte o grão-de-bico, a páprica, sal e pimenta. Mexa a cada 1–2 minutos até dourar e ficar crocante.",
+      "Enquanto isso, coloque as folhas no bowl e distribua pepino e tomate por cima.",
+      "Misture tahine, limão e 1 colher (sopa) de água para fazer o molho. Finalize com grão-de-bico, sementes e molho."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Tosta verde de abacate": {
+    "image": "/recipes/generated-tosta-verde-de-abacate.webp",
+    "yield": "1 porção",
+    "ingredients": [
+      "1 fatia grande de pão integral (45–50 g)",
+      "½ avocado ou ½ abacate pequeno",
+      "1 ovo",
+      "1 colher (chá) de suco de limão",
+      "1 colher (chá) de sementes de abóbora",
+      "1 colher (chá) de azeite",
+      "Sal, pimenta e páprica a gosto"
+    ],
+    "utensils": [
+      "Torradeira ou frigideira",
+      "Frigideira pequena",
+      "Garfo",
+      "Faca",
+      "Tigela pequena"
+    ],
+    "prep": "Toste o pão e deixe o ovo e o abacate separados para montar no final.",
+    "oven": "Não vai ao forno. Cozinhe o ovo por 3–5 minutos, conforme o ponto desejado.",
+    "detailedSteps": [
+      "Amasse o abacate com limão, sal e pimenta até ficar cremoso, mas ainda com alguns pedaços.",
+      "Toste o pão. Em outra frigideira, aqueça o azeite e faça o ovo, temperando com páprica.",
+      "Espalhe o abacate sobre o pão, acomode o ovo e finalize com sementes."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Omelete de verdes em 10 min": {
+    "image": "/recipes/generated-omelete-de-verdes-em-10-min.webp",
+    "yield": "1 omelete",
+    "ingredients": [
+      "2 ovos",
+      "½ xícara de folhas verdes picadas",
+      "¼ de tomate em cubos",
+      "1 colher (sopa) de cebola picada",
+      "1 colher (chá) de azeite",
+      "1 fatia de pão integral para acompanhar",
+      "Sal e pimenta a gosto"
+    ],
+    "utensils": [
+      "Tigela",
+      "Garfo",
+      "Frigideira antiaderente",
+      "Espátula",
+      "Tábua"
+    ],
+    "prep": "Pique os vegetais em pedaços pequenos para que cozinhem junto com os ovos.",
+    "oven": "Não vai ao forno. Fogo baixo a médio por 3–4 minutos.",
+    "detailedSteps": [
+      "Bata os ovos com sal e pimenta. Aqueça o azeite e refogue a cebola por 1 minuto.",
+      "Junte as folhas e o tomate, mexa por 30 segundos e despeje os ovos batidos.",
+      "Cozinhe até as bordas firmarem, dobre com a espátula e sirva com o pão tostado."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Cuscuz de panela com sardinha": {
+    "image": "/recipes/generated-cuscuz-de-panela-com-sardinha.webp",
+    "yield": "1 prato",
+    "ingredients": [
+      "½ xícara de flocão de milho (60 g)",
+      "½ xícara de água morna",
+      "1 lata de sardinha em água ou azeite (84–125 g), escorrida",
+      "¼ de xícara de milho cozido",
+      "½ tomate picado",
+      "1 colher (sopa) de cheiro-verde",
+      "1 colher (chá) de azeite",
+      "Sal e limão a gosto"
+    ],
+    "utensils": [
+      "Tigela",
+      "Panela pequena ou cuscuzeira",
+      "Garfo",
+      "Faca"
+    ],
+    "prep": "Hidrate o flocão por 5 minutos enquanto separa o recheio.",
+    "oven": "Não vai ao forno. Cozinhe no vapor ou em panela tampada por 5 minutos.",
+    "detailedSteps": [
+      "Misture o flocão, água e sal. Deixe hidratar 5 minutos e solte os grumos com um garfo.",
+      "Cozinhe o cuscuz no vapor por 5 minutos. Em uma tigela, misture sardinha, milho, tomate e cheiro-verde.",
+      "Solte o cuscuz cozido, incorpore o recheio e finalize com azeite e limão."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Overnight de cacau & chia": {
+    "image": "/recipes/05-overnight-de-cacau-chia.webp",
+    "yield": "1 pote",
+    "ingredients": [
+      "½ xícara de aveia em flocos (45 g)",
+      "1 colher (sopa) de chia",
+      "½ xícara de leite ou bebida vegetal",
+      "1 colher (sopa) de cacau em pó",
+      "½ banana em rodelas",
+      "1 colher (chá) de pasta de amendoim",
+      "Canela a gosto"
+    ],
+    "utensils": [
+      "Pote com tampa",
+      "Colher",
+      "Faca"
+    ],
+    "prep": "Monte à noite para deixar a aveia hidratar; para comer na hora, use leite morno e aguarde 20–30 minutos.",
+    "oven": "Não vai ao forno.",
+    "detailedSteps": [
+      "Coloque aveia, chia e cacau no pote. Misture para distribuir o cacau sem deixar grumos.",
+      "Adicione o leite, tampe e agite. Leve à geladeira por pelo menos 30 minutos, idealmente durante a noite.",
+      "Abra, misture novamente e finalize com banana, pasta de amendoim e canela."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Iogurte com frutas & crocância": {
+    "image": "/recipes/generated-iogurte-com-frutas-croc-ncia.webp",
+    "yield": "1 tigela",
+    "ingredients": [
+      "170 g de iogurte natural sem açúcar",
+      "½ banana em rodelas",
+      "½ xícara de morangos ou fruta da estação",
+      "2 colheres (sopa) de aveia",
+      "1 colher (sopa) de castanhas picadas",
+      "Canela a gosto"
+    ],
+    "utensils": [
+      "Tigela",
+      "Colher",
+      "Faca",
+      "Tábua"
+    ],
+    "prep": "Lave, seque e corte as frutas antes de montar para preservar a crocância.",
+    "oven": "Não vai ao forno.",
+    "detailedSteps": [
+      "Coloque o iogurte no fundo da tigela e espalhe com as costas da colher.",
+      "Distribua banana e morangos por cima.",
+      "Finalize com aveia, castanhas e canela somente na hora de servir."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Banana quente com tahine": {
+    "image": "/recipes/generated-banana-quente-com-tahine.webp",
+    "yield": "1 porção",
+    "ingredients": [
+      "1 banana-prata",
+      "1 colher (sopa) de tahine",
+      "½ colher (chá) de canela",
+      "1 colher (chá) de cacau nibs ou aveia",
+      "1 colher (chá) de óleo de coco, opcional"
+    ],
+    "utensils": [
+      "Frigideira antiaderente",
+      "Espátula",
+      "Faca",
+      "Prato"
+    ],
+    "prep": "Corte a banana no sentido do comprimento para aquecer por igual.",
+    "oven": "Não vai ao forno. Frigideira em fogo médio por 2–3 minutos de cada lado.",
+    "detailedSteps": [
+      "Aqueça a frigideira. Se necessário, pincele o óleo de coco e coloque a banana com o corte para baixo.",
+      "Doure até caramelizar levemente, vire com a espátula e aqueça o outro lado.",
+      "Transfira para o prato, regue com tahine e finalize com canela e cacau nibs."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Mousse rápida de abacate": {
+    "image": "/recipes/generated-mousse-r-pida-de-abacate.webp",
+    "yield": "2 porções pequenas",
+    "ingredients": [
+      "½ abacate maduro (100 g)",
+      "1 banana madura congelada",
+      "1 colher (sopa) de cacau em pó",
+      "2 colheres (sopa) de leite ou bebida vegetal",
+      "1 colher (chá) de coco ralado sem açúcar"
+    ],
+    "utensils": [
+      "Liquidificador ou mixer",
+      "Espátula",
+      "Tigela",
+      "Colher"
+    ],
+    "prep": "Congele a banana em rodelas por pelo menos 2 horas para uma textura mais cremosa.",
+    "oven": "Não vai ao forno. Leve à geladeira por 20 minutos para servir mais firme.",
+    "detailedSteps": [
+      "Coloque no copo do mixer o abacate, a banana, o cacau e o leite.",
+      "Bata, parando para raspar as laterais, até obter um creme liso e espesso.",
+      "Divida em tigelas, finalize com coco e leve à geladeira antes de servir."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Mousse de 3 ingredientes": {
+    "image": "/recipes/09-mousse-de-3-ingredientes.webp",
+    "yield": "2 taças",
+    "ingredients": [
+      "170 g de iogurte natural",
+      "½ xícara de leite em pó desnatado (50–60 g)",
+      "60 g de chocolate 70% picado"
+    ],
+    "utensils": [
+      "Tigela",
+      "Batedor manual",
+      "Panela para banho-maria ou micro-ondas",
+      "Espátula",
+      "2 taças"
+    ],
+    "prep": "Pique o chocolate para derreter por igual. Use iogurte em temperatura ambiente para misturar sem empelotar.",
+    "oven": "Geladeira: pelo menos 2 horas. Se usar micro-ondas, aqueça o chocolate em intervalos de 20 segundos, mexendo entre eles.",
+    "detailedSteps": [
+      "Misture o iogurte e o leite em pó com o batedor até ficar completamente liso.",
+      "Derreta o chocolate em banho-maria ou em intervalos curtos no micro-ondas. Espere 1 minuto e incorpore à mistura em fio, mexendo sempre.",
+      "Divida nas taças, cubra e leve à geladeira por pelo menos 2 horas antes de servir."
+    ],
+    "note": "A fonte confirma os três ingredientes; o tempo de geladeira é necessário para firmar a mousse."
+  },
+  "Panqueca de banana e coco": {
+    "image": "/recipes/10-panqueca-de-banana-e-coco.webp",
+    "yield": "1 porção (3 panquecas)",
+    "ingredients": [
+      "1 banana-prata madura (90–100 g)",
+      "2 ovos",
+      "½ xícara de coco ralado sem açúcar (40 g)",
+      "1 colher (chá) de óleo para untar, se necessário",
+      "1 colher (chá) de mel, opcional"
+    ],
+    "utensils": [
+      "Tigela",
+      "Garfo",
+      "Frigideira antiaderente",
+      "Espátula"
+    ],
+    "prep": "Amasse a banana sem deixar pedaços grandes para a massa cozinhar por igual.",
+    "oven": "Não vai ao forno. Frigideira em fogo baixo por 2–3 minutos de cada lado.",
+    "detailedSteps": [
+      "Amasse a banana. Junte os ovos e bata com o garfo até incorporar. Misture o coco por último.",
+      "Aqueça a frigideira e unte levemente. Coloque 2 colheres (sopa) de massa por panqueca.",
+      "Cozinhe até a superfície firmar e as bordas soltarem; vire com a espátula e doure o outro lado."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Balinhas de goma de chia": {
+    "image": "/recipes/11-balinhas-de-goma-de-chia.webp",
+    "yield": "12 balinhas",
+    "ingredients": [
+      "1 colher (sopa) de chia",
+      "½ xícara de café sem açúcar",
+      "½ xícara de água",
+      "1 sachê de gelatina incolor sem sabor (12 g)",
+      "1 pedaço pequeno de gengibre",
+      "1 pau de canela",
+      "1 sachê de chá verde",
+      "Canela em pó, opcional"
+    ],
+    "utensils": [
+      "Panela pequena",
+      "Peneira",
+      "Tigela",
+      "Formas de silicone",
+      "Colher medidora"
+    ],
+    "prep": "Hidrate a chia no café por 10 minutos antes de começar a infusão.",
+    "oven": "Geladeira: 2 horas ou até firmar. Não usar o freezer.",
+    "detailedSteps": [
+      "Hidrate a chia no café. Ferva a água com gengibre e canela por 10 minutos, desligue e faça a infusão do chá verde por 3 minutos.",
+      "Coe o chá ainda quente, dissolva a gelatina e misture a chia hidratada.",
+      "Distribua nas formas de silicone e leve à geladeira até firmar. Desenforme somente quando estiverem firmes."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Doce de leite vegano": {
+    "image": "/recipes/12-doce-de-leite-vegano.webp",
+    "yield": "1 pote de 400–450 g",
+    "ingredients": [
+      "800 ml de água",
+      "2 xícaras de aveia em flocos (180 g)",
+      "300 ml de leite de coco",
+      "1½ xícara de açúcar de coco, demerara ou mascavo (270 g)",
+      "1 colher (chá) de extrato de baunilha"
+    ],
+    "utensils": [
+      "Liquidificador",
+      "Panela de fundo grosso",
+      "Espátula",
+      "Pote de vidro esterilizado"
+    ],
+    "prep": "Bata a aveia com água e use a mistura sem coar para preservar as fibras.",
+    "oven": "Panela em fogo baixo por 12–15 minutos, mexendo sem parar até engrossar.",
+    "detailedSteps": [
+      "Bata água e aveia até ficar liso. Transfira para a panela ainda com o fogo desligado e junte leite de coco, açúcar e baunilha.",
+      "Ligue em fogo baixo e mexa raspando o fundo e as laterais para não grudar.",
+      "Cozinhe até o creme cair da espátula em uma fita espessa. Transfira para o pote e deixe esfriar."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Mingau de aveia com banana": {
+    "image": "/recipes/13-mingau-de-aveia-com-banana.webp",
+    "yield": "1 tigela",
+    "ingredients": [
+      "½ xícara de aveia em flocos (45 g)",
+      "1 xícara de leite ou bebida vegetal",
+      "1 banana pequena, metade amassada e metade em rodelas",
+      "½ colher (chá) de canela",
+      "1 pitada de sal"
+    ],
+    "utensils": [
+      "Panela pequena",
+      "Colher de pau",
+      "Tigela",
+      "Faca"
+    ],
+    "prep": "Amasse metade da banana antes de ligar o fogo para adoçar e engrossar o mingau.",
+    "oven": "Panela em fogo baixo por 5–7 minutos, mexendo a cada minuto.",
+    "detailedSteps": [
+      "Coloque aveia, leite, banana amassada, sal e canela na panela ainda fria.",
+      "Leve ao fogo baixo e mexa até a aveia hidratar e o creme engrossar.",
+      "Desligue, aguarde 1 minuto e sirva com as rodelas de banana e mais canela."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Panqueca fit de whey e cacau": {
+    "image": "/recipes/14-panqueca-fit-de-whey-e-cacau.webp",
+    "yield": "1 porção (3 panquecas)",
+    "ingredients": [
+      "1 ovo",
+      "1 banana pequena amassada",
+      "1 scoop de whey sabor chocolate (25–30 g)",
+      "1 colher (sopa) de cacau em pó",
+      "2 colheres (sopa) de aveia fina",
+      "¼ colher (chá) de fermento químico",
+      "1 colher (chá) de óleo para untar, opcional"
+    ],
+    "utensils": [
+      "Tigela",
+      "Garfo",
+      "Frigideira antiaderente",
+      "Espátula"
+    ],
+    "prep": "Misture o fermento somente no final para preservar a leveza da massa.",
+    "oven": "Não vai ao forno. Frigideira em fogo baixo por 2 minutos de cada lado.",
+    "detailedSteps": [
+      "Amasse a banana e misture o ovo. Acrescente whey, cacau e aveia até formar uma massa espessa.",
+      "Incorpore o fermento. Aqueça a frigideira e faça três porções pequenas.",
+      "Quando surgirem bolhas e as bordas firmarem, vire e doure o outro lado."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Panqueca fit de banana e ovo": {
+    "image": "/recipes/15-panqueca-fit-de-banana-e-ovo.webp",
+    "yield": "1 porção (3 panquecas)",
+    "ingredients": [
+      "1 banana média madura",
+      "2 ovos",
+      "1 colher (chá) de óleo de coco ou azeite para untar, opcional",
+      "Canela a gosto"
+    ],
+    "utensils": [
+      "Mixer ou liquidificador",
+      "Frigideira antiaderente",
+      "Espátula",
+      "Concha pequena"
+    ],
+    "prep": "Bata somente até homogeneizar, sem incorporar ar em excesso.",
+    "oven": "Não vai ao forno. Frigideira em fogo baixo por 2–3 minutos de cada lado.",
+    "detailedSteps": [
+      "Bata banana e ovos até formar um creme uniforme. Misture canela, se desejar.",
+      "Aqueça a frigideira e coloque uma concha pequena de massa por vez.",
+      "Cozinhe até soltar nas bordas, vire com cuidado e finalize o segundo lado."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Brownie de whey com banana e cacau": {
+    "image": "/recipes/16-brownie-de-whey-com-banana-e-cacau.webp",
+    "yield": "6 quadrados",
+    "ingredients": [
+      "2 bananas maduras amassadas",
+      "2 ovos",
+      "1 scoop de whey de chocolate (30 g)",
+      "½ xícara de farinha de coco (45 g)",
+      "1 colher (sopa) de óleo de coco",
+      "1 colher (sopa) de cacau em pó",
+      "1 pitada de sal",
+      "Cobertura: ½ scoop de whey, 1 colher (chá) de cacau e 2 colheres (sopa) de leite vegetal"
+    ],
+    "utensils": [
+      "Tigela",
+      "Garfo",
+      "Forma pequena 18 × 18 cm",
+      "Papel-manteiga",
+      "Espátula",
+      "Forno"
+    ],
+    "prep": "Forre a forma e pré-aqueça o forno antes de misturar o fermento, se usar.",
+    "oven": "Forno pré-aquecido a 180 °C por 20–25 minutos. O centro deve ficar úmido, mas sem massa líquida.",
+    "detailedSteps": [
+      "Misture banana, ovos, óleo de coco e sal. Acrescente whey, cacau e farinha de coco até formar uma massa densa.",
+      "Espalhe na forma forrada e asse a 180 °C por 20–25 minutos. Espere amornar antes de cortar.",
+      "Para a cobertura, misture whey, cacau e leite vegetal aos poucos. Espalhe sobre o brownie já morno."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Massa de chia com queijo e tomate": {
+    "image": "/recipes/17-massa-de-chia-com-queijo-e-tomate.webp",
+    "yield": "1 massa recheada",
+    "ingredients": [
+      "2 colheres (sopa) de chia",
+      "½ xícara de água (120 ml)",
+      "40 g de queijo branco ou muçarela",
+      "½ tomate em rodelas",
+      "Orégano e sal a gosto"
+    ],
+    "utensils": [
+      "Tigela pequena",
+      "Frigideira antiaderente",
+      "Espátula",
+      "Colher",
+      "Faca"
+    ],
+    "prep": "Hidrate a chia até que todas as sementes estejam envolvidas no gel.",
+    "oven": "Não vai ao forno. Frigideira em fogo baixo por 3–4 minutos de cada lado.",
+    "detailedSteps": [
+      "Misture chia, água e sal. Aguarde 10–15 minutos, mexendo uma vez na metade do tempo.",
+      "Espalhe o gel em uma frigideira antiaderente, formando uma camada fina. Cozinhe até a massa firmar e soltar.",
+      "Vire, cubra com queijo, tomate e orégano, dobre e aqueça até o queijo derreter."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Caldo de grão-de-bico com ovos": {
+    "image": "/recipes/18-caldo-de-gr-o-de-bico-com-ovos.webp",
+    "yield": "2 porções",
+    "ingredients": [
+      "1 colher (sopa) de azeite",
+      "½ cebola picada",
+      "1 dente de alho picado",
+      "1 tomate picado",
+      "½ cenoura em cubos pequenos",
+      "½ xícara de brócolis picado",
+      "1 xícara de grão-de-bico cozido",
+      "3 xícaras de água ou caldo caseiro",
+      "2 ovos batidos",
+      "½ colher (chá) de cúrcuma",
+      "Cebolinha, sal e pimenta a gosto"
+    ],
+    "utensils": [
+      "Panela média",
+      "Colher de pau",
+      "Garfo",
+      "Tigela",
+      "Concha"
+    ],
+    "prep": "Amasse metade do grão-de-bico com um garfo para engrossar o caldo sem liquidificador.",
+    "oven": "Fogão: 25 minutos em fogo médio-baixo; o caldo deve ferver suavemente.",
+    "detailedSteps": [
+      "Aqueça o azeite e refogue cebola e alho por 2 minutos. Junte tomate, cenoura, brócolis, cúrcuma, sal e pimenta.",
+      "Adicione água e grão-de-bico. Tampe e cozinhe por 15–18 minutos, até a cenoura ficar macia. Amasse parte dos grãos.",
+      "Mantenha o caldo fervendo e despeje os ovos em fio, mexendo delicadamente. Cozinhe por 2 minutos e finalize com cebolinha."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Torta salgada de sardinha e legumes": {
+    "image": "/recipes/19-torta-salgada-de-sardinha-e-legumes.webp",
+    "yield": "6 fatias",
+    "ingredients": [
+      "2 ovos",
+      "½ pote de iogurte natural (85 g)",
+      "2 colheres (sopa) de azeite",
+      "½ xícara de farinha de grão-de-bico",
+      "½ colher (chá) de fermento químico",
+      "1 lata de sardinha escorrida",
+      "½ tomate picado",
+      "¼ de pimentão picado",
+      "¼ de cebola picada",
+      "2 colheres (sopa) de milho",
+      "1 colher (sopa) de azeitonas",
+      "Sal, pimenta e ervas a gosto"
+    ],
+    "utensils": [
+      "Tigela grande",
+      "Colher",
+      "Refratário 18 × 18 cm",
+      "Papel-manteiga ou azeite",
+      "Forno"
+    ],
+    "prep": "Escorra bem a sardinha e pique os vegetais para evitar excesso de água no recheio.",
+    "oven": "Forno pré-aquecido a 180 °C por cerca de 25 minutos, até dourar e firmar.",
+    "detailedSteps": [
+      "Misture ovos, iogurte, azeite, farinha e temperos. Incorpore o fermento por último, sem bater demais.",
+      "Em outra tigela, misture sardinha, tomate, pimentão, cebola, milho e azeitonas.",
+      "Coloque metade da massa no refratário, distribua o recheio, cubra com o restante e asse a 180 °C por 25 minutos."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Pizza low carb de couve-flor": {
+    "image": "/recipes/generated-pizza-low-carb-de-couve-flor.webp",
+    "yield": "1 pizza pequena",
+    "ingredients": [
+      "2 xícaras de couve-flor ralada",
+      "1 ovo",
+      "½ xícara de muçarela ralada",
+      "1 colher (sopa) de parmesão",
+      "½ colher (chá) de orégano",
+      "¼ xícara de molho de tomate",
+      "½ xícara de frango desfiado ou palmito",
+      "Tomate e folhas para finalizar"
+    ],
+    "utensils": [
+      "Ralador ou processador",
+      "Pano limpo",
+      "Tigela",
+      "Assadeira",
+      "Papel-manteiga",
+      "Forno"
+    ],
+    "prep": "Cozinhe a couve-flor no micro-ondas por 4 minutos e esprema bem para retirar água.",
+    "oven": "Forno pré-aquecido a 220 °C: asse a base por 15 minutos, cubra e asse mais 8–10 minutos.",
+    "detailedSteps": [
+      "Misture couve-flor seca, ovo, metade da muçarela, parmesão e orégano. Espalhe em disco fino sobre papel-manteiga.",
+      "Asse a 220 °C por 15 minutos, até a base ficar dourada e firme.",
+      "Passe o molho, distribua o recheio e o restante do queijo. Volte ao forno por 8–10 minutos."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Peixe na airfryer com limão": {
+    "image": "/recipes/generated-peixe-na-airfryer-com-lim-o.webp",
+    "yield": "1 filé",
+    "ingredients": [
+      "1 filé de peixe branco (150–180 g)",
+      "1 colher (chá) de azeite",
+      "½ limão",
+      "½ colher (chá) de páprica",
+      "½ colher (chá) de alho em pó",
+      "Sal, pimenta e ervas a gosto"
+    ],
+    "utensils": [
+      "Airfryer",
+      "Pinça",
+      "Pincel culinário",
+      "Prato",
+      "Papel-toalha"
+    ],
+    "prep": "Seque o filé com papel-toalha para favorecer a douração. Pré-aqueça a airfryer.",
+    "oven": "Airfryer a 200 °C por 10–14 minutos, virando na metade se o filé for espesso.",
+    "detailedSteps": [
+      "Seque o peixe e pincele azeite. Tempere com páprica, alho, sal, pimenta e ervas.",
+      "Coloque na cesta sem sobrepor e asse a 200 °C. Verifique no centro: deve estar opaco e se desfazer em lascas.",
+      "Retire com pinça e finalize com limão somente na hora de servir."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Omelete rápido": {
+    "image": "/recipes/generated-omelete-r-pido.webp",
+    "yield": "1 omelete",
+    "ingredients": [
+      "2 ovos",
+      "1 colher (sopa) de água",
+      "1 colher (chá) de azeite",
+      "1 colher (sopa) de cebola picada",
+      "1 colher (sopa) de tomate picado",
+      "Sal, pimenta e cheiro-verde a gosto"
+    ],
+    "utensils": [
+      "Tigela",
+      "Garfo",
+      "Frigideira antiaderente",
+      "Espátula"
+    ],
+    "prep": "Deixe todos os ingredientes picados antes de bater os ovos para não interromper o cozimento.",
+    "oven": "Não vai ao forno. Frigideira em fogo médio-baixo por 3–4 minutos.",
+    "detailedSteps": [
+      "Bata os ovos com água, sal e pimenta por 30 segundos.",
+      "Aqueça o azeite, refogue cebola e tomate por 1 minuto e despeje os ovos.",
+      "Descole as bordas, dobre quando o centro ainda estiver levemente úmido e finalize com cheiro-verde."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Salada de quinoa com vegetais": {
+    "image": "/recipes/generated-salada-de-quinoa-com-vegetais.webp",
+    "yield": "2 porções",
+    "ingredients": [
+      "½ xícara de quinoa crua (85 g)",
+      "1 xícara de água",
+      "½ cenoura ralada",
+      "½ xícara de cogumelos fatiados",
+      "½ tomate picado",
+      "1 colher (sopa) de cebola picada",
+      "1 colher (sopa) de azeitonas",
+      "1 colher (sopa) de salsinha",
+      "1 colher (sopa) de azeite",
+      "1 colher (sopa) de limão",
+      "Sal e pimenta a gosto"
+    ],
+    "utensils": [
+      "Panela pequena com tampa",
+      "Peneira",
+      "Tigela grande",
+      "Faca",
+      "Tábua"
+    ],
+    "prep": "Lave a quinoa em peneira fina para remover o amargor antes de cozinhar.",
+    "oven": "Não vai ao forno. Quinoa em fogo baixo por 15 minutos, descansando mais 5 tampada.",
+    "detailedSteps": [
+      "Lave a quinoa, coloque com água e uma pitada de sal na panela. Ferva, tampe e cozinhe em fogo baixo por 15 minutos.",
+      "Desligue e deixe descansar 5 minutos. Solte os grãos com garfo e espere esfriar.",
+      "Misture vegetais, azeitonas, quinoa, azeite e limão. Ajuste sal e pimenta antes de servir."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  },
+  "Salada de atum com feijão-fradinho": {
+    "image": "/recipes/01-bowl-crocante-de-gr-o-de-bico.webp",
+    "yield": "2 porções",
+    "ingredients": [
+      "1 lata de atum em água, escorrido (120 g)",
+      "1 xícara de feijão-fradinho cozido",
+      "¼ de cebola roxa fatiada",
+      "½ tomate picado",
+      "2 colheres (sopa) de milho",
+      "1 colher (sopa) de salsinha",
+      "1 colher (sopa) de azeite",
+      "1 colher (sopa) de limão",
+      "Sal e pimenta a gosto"
+    ],
+    "utensils": [
+      "Tigela grande",
+      "Peneira",
+      "Faca",
+      "Tábua",
+      "Colher"
+    ],
+    "prep": "Deixe o feijão esfriar e escorrer bem para a salada não ficar aguada.",
+    "oven": "Não vai ao forno. Feijão já cozido: apenas misture e leve à geladeira por 10 minutos se quiser servir fria.",
+    "detailedSteps": [
+      "Escorra o atum e o feijão. Se o feijão estiver recém-cozido, espere amornar.",
+      "Misture atum, feijão, cebola, tomate, milho e salsinha sem esmagar os grãos.",
+      "Em um copo, emulsione azeite, limão, sal e pimenta. Regue a salada e misture antes de servir."
+    ],
+    "note": "Medidas organizadas para 1 porção generosa."
+  }
+}

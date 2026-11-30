@@ -1,0 +1,8 @@
+.env
+**/.env
+rascunhos/
+teste-fotos/resultado/
+.superpowers/
+.DS_Store
+__pycache__/
+node_modules/

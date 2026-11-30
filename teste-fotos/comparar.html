@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NutriFlow — teste de fotos</title>
+<style>
+  body { margin: 0; font-family: system-ui, sans-serif; background: #111; color: #eee; padding: 24px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: #aaa; margin: 0 0 24px; }
+  section { margin-bottom: 36px; }
+  h2 { font-size: 18px; margin: 0 0 12px; }
+  .linha { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  figure { margin: 0; background: #1c1c1c; border-radius: 14px; overflow: hidden; }
+  figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; background: #2a2a2a; }
+  figcaption { padding: 10px 12px; font-size: 14px; }
+  figcaption b { display: block; }
+  figcaption span { color: #999; font-size: 12px; }
+  .falta { display: flex; align-items: center; justify-content: center; aspect-ratio: 4 / 3; color: #777; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>Teste de fotos — qual fica mais profissional?</h1>
+<p class="sub">Mesma receita, mesmo padrão de estilo. Compare a foto atual com as duas geradas.</p>
+<div id="lista"></div>
+<script src="manifesto.js"></script>
+<script>
+  const rotulos = {
+    atual: ['Foto atual do app', ''],
+    cloudflare: ['Cloudflare · FLUX Schnell', 'gratuito (cota diária)'],
+    gemini: ['Google · Gemini Flash Lite Image', '~US$ 0,03 por foto']
+  };
+  const figura = (src, [nome, custo]) => `<figure>
+      <img src="${src}" alt="${nome}" onerror="this.outerHTML='<div class=falta>não gerada</div>'">
+      <figcaption><b>${nome}</b><span>${custo}</span></figcaption></figure>`;
+  document.getElementById('lista').innerHTML = (window.TESTE || []).map(r => `
+    <section><h2>${r.titulo}</h2><div class="linha">
+      ${figura(r.atual, rotulos.atual)}
+      ${Object.entries(r.fotos).map(([n, src]) => figura(src, rotulos[n])).join('')}
+    </div></section>`).join('') || '<p>Rode o script primeiro: python3 teste-fotos/gerar_teste.py</p>';
+</script>
+</body>
+</html>

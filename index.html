@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7ef" />
+    <meta name="description" content="NutriFlow: comer bem sem complicar, com receitas rápidas, trocas inteligentes e planejamento express." />
+    <title>NutriFlow — Comer bem sem complicar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['Plus Jakarta Sans', 'Inter', 'ui-sans-serif', 'system-ui'] },
+            colors: {
+              ink: '#20332d',
+              leaf: '#176b57',
+              sage: '#dce9d8',
+              sand: '#f4eadb',
+              cream: '#f6f7ef'
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=20261112a" />
+  </head>
+  <body class="bg-cream text-ink antialiased">
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#descomplica" data-nav="descomplica" aria-label="NutriFlow início">
+          <img class="brand-logo" src="/manus-storage/Logo_NutriFlow_com_Folha_e_Ondas-removebg-preview_62b7df0f.png" alt="NutriFlow" onerror="this.onerror=null;this.src='./brand/Logo_NutriFlow_com_Folha_e_Ondas-removebg-preview.png';" />
+        </a>
+      </header>
+
+      <main>
+        <section class="page-section active" id="descomplica" data-section="descomplica">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="pulse-dot"></span> seu ritmo, seu jeito</p>
+              <h1>Comer bem pode caber no seu dia.</h1>
+              <p class="hero-subtitle">Ideias rápidas, gostosas e cheias de nutrientes para você seguir em frente com mais energia — sem complicar.</p>
+              <div class="hero-stats" aria-label="Resumo do NutriFlow">
+                <div><strong>5–20</strong><span>minutos</span></div>
+                <div><strong>0</strong><span>culpa</span></div>
+                <div><strong>∞</strong><span>possibilidades</span></div>
+              </div>
+            </div>
+            <div class="hero-visual" aria-label="Ilustração de ingredientes frescos">
+              <span class="hero-spark spark-one">✦</span><span class="hero-spark spark-two">·</span>
+              <div class="hero-bowl"><span>🥬</span><span>🥑</span><span>🥕</span><span>🍓</span></div>
+              <div class="hero-note"><span class="mini-check">✓</span><span><strong>próxima escolha</strong><small>já pode ser mais nutritiva</small></span></div>
+            </div>
+          </div>
+
+          <div class="section-heading-row">
+            <div><p class="eyebrow">feito para a vida real</p><h2>Descomplica</h2></div>
+            <span class="result-count" id="result-count">6 ideias</span>
+          </div>
+
+          <div class="category-tabs" role="tablist" aria-label="Tipo de receita">
+            <button class="category-tab active" type="button" role="tab" aria-selected="true" data-category="salgadas">Salgadas</button>
+            <button class="category-tab" type="button" role="tab" aria-selected="false" data-category="doces">Doces</button>
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-group"><span class="filter-label">tempo</span><div class="filter-chips" id="time-filters">
+              <button class="filter-chip active" type="button" data-time="todos">Tudo</button>
+              <button class="filter-chip" type="button" data-time="10">&lt; 10 min</button>
+              <button class="filter-chip" type="button" data-time="20">&lt; 20 min</button>
+              <button class="filter-chip" type="button" data-time="30">&lt; 30 min</button>
+              <button class="filter-chip" type="button" data-time="mais-30">&gt; 30 min</button>
+            </div></div>
+            <div class="filter-group"><span class="filter-label">momento</span><div class="filter-chips" id="moment-filters">
+              <button class="filter-chip active" type="button" data-moment="todos">Todos</button>
+              <button class="filter-chip" type="button" data-moment="café">Café</button>
+              <button class="filter-chip" type="button" data-moment="almoço/jantar">Almoço/Jantar</button>
+              <button class="filter-chip" type="button" data-moment="lanche">Lanche</button>
+              <button class="filter-chip" type="button" data-moment="pré/pós-treino">Pré/Pós-Treino</button>
+            </div></div>
+          </div>
+
+          <div class="recipe-list" id="recipe-list"></div>
+          <div class="empty-state hidden" id="empty-state"><span>🌱</span><h3>Vamos abrir o leque?</h3><p>Nenhuma receita bateu com esses filtros. Tente mudar o tempo ou o momento.</p><button class="secondary-button" type="button" id="clear-filters">Ver todas as ideias</button></div>
+
+          <div class="soft-callout"><span class="callout-icon">✦</span><div><strong>Uma ideia simples para hoje</strong><p>Escolha uma receita e pense em apenas <b>uma</b> cor que ainda não entrou no seu prato.</p></div><span class="callout-arrow">→</span></div>
+        </section>
+
+        <section class="page-section" id="troca" data-section="troca">
+          <div class="section-hero compact"><p class="eyebrow"><span class="pulse-dot"></span> menos automático, mais possível</p><h1>Troca Saudável</h1><p class="hero-subtitle">Uma troca pequena pode mudar o resto do seu dia. Digite algo que aparece na sua rotina e a gente encontra um caminho simples.</p></div>
+          <div class="scanner-card">
+            <div class="scanner-header"><div class="scanner-icon">⌕</div><div><span class="mini-label">scanner de hábitos</span><h2>O que você quer trocar hoje?</h2></div></div>
+            <div class="search-field"><span class="search-symbol">⌕</span><input id="swap-input" type="text" autocomplete="off" placeholder="Ex.: refrigerante, biscoito recheado..." aria-label="Digite um alimento ou hábito" /><button id="swap-clear" type="button" aria-label="Limpar busca">×</button></div>
+            <div class="quick-searches"><span>talvez:</span><button type="button" class="quick-chip" data-swap="refrigerante">refrigerante</button><button type="button" class="quick-chip" data-swap="biscoito recheado">biscoito recheado</button><button type="button" class="quick-chip" data-swap="molho pronto">molho pronto</button></div>
+            <div id="swap-result" class="swap-result" aria-live="polite"></div>
+            <div class="swap-how"><span class="swap-how-icon">✦</span><div><strong>Como usar</strong><p>Digite o que aparece na sua rotina. Você recebe uma troca simples, o benefício e um preparo curto para colocar em prática agora.</p></div></div>
+          </div>
+          <div class="micro-note"><span>♡</span><p>Não é sobre proibir. É sobre ter uma opção boa o bastante por perto.</p></div>
+        </section>
+
+        <section class="page-section" id="medidor" data-section="medidor">
+          <div class="section-hero compact"><p class="eyebrow"><span class="pulse-dot"></span> sem contar calorias</p><h1>Regra das Cores</h1><p class="hero-subtitle">Monte uma visão mais completa da sua refeição. Cada grupo que entra traz um tipo diferente de cuidado.</p></div>
+          <div class="meter-card">
+            <div class="meter-topline"><div><span class="mini-label">sua densidade nutritiva</span><h2 id="score-label">Comece por uma cor</h2><p class="meter-helper">Marque os grupos que apareceram na refeição.</p></div><div class="score-orb" id="score-orb"><strong id="score-value">0</strong><span>/ 100</span></div></div>
+            <div class="meter-track"><span id="meter-fill"></span></div>
+            <p class="meter-feedback" id="meter-feedback">Selecione o que apareceu no seu prato hoje.</p>
+            <div class="meter-summary"><span id="meter-count">0 de 4 grupos selecionados</span><button id="meter-reset" type="button">Limpar seleção</button></div>
+          </div>
+          <div class="color-grid" id="color-grid">
+            <button type="button" class="color-option green" data-color="green"><span class="color-emoji">🥬</span><span><strong>Verdes escuros</strong><small>antioxidantes & micronutrientes</small></span><span class="option-check">✓</span></button>
+            <button type="button" class="color-option coral" data-color="protein"><span class="color-emoji">🍳</span><span><strong>Proteínas</strong><small>reparo & saciedade</small></span><span class="option-check">✓</span></button>
+            <button type="button" class="color-option gold" data-color="grains"><span class="color-emoji">🌾</span><span><strong>Grãos / Fibras</strong><small>energia estável & intestino</small></span><span class="option-check">✓</span></button>
+            <button type="button" class="color-option berry" data-color="fruit"><span class="color-emoji">🍓</span><span><strong>Frutas / Castanhas</strong><small>fitoquímicos & gorduras boas</small></span><span class="option-check">✓</span></button>
+          </div>
+          <div class="tip-card"><span class="tip-icon">☼</span><div><strong>Um prato não precisa ser perfeito</strong><p>Se hoje faltou uma cor, tudo bem. Você pode experimentar incluí-la na próxima refeição.</p></div></div>
+        </section>
+
+        <section class="page-section" id="planejador" data-section="planejador">
+          <div class="section-hero compact planner-heading"><div><p class="eyebrow"><span class="pulse-dot"></span> leve para a semana</p><h1>Planejador Express</h1><p class="hero-subtitle">Três dias de ideias gostosas para você decidir uma vez e respirar mais.</p></div><button class="round-action" id="shuffle-plan" type="button" aria-label="Trocar plano"><span>⤨</span></button></div>
+          <div class="planner-layout"><div class="plan-column"><div class="plan-title-row"><h2>seu menu</h2><span>3 dias · toque para abrir</span></div><div id="plan-list" class="plan-list"></div></div><div class="shopping-card"><div class="shopping-title"><div><span class="mini-label">para facilitar</span><h2>Lista enxuta</h2></div><span class="bag-icon">⌑</span></div><p class="shopping-subtitle">Marque o que já está na sua despensa e leve só o que falta.</p><div id="shopping-list" class="shopping-list"></div><button class="secondary-button full" type="button" id="copy-list">Copiar lista de compras <span>↗</span></button><p class="copy-confirm" id="copy-confirm">Lista copiada — pode salvar nas notas do celular.</p></div></div>
+          <div class="plan-footer-note"><span>✦</span><p>Use o plano como ponto de partida. Troque, repita, adapte — ele é seu.</p></div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Navegação principal">
+        <button class="nav-item active" type="button" data-nav="descomplica"><span class="nav-icon">⌂</span><span>Descomplica</span></button>
+        <button class="nav-item" type="button" data-nav="troca"><span class="nav-icon">⌕</span><span>Troca</span></button>
+        <button class="nav-item" type="button" data-nav="planejador"><span class="nav-icon">☷</span><span>3 dias</span></button>
+      </nav>
+    </div>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="./app.js?v=20261112a"></script>
+  </body>
+</html>
