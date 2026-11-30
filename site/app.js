@@ -54,7 +54,7 @@ function renderizarReceita(r) {
       ${imagem(r, 'receita-foto', 'eager')}
       <div class="receita-cabecalho">
         <span class="momento">${esc(r.categoria === 'doces' ? 'Doce' : 'Salgada')} · ${esc(r.momento)}</span>
-        <h1>${esc(r.titulo)}</h1>
+        <h1 tabindex="-1">${esc(r.titulo)}</h1>
         <dl class="ficha">${dados.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
         <ul class="nutrientes">${(r.nutrientes || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul>
         ${fonte}
@@ -63,55 +63,87 @@ function renderizarReceita(r) {
     <div class="receita-corpo">${montarSecoes(r).map(secaoHtml).join('')}</div>`;
 }
 
+// true quando a receita aberta veio da lista: aí "Voltar" usa o histórico e o botão voltar do celular sai do app.
+let veioDaLista = false;
+let idAberto = null;
+
 function mostrar(rota) {
   const receita = rota.tela === 'receita' ? receitas.find((r) => r.id === rota.id) : null;
   const naReceita = Boolean(receita);
-  if (naReceita && !$('#tela-lista').hidden) rolagemDaLista = window.scrollY;
+  const listaVisivel = !$('#tela-lista').hidden;
+  if (naReceita && listaVisivel) rolagemDaLista = window.scrollY;
   $('#aviso').hidden = !(rota.tela === 'receita' && !receita);
   $('#aviso').textContent = 'Receita não encontrada. Veja as outras receitas abaixo.';
   $('#tela-lista').hidden = naReceita;
   $('#tela-receita').hidden = !naReceita;
   if (naReceita) {
+    veioDaLista = listaVisivel;
+    idAberto = receita.id;
     renderizarReceita(receita);
     document.title = `${receita.titulo} — NutriFlow`;
     window.scrollTo(0, 0);
+    $('#tela-receita h1').focus({ preventScroll: true });
   } else {
     document.title = TITULO_PADRAO;
     window.scrollTo(0, rolagemDaLista);
+    const cartao = idAberto && document.querySelector(`.cartao[href="#receita/${encodeURIComponent(idAberto)}"]`);
+    if (cartao) cartao.focus({ preventScroll: true });
+    idAberto = null;
   }
 }
 
+function esconderAviso() {
+  $('#aviso').hidden = true;
+}
+
+function marcar(botoes, ativo, classe) {
+  botoes.forEach((b) => {
+    b.classList.toggle(classe, b === ativo);
+    b.setAttribute('aria-pressed', String(b === ativo));
+  });
+}
+
 function ativarChips(seletor, chave) {
-  document.querySelectorAll(`${seletor} .chip`).forEach((chip) => {
+  const chips = [...document.querySelectorAll(`${seletor} .chip`)];
+  chips.forEach((chip) => {
     chip.addEventListener('click', () => {
       estado[chave] = chip.dataset.valor;
-      document.querySelectorAll(`${seletor} .chip`).forEach((c) => c.classList.toggle('ativo', c === chip));
+      marcar(chips, chip, 'ativo');
+      esconderAviso();
       renderizarLista();
     });
   });
 }
 
 function ligarEventos() {
-  document.querySelectorAll('.aba').forEach((aba) => {
+  const abas = [...document.querySelectorAll('.aba')];
+  abas.forEach((aba) => {
     aba.addEventListener('click', () => {
       estado.categoria = aba.dataset.categoria;
-      document.querySelectorAll('.aba').forEach((a) => {
-        a.classList.toggle('ativa', a === aba);
-        a.setAttribute('aria-selected', String(a === aba));
-      });
+      marcar(abas, aba, 'ativa');
+      esconderAviso();
       renderizarLista();
     });
   });
   ativarChips('#filtro-tempo', 'tempo');
   ativarChips('#filtro-momento', 'momento');
-  $('#busca').addEventListener('input', (e) => { estado.busca = e.target.value; renderizarLista(); });
+  $('#busca').addEventListener('input', (e) => { estado.busca = e.target.value; esconderAviso(); renderizarLista(); });
   $('#limpar').addEventListener('click', () => {
     Object.assign(estado, { tempo: 'todos', momento: 'todos', busca: '' });
     $('#busca').value = '';
     for (const id of ['#filtro-tempo', '#filtro-momento']) {
-      document.querySelectorAll(`${id} .chip`).forEach((c) => c.classList.toggle('ativo', c.dataset.valor === 'todos'));
+      const chips = [...document.querySelectorAll(`${id} .chip`)];
+      marcar(chips, chips.find((c) => c.dataset.valor === 'todos'), 'ativo');
     }
+    esconderAviso();
     renderizarLista();
+  });
+  // "Voltar": se a receita foi aberta pela lista, volta no histórico (não empilha uma entrada nova).
+  $('#tela-receita').addEventListener('click', (e) => {
+    if (!e.target.closest('.voltar')) return;
+    e.preventDefault();
+    if (veioDaLista) history.back();
+    else location.hash = '';
   });
   // Foto que não carrega: troca pela foto padrão da categoria.
   document.addEventListener('error', (e) => {

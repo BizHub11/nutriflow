@@ -76,7 +76,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 20px 48px; }
 .filtro { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .filtro-rotulo {
   flex: none; width: 70px;
-  font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #8d969e;
+  font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--suave);
 }
 .chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px; }
 .chips::-webkit-scrollbar { display: none; }

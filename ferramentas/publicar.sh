@@ -7,8 +7,10 @@ cd "$(dirname "$0")/.."
 PROJETO="${NUTRIFLOW_PROJETO:-nutriflow}"
 
 python3 -m ferramentas.validar
-python3 -m unittest discover -s ferramentas/testes -t . >/dev/null 2>&1 || { echo "Testes das ferramentas falharam."; exit 1; }
-npm test >/dev/null 2>&1 || { echo "Testes do app falharam."; exit 1; }
+SAIDA="$(mktemp)"
+python3 -m unittest discover -s ferramentas/testes -t . >"$SAIDA" 2>&1 || { cat "$SAIDA"; echo "Testes das ferramentas falharam."; exit 1; }
+npm test >"$SAIDA" 2>&1 || { cat "$SAIDA"; echo "Testes do app falharam."; exit 1; }
+rm -f "$SAIDA"
 
 # Lê só as duas chaves do Cloudflare, sem executar o .env como código.
 CHAVES="$(python3 -m ferramentas.gerar_foto exportar-env)"

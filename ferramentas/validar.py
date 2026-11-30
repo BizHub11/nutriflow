@@ -97,8 +97,11 @@ def validar_receita(r, pasta_site):
         if not isinstance(url, str) or not url.startswith(("http://", "https://")):
             erro("url da fonte inválida")
     foto = r.get("foto")
+    pasta_fotos = (pasta_site / "fotos").resolve()
     if not isinstance(foto, str) or not (pasta_site / foto).is_file():
         erro(f"foto não encontrada ({foto!r})")
+    elif (pasta_site / foto).resolve().parent != pasta_fotos:
+        erro(f"foto deve ficar em fotos/ ({foto!r})")
     return erros
 
 

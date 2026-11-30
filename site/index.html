@@ -32,29 +32,29 @@
           <input id="busca" type="search" autocomplete="off" placeholder="Buscar por receita ou ingrediente">
         </label>
 
-        <div class="abas" role="tablist" aria-label="Tipo de receita">
-          <button class="aba ativa" type="button" role="tab" aria-selected="true" data-categoria="salgadas">Salgadas</button>
-          <button class="aba" type="button" role="tab" aria-selected="false" data-categoria="doces">Doces</button>
+        <div class="abas" role="group" aria-label="Tipo de receita">
+          <button class="aba ativa" type="button" aria-pressed="true" data-categoria="salgadas">Salgadas</button>
+          <button class="aba" type="button" aria-pressed="false" data-categoria="doces">Doces</button>
         </div>
 
         <div class="filtro">
           <span class="filtro-rotulo">Tempo</span>
-          <div class="chips" id="filtro-tempo">
-            <button class="chip ativo" type="button" data-valor="todos">Tudo</button>
-            <button class="chip" type="button" data-valor="10">&lt; 10 min</button>
-            <button class="chip" type="button" data-valor="20">&lt; 20 min</button>
-            <button class="chip" type="button" data-valor="30">&lt; 30 min</button>
-            <button class="chip" type="button" data-valor="mais-30">&gt; 30 min</button>
+          <div class="chips" id="filtro-tempo" role="group" aria-label="Tempo de preparo">
+            <button class="chip ativo" type="button" aria-pressed="true" data-valor="todos">Tudo</button>
+            <button class="chip" type="button" aria-pressed="false" data-valor="10">Até 10 min</button>
+            <button class="chip" type="button" aria-pressed="false" data-valor="20">Até 20 min</button>
+            <button class="chip" type="button" aria-pressed="false" data-valor="30">Até 30 min</button>
+            <button class="chip" type="button" aria-pressed="false" data-valor="mais-30">Mais de 30 min</button>
           </div>
         </div>
         <div class="filtro">
           <span class="filtro-rotulo">Momento</span>
-          <div class="chips" id="filtro-momento">
-            <button class="chip ativo" type="button" data-valor="todos">Todos</button>
-            <button class="chip" type="button" data-valor="café">Café</button>
-            <button class="chip" type="button" data-valor="almoço/jantar">Almoço/Jantar</button>
-            <button class="chip" type="button" data-valor="lanche">Lanche</button>
-            <button class="chip" type="button" data-valor="pré/pós-treino">Pré/Pós-Treino</button>
+          <div class="chips" id="filtro-momento" role="group" aria-label="Momento do dia">
+            <button class="chip ativo" type="button" aria-pressed="true" data-valor="todos">Todos</button>
+            <button class="chip" type="button" aria-pressed="false" data-valor="café">Café</button>
+            <button class="chip" type="button" aria-pressed="false" data-valor="almoço/jantar">Almoço/Jantar</button>
+            <button class="chip" type="button" aria-pressed="false" data-valor="lanche">Lanche</button>
+            <button class="chip" type="button" aria-pressed="false" data-valor="pré/pós-treino">Pré/Pós-Treino</button>
           </div>
         </div>
       </div>

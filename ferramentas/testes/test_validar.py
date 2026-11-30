@@ -114,6 +114,11 @@ class TestValidar(unittest.TestCase):
     def test_tempo_total_positivo(self):
         self.assertErro(self.erros_com(tempoTotal=-5), "tempoTotal deve ser maior que zero")
 
+    def test_foto_fora_da_pasta_de_fotos(self):
+        (self.site / "solta.jpg").write_bytes(b"x")
+        self.assertErro(self.erros_com(foto="solta.jpg"), "foto deve ficar em fotos/")
+        self.assertErro(self.erros_com(foto="fotos/../solta.jpg"), "foto deve ficar em fotos/")
+
     def test_url_da_fonte_invalida(self):
         self.assertErro(self.erros_com(fonte={"nome": "X", "url": "javascript:alert(1)"}),
                         "url da fonte inválida")

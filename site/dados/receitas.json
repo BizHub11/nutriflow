@@ -186,7 +186,7 @@
     "titulo": "Balinhas de goma de chia",
     "categoria": "doces",
     "momento": "lanche",
-    "tempoTotal": 30,
+    "tempoTotal": 150,
     "tempoAtivo": null,
     "rendimento": "12 balinhas",
     "nutrientes": [
@@ -1485,7 +1485,7 @@
     "titulo": "Cheesecake de Chocolate Fit",
     "categoria": "doces",
     "momento": "lanche",
-    "tempoTotal": 50,
+    "tempoTotal": 230,
     "tempoAtivo": 15,
     "rendimento": "Consulte as quantidades da ficha técnica anexada.",
     "nutrientes": [
@@ -1520,7 +1520,7 @@
       "Asse a 160 °C e gele por 3 horas."
     ],
     "substituicoes": "Troque a ricota por cream cheese light; a base pode ser de aveia com óleo de coco.",
-    "dica": "O tempo total não inclui as 3 horas de geladeira: prepare na véspera.",
+    "dica": "Prepare na véspera: ela precisa de 3 horas de geladeira.",
     "fonte": null,
     "foto": "fotos/cheesecake-de-chocolate-fit.webp",
     "descricaoFoto": "",
@@ -3422,7 +3422,7 @@
     "titulo": "Mousse de 3 ingredientes",
     "categoria": "doces",
     "momento": "lanche",
-    "tempoTotal": 15,
+    "tempoTotal": 135,
     "tempoAtivo": null,
     "rendimento": "2 taças",
     "nutrientes": [
@@ -3933,7 +3933,7 @@
     "titulo": "Palha Italiana de Banana Fit",
     "categoria": "doces",
     "momento": "lanche",
-    "tempoTotal": 20,
+    "tempoTotal": 50,
     "tempoAtivo": 10,
     "rendimento": "Consulte as quantidades da ficha técnica anexada.",
     "nutrientes": [
