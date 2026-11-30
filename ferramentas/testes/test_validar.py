@@ -1,0 +1,98 @@
+import copy
+import tempfile
+import unittest
+from pathlib import Path
+
+from ferramentas.validar import validar
+
+RECEITA_OK = {
+    "id": "a",
+    "titulo": "Receita A",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 20,
+    "tempoAtivo": 10,
+    "rendimento": "2 porções",
+    "nutrientes": ["Proteína do ovo"],
+    "ingredientes": ["2 ovos"],
+    "utensilios": [],
+    "antesDeComecar": "",
+    "calor": "",
+    "passos": ["Bata os ovos."],
+    "resumo": ["Bata os ovos."],
+    "substituicoes": "",
+    "fonte": None,
+    "foto": "fotos/a.jpg",
+    "descricaoFoto": "",
+    "adicionadaEm": None,
+}
+
+
+class TestValidar(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.site = Path(self._tmp.name)
+        (self.site / "fotos").mkdir()
+        for nome in ("_padrao-salgadas.webp", "_padrao-doces.webp", "a.jpg"):
+            (self.site / "fotos" / nome).write_bytes(b"x")
+
+    def tearDown(self):
+        self._tmp.cleanup()
+
+    def erros_com(self, **mudancas):
+        receita = copy.deepcopy(RECEITA_OK)
+        receita.update(mudancas)
+        return validar([receita], self.site)
+
+    def assertErro(self, erros, trecho):
+        self.assertTrue(any(trecho in e for e in erros), f"{trecho!r} não está em {erros}")
+
+    def test_receita_valida_nao_tem_erros(self):
+        self.assertEqual(validar([copy.deepcopy(RECEITA_OK)], self.site), [])
+
+    def test_id_repetido(self):
+        self.assertErro(validar([copy.deepcopy(RECEITA_OK), copy.deepcopy(RECEITA_OK)], self.site),
+                        "id repetido: a")
+
+    def test_foto_inexistente(self):
+        self.assertErro(self.erros_com(foto="fotos/nao-existe.jpg"), "foto não encontrada")
+
+    def test_tempo_ativo_maior_que_total(self):
+        self.assertErro(self.erros_com(tempoAtivo=30, tempoTotal=20), "tempoAtivo maior que tempoTotal")
+
+    def test_tempo_total_texto(self):
+        self.assertErro(self.erros_com(tempoTotal="20"), "tempoTotal deve ser número")
+
+    def test_categoria_invalida(self):
+        self.assertErro(self.erros_com(categoria="bebidas"), "categoria inválida")
+
+    def test_momento_invalido(self):
+        self.assertErro(self.erros_com(momento="jantar"), "momento inválido")
+
+    def test_sem_ingredientes(self):
+        self.assertErro(self.erros_com(ingredientes=[]), "sem ingredientes")
+
+    def test_sem_passos(self):
+        self.assertErro(self.erros_com(passos=[]), "sem passos")
+
+    def test_resumo_com_quatro_passos(self):
+        self.assertErro(self.erros_com(resumo=["a", "b", "c", "d"]), "resumo deve ter de 1 a 3 passos")
+
+    def test_texto_modelo(self):
+        self.assertErro(self.erros_com(nutrientes=["Ingredientes da receita"]), "texto-modelo")
+
+    def test_url_da_fonte_invalida(self):
+        self.assertErro(self.erros_com(fonte={"nome": "X", "url": "javascript:alert(1)"}),
+                        "url da fonte inválida")
+
+    def test_id_com_espaco(self):
+        self.assertErro(self.erros_com(id="Com Espaço"),
+                        "id deve ter só letras minúsculas, números e hífens")
+
+    def test_foto_padrao_ausente(self):
+        (self.site / "fotos" / "_padrao-doces.webp").unlink()
+        self.assertErro(validar([copy.deepcopy(RECEITA_OK)], self.site), "foto padrão ausente")
+
+
+if __name__ == "__main__":
+    unittest.main()

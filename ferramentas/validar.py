@@ -1,0 +1,104 @@
+"""Confere site/dados/receitas.json e as fotos.
+
+Uso: python3 -m ferramentas.validar
+"""
+import json
+import re
+import sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+CATEGORIAS = {"salgadas", "doces"}
+MOMENTOS = {"café", "almoço/jantar", "lanche", "pré/pós-treino"}
+TEXTOS_MODELO = (
+    "Ingredientes da receita",
+    "Preparo caseiro",
+    "Variedade no prato",
+    "Separe os ingredientes e deixe",
+    "Adapte os ingredientes conforme sua rotina",
+)
+FOTOS_PADRAO = ("fotos/_padrao-salgadas.webp", "fotos/_padrao-doces.webp")
+ID_VALIDO = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
+
+
+def _e_numero(valor):
+    return isinstance(valor, (int, float)) and not isinstance(valor, bool)
+
+
+def _textos(receita):
+    for campo in ("nutrientes", "resumo", "passos"):
+        yield from (t for t in receita.get(campo) or [] if isinstance(t, str))
+    for campo in ("substituicoes", "antesDeComecar"):
+        if isinstance(receita.get(campo), str):
+            yield receita[campo]
+
+
+def validar_receita(r, pasta_site):
+    nome = r.get("id") or r.get("titulo") or "(sem id)"
+    erros = []
+
+    def erro(msg):
+        erros.append(f"{nome}: {msg}")
+
+    if not isinstance(r.get("id"), str) or not ID_VALIDO.match(r["id"]):
+        erro("id deve ter só letras minúsculas, números e hífens")
+    if not (r.get("titulo") or "").strip():
+        erro("sem título")
+    if r.get("categoria") not in CATEGORIAS:
+        erro(f"categoria inválida ({r.get('categoria')!r})")
+    if r.get("momento") not in MOMENTOS:
+        erro(f"momento inválido ({r.get('momento')!r})")
+    if not _e_numero(r.get("tempoTotal")):
+        erro("tempoTotal deve ser número")
+    ativo = r.get("tempoAtivo")
+    if ativo is not None and not _e_numero(ativo):
+        erro("tempoAtivo deve ser número ou null")
+    elif _e_numero(ativo) and _e_numero(r.get("tempoTotal")) and ativo > r["tempoTotal"]:
+        erro("tempoAtivo maior que tempoTotal")
+    if not r.get("ingredientes"):
+        erro("sem ingredientes")
+    if not r.get("passos"):
+        erro("sem passos")
+    if not 1 <= len(r.get("resumo") or []) <= 3:
+        erro("resumo deve ter de 1 a 3 passos")
+    if not r.get("nutrientes"):
+        erro("sem nutrientes")
+    for texto in _textos(r):
+        if any(modelo in texto for modelo in TEXTOS_MODELO):
+            erro(f"texto-modelo: {texto[:60]!r}")
+            break
+    fonte = r.get("fonte")
+    if fonte is not None:
+        url = fonte.get("url") if isinstance(fonte, dict) else None
+        if not isinstance(url, str) or not url.startswith(("http://", "https://")):
+            erro("url da fonte inválida")
+    foto = r.get("foto")
+    if not isinstance(foto, str) or not (pasta_site / foto).is_file():
+        erro(f"foto não encontrada ({foto!r})")
+    return erros
+
+
+def validar(receitas, pasta_site):
+    pasta_site = Path(pasta_site)
+    erros = [f"foto padrão ausente: {p}" for p in FOTOS_PADRAO if not (pasta_site / p).is_file()]
+    vistos = set()
+    for r in receitas:
+        if r.get("id") in vistos:
+            erros.append(f"id repetido: {r.get('id')}")
+        vistos.add(r.get("id"))
+        erros.extend(validar_receita(r, pasta_site))
+    return erros
+
+
+def main():
+    pasta_site = RAIZ / "site"
+    receitas = json.loads((pasta_site / "dados" / "receitas.json").read_text(encoding="utf-8"))
+    erros = validar(receitas, pasta_site)
+    for e in erros:
+        print(e)
+    print(f"{len(receitas)} receitas, {len(erros)} erros")
+    sys.exit(1 if erros else 0)
+
+
+if __name__ == "__main__":
+    main()
