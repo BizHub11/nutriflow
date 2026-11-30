@@ -3736,6 +3736,60 @@
     "adicionadaEm": null
   },
   {
+    "id": "omelete-enrolada-de-cenoura-e-abobrinha",
+    "titulo": "Omelete enrolada de cenoura e abobrinha",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 15,
+    "tempoAtivo": 10,
+    "rendimento": "",
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Betacaroteno da cenoura",
+      "Cálcio do queijo"
+    ],
+    "ingredientes": [
+      "2 ovos",
+      "1 cenoura pequena ralada",
+      "½ abobrinha pequena ralada",
+      "Sal a gosto",
+      "1 colher (sopa) de amido de milho",
+      "Queijo muçarela para o recheio",
+      "Óleo ou azeite para untar a frigideira"
+    ],
+    "utensilios": [
+      "Tigela",
+      "Ralador",
+      "Frigideira antiaderente",
+      "Espátula"
+    ],
+    "antesDeComecar": "",
+    "calor": "Fogão, em frigideira untada",
+    "passos": [
+      "Quebre os ovos numa tigela.",
+      "Rale a cenoura e a abobrinha e junte aos ovos.",
+      "Acrescente o amido de milho e o sal e misture bem.",
+      "Unte a frigideira e espalhe a massa, cobrindo todo o fundo.",
+      "Quando dourar embaixo, vire com a espátula.",
+      "Cubra com fatias de muçarela, enrole a omelete ainda na frigideira e sirva em pedaços."
+    ],
+    "resumo": [
+      "Misture ovos, cenoura e abobrinha raladas, amido e sal.",
+      "Espalhe na frigideira untada e vire quando dourar.",
+      "Cubra com muçarela e enrole."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "Mamãe Vida Saudável — YouTube",
+      "url": "https://www.youtube.com/shorts/PrpNJ4MEQ1U"
+    },
+    "foto": "fotos/omelete-enrolada-de-cenoura-e-abobrinha.jpg",
+    "descricaoFoto": "A rolled vegetable omelette on a white plate: the outside is plain golden egg flecked with tiny orange bits of grated carrot and green bits of grated zucchini. It is cut in half, and melted mozzarella is visible only at the cut ends. No sauce and nothing on top. A whole carrot and a whole zucchini on the table beside the plate.",
+    "origemPreparo": "fonte",
+    "adicionadaEm": "2026-11-29"
+  },
+  {
     "id": "omelete-rapido",
     "titulo": "Omelete rápido",
     "categoria": "salgadas",
