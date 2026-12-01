@@ -9,7 +9,7 @@ App estático de receitas saudáveis e fitness, em português do Brasil, publica
   - `site/fotos/<id>.jpg|.webp` — uma foto por receita; `_padrao-salgadas.webp` e `_padrao-doces.webp` são as fotos reserva.
   - `site/js/receitas.js` — lógica pura (busca, filtros, rotas, escape, seções), testada no Node.
   - `site/app.js` — DOM e eventos. Todo texto vindo de receita passa por `escaparHtml`.
-- `ferramentas/` — Python só com biblioteca padrão: `validar.py`, `gerar_foto.py`, `aplicar_revisao.py`, `migrar.py` (uso único), `publicar.sh`, `estilo-fotos.md`.
+- `ferramentas/` — Python só com biblioteca padrão: `validar.py`, `gerar_foto.py`, `aplicar_revisao.py`, `migrar.py` (uso único), `publicar.sh`, `estilo-fotos.md`, `gerar_icones.py` (ícones do app).
 - `testes/` (Node) e `ferramentas/testes/` (unittest).
 - `DESIGN.md` — identidade visual "Feira" (cores, fontes, marca, layout). Consulte antes de mexer no visual.
 - `docs/specs/` e `docs/plans/` — desenho e plano aprovados. `legado/` — versão antiga do Manus, só consulta.
@@ -22,6 +22,7 @@ python3 -m unittest discover -s ferramentas/testes -t .      # testes das ferram
 npm test                                                     # testes do app
 python3 -m ferramentas.gerar_foto gerar <id> "<descrição em inglês>" -n 3
 python3 -m ferramentas.gerar_foto finalizar rascunhos/fotos/<id>-<n>.jpg <id>
+python3 -m ferramentas.gerar_icones                       # refaz favicon.ico/png e ícone do iPhone
 ferramentas/publicar.sh                                      # valida, testa e publica site/
 ```
 App local: `preview_start` com a configuração `nutriflow` (serve só `site/` na porta 8080).

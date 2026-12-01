@@ -26,8 +26,8 @@ Branco sobre tomate tem contraste ≥ 5:1 (ok para texto). Não usar texto branc
 
 ## Marca
 - Desenho vetorial inline no `site/index.html` (`.marca-folha` + `.marca-nome`): folha tomate com nervura branca e onda verde-couve; texto "nutri" tomate + "flow" couve em Bricolage 800.
-- Ícones: `site/favicon.svg` (principal), `site/favicon.png` (64 px) e `site/marca/icone.png` (180 px, tela inicial do iPhone).
-- Arquivos antigos em `site/marca/*.webp|png` não são mais usados.
+- Ícones (folha tomate + onda couve, traços engrossados para tamanho pequeno): `site/favicon.svg` (navegadores modernos), `site/favicon.ico` (16/32/48 px, Safari e antigos), `site/favicon.png` (32 px) e `site/marca/icone.png` (180 px com fundo branco, tela inicial do iPhone). Gerados por `python3 -m ferramentas.gerar_icones`; ao mudar o desenho, atualize o SVG e os pontos no script, e suba o `?v=` dos ícones no `index.html`.
+- Arquivos antigos em `site/marca/` (`*.webp` e `Logo_NutriFlow_com_Folha_e_Ondas-removebg-preview.png`) não são mais usados.
 
 ## Formas e layout
 - Pílula (`999px`) em todos os botões, abas, chips e selos. Blocos com raio 28px; fotos com raio 20px.
