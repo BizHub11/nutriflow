@@ -48,6 +48,9 @@ const temLista = (v) => Array.isArray(v) && v.length > 0;
 
 const NOTA_PREPARO_NUTRIFLOW = 'Preparo elaborado pelo NutriFlow a partir dos ingredientes.';
 
+// Onde cada seção fica na página da receita (no computador: resumo em cima, ingredientes ao lado).
+const COLUNAS = { 'Em resumo': 'topo', Ingredientes: 'lado', 'Utensílios': 'lado' };
+
 export function montarSecoes(r) {
   const secoes = [
     ['Em resumo', 'passos', r.resumo, temLista],
@@ -62,7 +65,7 @@ export function montarSecoes(r) {
   return secoes
     .filter(([, , conteudo, tem]) => tem(conteudo))
     .map(([titulo, tipo, conteudo]) => {
-      const secao = { titulo, tipo, conteudo };
+      const secao = { titulo, tipo, conteudo, coluna: COLUNAS[titulo] || 'principal' };
       if (titulo === 'Modo de preparo' && r.origemPreparo === 'nutriflow') secao.nota = NOTA_PREPARO_NUTRIFLOW;
       return secao;
     });

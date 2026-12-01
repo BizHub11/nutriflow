@@ -63,7 +63,7 @@ test('lerRota não quebra com link truncado', () => {
 
 test('montarSecoes abre com o resumo da receita', () => {
   const secoes = montarSecoes({ resumo: ['Bata.', 'Asse.'], ingredientes: ['2 ovos'], passos: ['Bata tudo.'] });
-  assert.deepEqual(secoes[0], { titulo: 'Em resumo', tipo: 'passos', conteudo: ['Bata.', 'Asse.'] });
+  assert.deepEqual(secoes[0], { titulo: 'Em resumo', tipo: 'passos', conteudo: ['Bata.', 'Asse.'], coluna: 'topo' });
 });
 
 test('escaparHtml neutraliza HTML', () => {
@@ -89,4 +89,16 @@ test('montarSecoes omite seções vazias', () => {
   assert.ok(!nomes.includes('Dica'));
   assert.ok(nomes.includes('Substituições'));
   assert.deepEqual(nomes, ['Ingredientes', 'Forno / calor', 'Modo de preparo', 'Substituições']);
+});
+
+test('montarSecoes diz em que coluna cada seção fica', () => {
+  const secoes = montarSecoes({
+    resumo: ['Bata.'], ingredientes: ['2 ovos'], utensilios: ['Tigela'], antesDeComecar: 'Pré-aqueça.',
+    calor: 'Forno a 180 °C', passos: ['Bata.'], substituicoes: 'Troque X.', dica: 'Sirva quente.',
+  });
+  const colunas = Object.fromEntries(secoes.map((s) => [s.titulo, s.coluna]));
+  assert.deepEqual(colunas, {
+    'Em resumo': 'topo', Ingredientes: 'lado', 'Utensílios': 'lado', 'Antes de começar': 'principal',
+    'Forno / calor': 'principal', 'Modo de preparo': 'principal', 'Substituições': 'principal', Dica: 'principal',
+  });
 });

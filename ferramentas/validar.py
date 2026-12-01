@@ -21,6 +21,7 @@ TEXTOS_MODELO = (
     "Finalize e sirva após o tempo informado",
     "Separe os ingredientes e organize os utensílios",
     "Ficha técnica incorporada",
+    "ficha técnica anexada",
 )
 ORIGENS_PREPARO = {"fonte", "nutriflow"}
 LISTAS_DE_TEXTO = ("ingredientes", "passos", "nutrientes", "resumo", "utensilios")
@@ -37,7 +38,7 @@ def _e_numero(valor):
 def _textos(receita):
     for campo in ("nutrientes", "resumo", "passos"):
         yield from (t for t in receita.get(campo) or [] if isinstance(t, str))
-    for campo in ("substituicoes", "antesDeComecar", "dica"):
+    for campo in ("rendimento", "substituicoes", "antesDeComecar", "dica"):
         if isinstance(receita.get(campo), str):
             yield receita[campo]
 

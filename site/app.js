@@ -1,4 +1,4 @@
-import { filtrar, lerRota, escaparHtml as esc, montarSecoes } from './js/receitas.js';
+import { filtrar, lerRota, escaparHtml as esc, montarSecoes } from './js/receitas.js?v=2';
 
 const TITULO_PADRAO = document.title;
 const estado = { categoria: 'salgadas', tempo: 'todos', momento: 'todos', busca: '' };
@@ -30,13 +30,15 @@ function renderizarLista() {
   $('#vazio').hidden = achadas.length !== 0;
 }
 
+const classeSecao = (titulo) => `secao-${titulo.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '')}`;
+
 function secaoHtml({ titulo, tipo, conteudo, nota }) {
   let corpo;
   if (tipo === 'lista') corpo = `<ul>${conteudo.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>`;
   else if (tipo === 'passos') corpo = `<ol class="passos">${conteudo.map((p) => `<li>${esc(p)}</li>`).join('')}</ol>`;
   else corpo = `<p>${esc(conteudo)}</p>`;
   const aviso = nota ? `<p class="nota-secao">${esc(nota)}</p>` : '';
-  return `<section class="secao"><h2>${esc(titulo)}</h2>${corpo}${aviso}</section>`;
+  return `<section class="secao ${classeSecao(titulo)}"><h2>${esc(titulo)}</h2>${corpo}${aviso}</section>`;
 }
 
 function renderizarReceita(r) {
@@ -48,6 +50,11 @@ function renderizarReceita(r) {
   const fonte = r.fonte && /^https?:\/\//.test(r.fonte.url)
     ? `<p class="fonte">Fonte: <a href="${esc(r.fonte.url)}" target="_blank" rel="noopener noreferrer">${esc(r.fonte.nome || r.fonte.url)} ↗</a></p>`
     : '';
+  const secoes = montarSecoes(r);
+  const grupo = (coluna, classe) => {
+    const html = secoes.filter((s) => s.coluna === coluna).map(secaoHtml).join('');
+    return html ? `<div class="${classe}">${html}</div>` : '';
+  };
   $('#tela-receita').innerHTML = `
     <a class="voltar" href="#">← Voltar às receitas</a>
     <div class="receita-topo">
@@ -60,7 +67,11 @@ function renderizarReceita(r) {
         ${fonte}
       </div>
     </div>
-    <div class="receita-corpo">${montarSecoes(r).map(secaoHtml).join('')}</div>`;
+    <div class="receita-corpo">
+      ${grupo('topo', 'receita-resumo')}
+      ${grupo('lado', 'receita-lado')}
+      ${grupo('principal', 'receita-principal')}
+    </div>`;
 }
 
 // true quando a receita aberta veio da lista: aí "Voltar" usa o histórico e o botão voltar do celular sai do app.

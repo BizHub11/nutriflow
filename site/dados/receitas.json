@@ -6,7 +6,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 27,
     "tempoAtivo": 7,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da abobrinha",
       "Cálcio do parmesão",
@@ -50,7 +50,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 35,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Fibras da aveia",
@@ -96,7 +96,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 23,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína magra",
       "Fibras do milho e da ervilha",
@@ -144,7 +144,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 10,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras boas do abacate",
       "Proteína do ovo",
@@ -286,7 +286,7 @@
     "momento": "lanche",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Antioxidantes do cacau",
       "Proteína do whey",
@@ -331,7 +331,7 @@
     "momento": "café",
     "tempoTotal": 28,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do presunto e do queijo",
       "Fibras do pão integral",
@@ -377,7 +377,7 @@
     "momento": "lanche",
     "tempoTotal": 13,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do leite",
       "Cálcio",
@@ -421,7 +421,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 13,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Cálcio do queijo",
@@ -466,7 +466,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 35,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da berinjela",
       "Proteína do ovo e do queijo",
@@ -513,7 +513,7 @@
     "momento": "lanche",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da chia e do trigo integral",
       "Ômega-3 da chia",
@@ -558,7 +558,7 @@
     "momento": "lanche",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína dos ovos",
       "Gorduras boas das amêndoas",
@@ -604,7 +604,7 @@
     "momento": "lanche",
     "tempoTotal": 15,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do leite",
       "Cálcio",
@@ -646,7 +646,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 37,
     "tempoAtivo": 12,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína vegetal da quinoa",
       "Fibras",
@@ -692,7 +692,7 @@
     "momento": "lanche",
     "tempoTotal": 50,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras boas das amêndoas",
       "Antioxidantes do cacau",
@@ -739,7 +739,7 @@
     "momento": "lanche",
     "tempoTotal": 38,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras do coco",
       "Proteína dos ovos",
@@ -785,7 +785,7 @@
     "momento": "lanche",
     "tempoTotal": 40,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia",
       "Vitamina C do limão",
@@ -830,7 +830,7 @@
     "momento": "lanche",
     "tempoTotal": 42,
     "tempoAtivo": 12,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia e do coco",
       "Antioxidantes do cacau",
@@ -877,7 +877,7 @@
     "momento": "lanche",
     "tempoTotal": 45,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Potássio da banana",
       "Fibras da aveia",
@@ -925,7 +925,7 @@
     "momento": "lanche",
     "tempoTotal": 45,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do leite",
       "Cálcio",
@@ -1020,7 +1020,7 @@
     "momento": "lanche",
     "tempoTotal": 25,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Potássio da banana",
       "Antioxidantes do cacau",
@@ -1063,7 +1063,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 40,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Vitamina C do brócolis",
       "Proteína dos ovos",
@@ -1164,7 +1164,7 @@
     "momento": "lanche",
     "tempoTotal": 35,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Antioxidantes do cacau",
       "Gorduras boas do amendoim",
@@ -1210,7 +1210,7 @@
     "momento": "café",
     "tempoTotal": 2,
     "tempoAtivo": 2,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do iogurte e do whey",
       "Cálcio",
@@ -1252,7 +1252,7 @@
     "momento": "lanche",
     "tempoTotal": 90,
     "tempoAtivo": 20,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Vitamina C do caju",
       "Hidratação",
@@ -1295,7 +1295,7 @@
     "momento": "lanche",
     "tempoTotal": 10,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras boas do amendoim",
       "Proteína do leite",
@@ -1395,7 +1395,7 @@
     "momento": "lanche",
     "tempoTotal": 90,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Carboidrato do milho",
       "Cálcio do leite",
@@ -1441,7 +1441,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 35,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína da carne",
       "Ferro",
@@ -1487,7 +1487,7 @@
     "momento": "lanche",
     "tempoTotal": 230,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína da ricota",
       "Antioxidantes do cacau",
@@ -1534,7 +1534,7 @@
     "momento": "lanche",
     "tempoTotal": 40,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Betacaroteno da batata-doce",
       "Fibras",
@@ -1579,7 +1579,7 @@
     "momento": "lanche",
     "tempoTotal": 13,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Antioxidantes do cacau",
       "Fibras da chia",
@@ -1623,7 +1623,7 @@
     "momento": "lanche",
     "tempoTotal": 60,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras do coco",
       "Gorduras do coco",
@@ -1667,7 +1667,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 15,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Fibras da massa integral",
@@ -1711,7 +1711,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 40,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Betacaroteno da batata-doce",
       "Proteína do frango",
@@ -1758,7 +1758,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 28,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína vegetal da lentilha",
       "Ferro",
@@ -1805,7 +1805,7 @@
     "momento": "lanche",
     "tempoTotal": 40,
     "tempoAtivo": 20,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras boas da avelã",
       "Antioxidantes do cacau",
@@ -1849,7 +1849,7 @@
     "momento": "café",
     "tempoTotal": 12,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do ovo",
       "Fibras e vitaminas do cogumelo",
@@ -1894,7 +1894,7 @@
     "momento": "lanche",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras do milho",
       "Carboidrato",
@@ -1937,7 +1937,7 @@
     "momento": "café",
     "tempoTotal": 15,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Energia do milho",
       "Proteína do ovo",
@@ -2029,7 +2029,7 @@
     "momento": "café",
     "tempoTotal": 25,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Ômega-3 da sardinha",
       "Proteína do ovo",
@@ -2079,7 +2079,7 @@
     "momento": "lanche",
     "tempoTotal": 35,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do iogurte",
       "Cálcio",
@@ -2121,7 +2121,7 @@
     "momento": "lanche",
     "tempoTotal": 125,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Betacaroteno da abóbora",
       "Fibras",
@@ -2166,7 +2166,7 @@
     "momento": "lanche",
     "tempoTotal": 45,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Potássio da banana",
       "Fibras",
@@ -2210,7 +2210,7 @@
     "momento": "lanche",
     "tempoTotal": 15,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do leite",
       "Cálcio",
@@ -2302,7 +2302,7 @@
     "momento": "lanche",
     "tempoTotal": 30,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do leite",
       "Antioxidantes do cacau e do morango",
@@ -2343,7 +2343,7 @@
     "momento": "lanche",
     "tempoTotal": 5,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras do damasco",
       "Gorduras boas das nozes",
@@ -2385,7 +2385,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 42,
     "tempoAtivo": 12,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Betacaroteno da batata-doce",
       "Proteína do frango",
@@ -2430,7 +2430,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 27,
     "tempoAtivo": 12,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Betacaroteno da batata-doce",
       "Proteína da carne",
@@ -2478,7 +2478,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 37,
     "tempoAtivo": 12,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia",
       "Cálcio do queijo",
@@ -2523,7 +2523,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 18,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da abobrinha",
       "Licopeno do tomate",
@@ -2569,7 +2569,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 25,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína da carne",
       "Ferro",
@@ -2617,7 +2617,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 22,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína magra do peixe",
       "Fibras da aveia",
@@ -2661,7 +2661,7 @@
     "momento": "lanche",
     "tempoTotal": 170,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do iogurte",
       "Cálcio",
@@ -2705,7 +2705,7 @@
     "momento": "lanche",
     "tempoTotal": 27,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Antioxidantes da amora",
       "Vitamina C",
@@ -2748,7 +2748,7 @@
     "momento": "lanche",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Vitamina C da goiaba",
       "Fibras",
@@ -2791,7 +2791,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 25,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia",
       "Gorduras boas das sementes",
@@ -2882,7 +2882,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 22,
     "tempoAtivo": 12,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína magra do peixe",
       "Ômega-3",
@@ -2926,7 +2926,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do presunto e do queijo",
       "Cálcio",
@@ -2972,7 +2972,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 22,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína dos ovos",
       "Cálcio do queijo",
@@ -3017,7 +3017,7 @@
     "momento": "lanche",
     "tempoTotal": 315,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Colágeno da gelatina",
       "Fibras do coco",
@@ -3111,7 +3111,7 @@
     "momento": "pré/pós-treino",
     "tempoTotal": 5,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Antioxidantes do açaí",
       "Potássio da banana",
@@ -3202,7 +3202,7 @@
     "momento": "lanche",
     "tempoTotal": 7,
     "tempoAtivo": 2,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia",
       "Potássio da banana",
@@ -3246,7 +3246,7 @@
     "momento": "café",
     "tempoTotal": 15,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do atum",
       "Ômega-3",
@@ -3288,7 +3288,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 5,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do ovo e do peito de peru",
       "Cálcio do queijo",
@@ -3333,7 +3333,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 5,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do iogurte",
       "Cálcio do parmesão",
@@ -3377,7 +3377,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do peixe",
       "Ômega-3",
@@ -3472,7 +3472,7 @@
     "momento": "lanche",
     "tempoTotal": 125,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras boas do abacate",
       "Proteína do iogurte",
@@ -3516,7 +3516,7 @@
     "momento": "lanche",
     "tempoTotal": 125,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Vitamina C do maracujá",
       "Proteína do iogurte",
@@ -3604,7 +3604,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 20,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Carboidrato da batata",
       "Potássio",
@@ -3648,7 +3648,7 @@
     "momento": "café",
     "tempoTotal": 9,
     "tempoAtivo": 4,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína dos ovos",
       "Betacaroteno da cenoura",
@@ -3892,7 +3892,7 @@
     "momento": "lanche",
     "tempoTotal": 10,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras boas do amendoim",
       "Proteína",
@@ -3935,7 +3935,7 @@
     "momento": "lanche",
     "tempoTotal": 50,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Amido resistente da biomassa",
       "Antioxidantes do cacau",
@@ -4029,7 +4029,7 @@
     "momento": "café",
     "tempoTotal": 10,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Potássio da banana",
       "Fibras da aveia",
@@ -4073,7 +4073,7 @@
     "momento": "café",
     "tempoTotal": 30,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Cálcio do queijo",
@@ -4219,7 +4219,7 @@
     "momento": "café",
     "tempoTotal": 43,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras dos farelos",
       "Proteína dos ovos e do iogurte",
@@ -4265,7 +4265,7 @@
     "momento": "café",
     "tempoTotal": 25,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia",
       "Proteína do iogurte e do ovo",
@@ -4310,7 +4310,7 @@
     "momento": "café",
     "tempoTotal": 5,
     "tempoAtivo": 2,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia",
       "Antioxidantes do cacau",
@@ -4356,7 +4356,7 @@
     "momento": "café",
     "tempoTotal": 10,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do ovo e dos queijos",
       "Cálcio",
@@ -4399,7 +4399,7 @@
     "momento": "café",
     "tempoTotal": 7,
     "tempoAtivo": 2,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do ovo",
       "Fibras da aveia",
@@ -4443,7 +4443,7 @@
     "momento": "lanche",
     "tempoTotal": 20,
     "tempoAtivo": 20,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras boas do pistache",
       "Proteína vegetal",
@@ -4485,7 +4485,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Fibras da aveia",
@@ -4530,7 +4530,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 5,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Cálcio da ricota",
@@ -4572,7 +4572,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 13,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína dos ovos",
       "Colina",
@@ -4614,7 +4614,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 20,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do peixe",
       "Vitamina C do abacaxi",
@@ -4711,7 +4711,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 15,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia",
       "Proteína do ovo",
@@ -4810,7 +4810,7 @@
     "momento": "lanche",
     "tempoTotal": 63,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da chia",
       "Ômega-3",
@@ -4853,7 +4853,7 @@
     "momento": "lanche",
     "tempoTotal": 190,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Cálcio do leite",
       "Antioxidantes do cacau",
@@ -4897,7 +4897,7 @@
     "momento": "lanche",
     "tempoTotal": 190,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras do coco",
       "Antioxidantes das frutas vermelhas",
@@ -4942,7 +4942,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 15,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Energia da mandioca",
       "Fibras",
@@ -4985,7 +4985,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 35,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína vegetal do grão-de-bico",
       "Fibras do trigo",
@@ -5032,7 +5032,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 45,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Betacaroteno da abóbora",
       "Fibras do trigo",
@@ -5077,7 +5077,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 40,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína dos ovos e do queijo",
       "Cálcio",
@@ -5122,7 +5122,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 40,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Gorduras boas das amêndoas",
       "Proteína do cottage",
@@ -5168,7 +5168,7 @@
     "momento": "café",
     "tempoTotal": 13,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras do pão integral",
       "Proteína do ovo",
@@ -5212,7 +5212,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 7,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do atum",
       "Ômega-3",
@@ -5255,7 +5255,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 18,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Vitamina C do brócolis",
       "Betacaroteno da cenoura",
@@ -5301,7 +5301,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Vitaminas do shitake",
       "Cálcio do parmesão",
@@ -5348,7 +5348,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 40,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Sem glúten",
       "Gorduras boas do azeite",
@@ -5447,7 +5447,7 @@
     "momento": "lanche",
     "tempoTotal": 15,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Vitamina C",
       "Fibras",
@@ -5493,7 +5493,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 20,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras do macarrão integral",
       "Proteína do atum ou frango",
@@ -5539,7 +5539,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 13,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína vegetal da quinoa",
       "Fibras",
@@ -5641,7 +5641,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 10,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Fibras da ervilha",
@@ -5686,7 +5686,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 5,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras das folhas",
       "Vitamina C",
@@ -5730,7 +5730,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 45,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Betacaroteno da batata-doce",
       "Proteína do frango",
@@ -5774,7 +5774,7 @@
     "momento": "pré/pós-treino",
     "tempoTotal": 28,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango e do ovo",
       "Gorduras boas das amêndoas",
@@ -5820,7 +5820,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 25,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Betacaroteno da cenoura",
@@ -5866,7 +5866,7 @@
     "momento": "café",
     "tempoTotal": 22,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína da carne",
       "Ferro",
@@ -5910,7 +5910,7 @@
     "momento": "café",
     "tempoTotal": 7,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango e do cottage",
       "Fibras do pão integral",
@@ -5955,7 +5955,7 @@
     "momento": "café",
     "tempoTotal": 7,
     "tempoAtivo": 7,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Fibras do pão multigrão",
@@ -5998,7 +5998,7 @@
     "momento": "café",
     "tempoTotal": 10,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína vegetal do homus",
       "Ferro do espinafre",
@@ -6042,7 +6042,7 @@
     "momento": "pré/pós-treino",
     "tempoTotal": 3,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do whey",
       "Fibras do farelo de aveia",
@@ -6084,7 +6084,7 @@
     "momento": "lanche",
     "tempoTotal": 35,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína vegetal",
       "Fibras",
@@ -6127,7 +6127,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 30,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Compostos sulfurados da cebola",
       "Cálcio do queijo",
@@ -6174,7 +6174,7 @@
     "momento": "lanche",
     "tempoTotal": 125,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Potássio da banana",
       "Gorduras boas do amendoim",
@@ -6215,7 +6215,7 @@
     "momento": "lanche",
     "tempoTotal": 5,
     "tempoAtivo": 5,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína vegetal da ora-pro-nóbis",
       "Ferro",
@@ -6256,7 +6256,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 50,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína dos ovos e da ricota",
       "Fibras dos legumes",
@@ -6304,7 +6304,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 40,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Vitamina C do repolho",
       "Proteína dos ovos",
@@ -6349,7 +6349,7 @@
     "momento": "lanche",
     "tempoTotal": 60,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína das claras",
       "Sem açúcar adicionado",
@@ -6391,7 +6391,7 @@
     "momento": "café",
     "tempoTotal": 8,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína dos ovos",
       "Cálcio do queijo",
@@ -6434,7 +6434,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 13,
     "tempoAtivo": 8,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Licopeno do tomate",
       "Cálcio dos queijos",
@@ -6478,7 +6478,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 45,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína da carne e dos ovos",
       "Ferro",
@@ -6525,7 +6525,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 65,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da farinha integral e da couve",
       "Proteína dos ovos e da ricota",
@@ -6572,7 +6572,7 @@
     "momento": "lanche",
     "tempoTotal": 60,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da aveia e da maçã",
       "Proteína dos ovos",
@@ -6619,7 +6619,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 40,
     "tempoAtivo": 10,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína dos ovos e da salsicha",
       "Cálcio do leite e do queijo",
@@ -6668,7 +6668,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 50,
     "tempoAtivo": 20,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango",
       "Fibras do pão integral",
@@ -6771,7 +6771,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 8,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do frango e do ovo",
       "Fibras da aveia",
@@ -6864,7 +6864,7 @@
     "momento": "lanche",
     "tempoTotal": 22,
     "tempoAtivo": 12,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do leite",
       "Antioxidantes do cacau",
@@ -6908,7 +6908,7 @@
     "momento": "lanche",
     "tempoTotal": 3,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Antioxidantes da pitaya",
       "Fibras",
@@ -6949,7 +6949,7 @@
     "momento": "lanche",
     "tempoTotal": 8,
     "tempoAtivo": 3,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Proteína do ovo",
       "Gorduras boas das amêndoas",
@@ -6994,7 +6994,7 @@
     "momento": "almoço/jantar",
     "tempoTotal": 20,
     "tempoAtivo": 15,
-    "rendimento": "Consulte as quantidades da ficha técnica anexada.",
+    "rendimento": "",
     "nutrientes": [
       "Fibras da farinha integral",
       "Proteína do frango",

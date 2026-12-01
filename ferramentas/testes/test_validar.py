@@ -88,6 +88,10 @@ class TestValidar(unittest.TestCase):
     def test_nota_interna_na_dica(self):
         self.assertErro(self.erros_com(dica="Ficha técnica incorporada do catálogo anexado."), "texto-modelo")
 
+    def test_rendimento_modelo(self):
+        self.assertErro(self.erros_com(rendimento="Consulte as quantidades da ficha técnica anexada."),
+                        "texto-modelo")
+
     def test_calor_longo_demais(self):
         self.assertErro(self.erros_com(calor="x" * 161), "calor longo demais")
 
