@@ -11,6 +11,7 @@ App estático de receitas saudáveis e fitness, em português do Brasil, publica
   - `site/app.js` — DOM e eventos. Todo texto vindo de receita passa por `escaparHtml`.
 - `ferramentas/` — Python só com biblioteca padrão: `validar.py`, `gerar_foto.py`, `aplicar_revisao.py`, `migrar.py` (uso único), `publicar.sh`, `estilo-fotos.md`.
 - `testes/` (Node) e `ferramentas/testes/` (unittest).
+- `DESIGN.md` — identidade visual "Feira" (cores, fontes, marca, layout). Consulte antes de mexer no visual.
 - `docs/specs/` e `docs/plans/` — desenho e plano aprovados. `legado/` — versão antiga do Manus, só consulta.
 - `rascunhos/` — fotos geradas e arquivos de trabalho (fora do git).
 
@@ -32,5 +33,7 @@ App local: `preview_start` com a configuração `nutriflow` (serve só `site/` n
 - **Fotos:** Cloudflare Workers AI, FLUX Schnell (gratuito). Gere 3 opções, olhe cada uma e descarte as com defeito (letras, objetos deformados, ingrediente errado). Fotos novas: JPEG 1200 px, qualidade 80.
 - **Publicar** só com o OK do dono. Antes, `validar` e os dois conjuntos de testes precisam passar (o `publicar.sh` já confere).
 - **TDD:** mudança de comportamento começa com teste que falha.
+- **Registro:** toda mudança importante (visual, estrutura, regras, comandos) deve ser gravada neste `CLAUDE.md` e, se for de visual, no `DESIGN.md`, no mesmo commit.
+- **Cache:** ao mudar CSS/JS, suba o `?v=N` em `site/index.html` e no import de `site/app.js`.
 - **Commits** em português, terminando com a linha de coautoria do Claude.
 - `wrangler pages deploy` publica no Pages clássico; não usar `--force` (só foi preciso para criar o projeto).

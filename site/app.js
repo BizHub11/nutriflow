@@ -1,4 +1,4 @@
-import { filtrar, lerRota, escaparHtml as esc, montarSecoes } from './js/receitas.js?v=2';
+import { filtrar, lerRota, escaparHtml as esc, montarSecoes } from './js/receitas.js?v=4';
 
 const TITULO_PADRAO = document.title;
 const estado = { categoria: 'salgadas', tempo: 'todos', momento: 'todos', busca: '' };
@@ -60,7 +60,7 @@ function renderizarReceita(r) {
     <div class="receita-topo">
       ${imagem(r, 'receita-foto', 'eager')}
       <div class="receita-cabecalho">
-        <span class="momento">${esc(r.categoria === 'doces' ? 'Doce' : 'Salgada')} · ${esc(r.momento)}</span>
+        <span class="momento">${esc(r.categoria === 'doces' ? 'Doce' : 'Salgada')}, para ${esc(r.momento)}</span>
         <h1 tabindex="-1">${esc(r.titulo)}</h1>
         <dl class="ficha">${dados.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
         <ul class="nutrientes">${(r.nutrientes || []).map((n) => `<li>${esc(n)}</li>`).join('')}</ul>
