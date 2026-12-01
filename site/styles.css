@@ -47,9 +47,13 @@ strong, b { font-weight: 540; }
 }
 
 /* Topo preto, largura toda; conteúdo alinhado à coluna central de 1180px. */
-.topo { background: var(--preto); padding: 10px max(20px, calc(50vw - 570px)); }
+.topo {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--branco); border-bottom: 1px solid var(--linha);
+  padding: 12px max(20px, calc(50vw - 570px));
+}
 .marca { display: inline-block; }
-.marca img { height: 52px; width: auto; }
+.marca img { height: 40px; width: auto; }
 
 main { max-width: 1180px; margin: 0 auto; padding: 0 20px 64px; }
 
@@ -188,12 +192,12 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 20px 64px; }
 
 /* Desktop: resumo em cima; ingredientes à esquerda (acompanham a rolagem); preparo à direita. */
 @media (min-width: 1100px) {
-  .marca img { height: 60px; }
+  .marca img { height: 46px; }
   .lista { grid-template-columns: repeat(3, 1fr); }
   .controles { grid-template-columns: auto 1fr; align-items: center; column-gap: 48px; }
   .controles .filtro:last-child { grid-column: 2; }
   .busca { grid-column: 1 / -1; }
   .receita-corpo { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 20px; align-items: start; }
   .receita-resumo { grid-column: 1 / -1; }
-  .receita-lado { position: sticky; top: 20px; }
+  .receita-lado { position: sticky; top: 92px; }
 }
