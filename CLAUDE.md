@@ -37,4 +37,5 @@ App local: `preview_start` com a configuração `nutriflow` (serve só `site/` n
 - **Registro:** toda mudança importante (visual, estrutura, regras, comandos) deve ser gravada neste `CLAUDE.md` e, se for de visual, no `DESIGN.md`, no mesmo commit.
 - **Cache:** ao mudar CSS/JS, suba o `?v=N` em `site/index.html` e no import de `site/app.js`.
 - **Commits** em português, terminando com a linha de coautoria do Claude.
+- **GitHub:** repositório privado `BizHub11/nutriflow` (remoto `origin`, via SSH com a chave `~/.ssh/id_ed25519` do Mac). Depois de commitar, `git push` para manter a cópia salva.
 - `wrangler pages deploy` publica no Pages clássico; não usar `--force` (só foi preciso para criar o projeto).
