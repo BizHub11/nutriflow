@@ -1,6 +1,9 @@
 // Operações no banco D1. Sem imports de Node: roda no Cloudflare Workers.
 // Todo valor entra por bind (nunca colado no texto do SQL).
-import { DIAS_ACESSO, inicioDoNovoPedido, somarDias } from './acesso.js';
+import { DIAS_ACESSO, inicioDoNovoPedido, normalizarEmail, somarDias } from './acesso.js';
+
+// Contrato: todo agoraISO é um valor de new Date().toISOString() (UTC, termina em Z).
+// Os e-mails recebidos são normalizados aqui dentro (minúsculas, sem espaços).
 
 const MIN_MS = 60000;
 const DIA_MS = 86400000;
@@ -22,7 +25,8 @@ export async function registrarEvento(db, { tipo, pedidoId, corpo }, agoraISO = 
   ]);
 }
 
-export async function aprovarPedido(db, { pedidoId, email, itens }, agoraISO) {
+export async function aprovarPedido(db, { pedidoId, email: emailBruto, itens }, agoraISO) {
+  const email = normalizarEmail(emailBruto);
   const hoje = agoraISO.slice(0, 10);
   const comandos = [];
   for (const produto of itens) {
@@ -61,7 +65,10 @@ export async function aprovarPedido(db, { pedidoId, email, itens }, agoraISO) {
   if (comandos.length) await db.batch(comandos);
 }
 
-export async function cancelarPedido(db, { pedidoId, itens, email }, agoraISO) {
+// Quem chama deve passar `itens` e `email` sempre que souber (assim um reembolso que chega
+// antes da aprovação já grava a linha cancelada). `itens: null` só mexe em linhas que já existem.
+export async function cancelarPedido(db, { pedidoId, itens, email: emailBruto }, agoraISO) {
+  const email = normalizarEmail(emailBruto);
   if (!itens) {
     await db
       .prepare("UPDATE acessos SET situacao = 'cancelado', atualizado_em = ? WHERE pedido_id = ?")
@@ -84,7 +91,8 @@ export async function cancelarPedido(db, { pedidoId, itens, email }, agoraISO) {
   );
 }
 
-export async function acessosDe(db, email) {
+export async function acessosDe(db, emailBruto) {
+  const email = normalizarEmail(emailBruto);
   const { results } = await db
     .prepare('SELECT * FROM acessos WHERE email = ? ORDER BY inicio, pedido_id, produto')
     .bind(email)
@@ -92,7 +100,8 @@ export async function acessosDe(db, email) {
   return results;
 }
 
-export async function salvarCodigo(db, email, codigoHash, agoraISO) {
+export async function salvarCodigo(db, emailBruto, codigoHash, agoraISO) {
+  const email = normalizarEmail(emailBruto);
   await db
     .prepare(
       `INSERT INTO codigos (email, codigo_hash, expira_em, tentativas, criado_em)
@@ -104,17 +113,29 @@ export async function salvarCodigo(db, email, codigoHash, agoraISO) {
     .run();
 }
 
-export async function conferirCodigo(db, email, codigoHash, agoraISO) {
-  const linha = await db.prepare('SELECT * FROM codigos WHERE email = ?').bind(email).first();
-  if (!linha) return 'errado';
-  if (linha.tentativas >= MAX_TENTATIVAS) return 'bloqueado';
-  if (linha.expira_em < agoraISO) return 'expirado';
-  if (linha.codigo_hash !== codigoHash) {
-    await db.prepare('UPDATE codigos SET tentativas = tentativas + 1 WHERE email = ?').bind(email).run();
-    return 'errado';
+export async function conferirCodigo(db, emailBruto, codigoHash, agoraISO) {
+  const email = normalizarEmail(emailBruto);
+  // Gastar a tentativa é um único comando atômico: palpites em paralelo não furam o limite.
+  const gasta = await db
+    .prepare(
+      `UPDATE codigos SET tentativas = tentativas + 1
+       WHERE email = ? AND tentativas < ? AND expira_em >= ?
+       RETURNING codigo_hash`,
+    )
+    .bind(email, MAX_TENTATIVAS, agoraISO)
+    .first();
+  if (!gasta) {
+    const linha = await db.prepare('SELECT tentativas FROM codigos WHERE email = ?').bind(email).first();
+    if (!linha) return 'errado';
+    return linha.tentativas >= MAX_TENTATIVAS ? 'bloqueado' : 'expirado';
   }
-  await db.prepare('DELETE FROM codigos WHERE email = ?').bind(email).run();
-  return 'ok';
+  if (gasta.codigo_hash !== codigoHash) return 'errado';
+  // Só um dos envios certos simultâneos consegue apagar a linha.
+  const r = await db
+    .prepare('DELETE FROM codigos WHERE email = ? AND codigo_hash = ?')
+    .bind(email, codigoHash)
+    .run();
+  return r.meta.changes === 1 ? 'ok' : 'errado';
 }
 
 export async function contarEnvios(db, chave, desdeISO) {
@@ -129,7 +150,8 @@ export async function registrarEnvio(db, chave, agoraISO) {
   await db.prepare('INSERT INTO envios (chave, criado_em) VALUES (?, ?)').bind(chave, agoraISO).run();
 }
 
-export async function criarSessao(db, tokenHash, email, agoraISO) {
+export async function criarSessao(db, tokenHash, emailBruto, agoraISO) {
+  const email = normalizarEmail(emailBruto);
   await db
     .prepare('INSERT INTO sessoes (token_hash, email, expira_em, criado_em) VALUES (?, ?, ?, ?)')
     .bind(tokenHash, email, somarMs(agoraISO, VALIDADE_SESSAO_MS), agoraISO)

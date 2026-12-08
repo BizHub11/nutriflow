@@ -172,3 +172,28 @@ test('texto malicioso vai como dado, não como SQL', async () => {
   await aprovarPedido(db, { pedidoId: feio, email: EMAIL, itens: ['app'] }, AGORA);
   assert.equal((await acessosDe(db, EMAIL)).length, 1);
 });
+
+test('palpites em paralelo não furam o limite e só um código certo dá ok', async () => {
+  const db = criarD1Falso();
+  await salvarCodigo(db, EMAIL, 'h1', AGORA);
+  const palpites = ['h1', 'h1', 'h1', 'x1', 'x2', 'x3', 'x4', 'x5', 'x6', 'x7'];
+  const r = await Promise.all(palpites.map((h) => conferirCodigo(db, EMAIL, h, AGORA)));
+  assert.ok(r.filter((x) => x === 'ok').length <= 1);
+  const linha = await db.prepare('SELECT tentativas FROM codigos WHERE email = ?').bind(EMAIL).first();
+  assert.ok(!linha || linha.tentativas <= 5);
+});
+
+test('e-mail é normalizado em todas as operações', async () => {
+  const db = criarD1Falso();
+  await aprovarPedido(db, { pedidoId: 'P1', email: ' Maria@X.com ', itens: ['app'] }, AGORA);
+  const linhas = await acessosDe(db, 'maria@x.com');
+  assert.equal(linhas.length, 1);
+  assert.equal(linhas[0].email, 'maria@x.com');
+  assert.equal((await acessosDe(db, ' MARIA@x.com')).length, 1);
+  await salvarCodigo(db, ' Maria@X.com', 'h', AGORA);
+  assert.equal(await conferirCodigo(db, 'MARIA@x.com ', 'h', AGORA), 'ok');
+  await criarSessao(db, 't', ' Maria@X.com', AGORA);
+  assert.equal(await emailDaSessao(db, 't', AGORA), 'maria@x.com');
+  await cancelarPedido(db, { pedidoId: 'P7', itens: ['app'], email: ' Ana@X.com' }, AGORA);
+  assert.equal((await acessosDe(db, 'ana@x.com')).length, 1);
+});
