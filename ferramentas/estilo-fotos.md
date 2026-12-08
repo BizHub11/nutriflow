@@ -1,4 +1,4 @@
-# Padrão de estilo das fotos do NutriFlow
+# Padrão de estilo das fotos do FitCulinary
 
 Todas as fotos de receita seguem este padrão, para o catálogo ter uma cara só.
 O texto em inglês abaixo é enviado ao gerador de imagens junto com a descrição do prato

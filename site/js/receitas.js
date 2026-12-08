@@ -46,7 +46,7 @@ export function escaparHtml(valor) {
 const temTexto = (v) => typeof v === 'string' && v.trim() !== '';
 const temLista = (v) => Array.isArray(v) && v.length > 0;
 
-const NOTA_PREPARO_NUTRIFLOW = 'Preparo elaborado pelo NutriFlow a partir dos ingredientes.';
+const NOTA_PREPARO_NUTRIFLOW = 'Preparo elaborado pelo FitCulinary a partir dos ingredientes.';
 
 // Onde cada seção fica na página da receita (no computador: resumo em cima, ingredientes ao lado).
 const COLUNAS = { 'Em resumo': 'topo', Ingredientes: 'lado', 'Utensílios': 'lado' };

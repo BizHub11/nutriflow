@@ -1,4 +1,4 @@
-import { filtrar, lerRota, escaparHtml as esc, montarSecoes } from './js/receitas.js?v=4';
+import { filtrar, lerRota, escaparHtml as esc, montarSecoes } from './js/receitas.js?v=5';
 
 const TITULO_PADRAO = document.title;
 const estado = { categoria: 'salgadas', tempo: 'todos', momento: 'todos', busca: '' };
@@ -91,7 +91,7 @@ function mostrar(rota) {
     veioDaLista = listaVisivel;
     idAberto = receita.id;
     renderizarReceita(receita);
-    document.title = `${receita.titulo} — NutriFlow`;
+    document.title = `${receita.titulo} — FitCulinary`;
     window.scrollTo(0, 0);
     $('#tela-receita h1').focus({ preventScroll: true });
   } else {

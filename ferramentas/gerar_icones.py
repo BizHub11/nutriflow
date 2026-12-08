@@ -1,4 +1,4 @@
-"""Desenha os ícones do NutriFlow (folha tomate + onda couve) em PNG e ICO, só com biblioteca padrão.
+"""Desenha os ícones do FitCulinary (folha tomate + onda couve) em PNG e ICO, só com biblioteca padrão.
 Mesmo desenho de site/favicon.svg. Uso: python3 -m ferramentas.gerar_icones"""
 import struct
 import zlib

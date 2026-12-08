@@ -1,7 +1,8 @@
-# NutriFlow — guia para o Claude
+# FitCulinary (ex-NutriFlow) — guia para o Claude
 
 App estático de receitas saudáveis e fitness, em português do Brasil, publicado no Cloudflare Pages
-(https://nutriflow-c0x.pages.dev). O dono não é programador: explique em linguagem simples, sem jargão.
+em https://fitculinary.com.br (também https://nutriflow-c0x.pages.dev). A marca se chamava NutriFlow até 08/12/2026;
+nomes internos (projeto Pages `nutriflow`, pasta, repositório, valor `origemPreparo: "nutriflow"`) continuam iguais de propósito. O dono não é programador: explique em linguagem simples, sem jargão.
 
 ## Estrutura
 - `site/` — **a única pasta publicada.** HTML + CSS + JS puro em módulos ES, sem build.
@@ -41,7 +42,7 @@ App local: `preview_start` com a configuração `nutriflow` (serve só `site/` n
 - `wrangler pages deploy` publica no Pages clássico; não usar `--force` (só foi preciso para criar o projeto).
 
 ## Situação atual (atualize a cada decisão)
-_Última atualização: 08/12/2026._
+_Última atualização: 08/12/2026 (nome trocado no app; falta publicar)._
 
 **Venda do app (em desenho)** — `docs/specs/2026-12-08-porta-de-acesso-design.md` (rascunho, falta aprovação final do dono):
 - Plataforma Kiwify (conta criada). Pagamento único, 1 ano de acesso; renovação = comprar de novo (soma 1 ano).
@@ -50,6 +51,6 @@ _Última atualização: 08/12/2026._
 - Construção: tudo no Cloudflare (Pages Functions + D1), login por e-mail com código de 6 dígitos, e-mail via Resend (exige domínio próprio). Interruptor `vendaLigada`; testes numa publicação de prévia.
 - Fase 2: versão em inglês para os EUA, adaptada (ingredientes, medidas), com preço em USD.
 
-**Nome da marca: FitCulinary** (escolha do dono em 08/12/2026; substitui "NutriFlow", cujo domínio já era de outros). Domínio **fitculinary.com.br** registrado pelo dono na Hostinger em 08/12/2026. Situação dos outros endereços em 08/12: fitculinary.com tem dono desde 2009 (uso desconhecido, risco a avaliar na fase EUA); fitculinary.app, getfitculinary.com e fitculinaryapp.com livres. Domínio no Cloudflare (plano Free, nameservers bruce/ziggy.ns.cloudflare.com) e **ligado ao projeto Pages `nutriflow` em 08/12** (fitculinary.com.br e www; registros antigos da Hostinger apagados). Próximos passos: trocar o nome no app, ícones, `DESIGN.md`, este arquivo e (se o dono quiser) a pasta e o repositório.
+**Nome da marca: FitCulinary** (escolha do dono em 08/12/2026; substitui "NutriFlow", cujo domínio já era de outros). Domínio **fitculinary.com.br** registrado pelo dono na Hostinger em 08/12/2026. Situação dos outros endereços em 08/12: fitculinary.com tem dono desde 2009 (uso desconhecido, risco a avaliar na fase EUA); fitculinary.app, getfitculinary.com e fitculinaryapp.com livres. Domínio no Cloudflare (plano Free, nameservers bruce/ziggy.ns.cloudflare.com) e **ligado ao projeto Pages `nutriflow` em 08/12** (fitculinary.com.br e www; registros antigos da Hostinger apagados). Nome trocado no app (topo, título, rodapé, aviso de preparo) e no `DESIGN.md` em 08/12. Ícones são só desenho, sem texto: não mudaram. Pasta e repositório: só se o dono pedir.
 
 **Pendências do dono:** concluir o registro do domínio, e-mail de suporte (sugestão: contato@fitculinary.com.br), responsável pelos dados (LGPD), conferir a marca no INPI.

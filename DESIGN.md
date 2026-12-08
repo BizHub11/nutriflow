@@ -1,4 +1,4 @@
-# NutriFlow — identidade visual "Feira"
+# FitCulinary — identidade visual "Feira"
 
 Escolhida pelo dono em 01/12/2026. Objetivo: app moderno, ligado à nutrição, que **abra o apetite** de quem lê. Fonte da verdade do código: `site/styles.css` (variáveis em `:root`).
 
@@ -11,7 +11,7 @@ Banca de feira: o vermelho do tomate e o amarelo da manga despertam a fome; o ve
 | Tomate | `#d62b21` | Marca, abertura (bloco), aba selecionada, números dos passos, marcadores de lista |
 | Manga | `#ffb000` | Filtro selecionado, selo de tempo nos cartões |
 | Creme de manga | `#fff1c7` | Bloco "Em resumo", ficha (tempos), avisos, tela vazia |
-| Couve | `#17803d` | "flow" da marca, onda da folha, botões de ação, link da fonte, foco do teclado |
+| Couve | `#17803d` | "culinary" da marca, onda da folha, botões de ação, link da fonte, foco do teclado |
 | Couve claro | `#e7f4ea` | Etiquetas de nutrientes, bloco "Dica" |
 | Tinta | `#1d1512` | Texto principal, rodapé |
 | Apoio | `#6a4a3c` | Texto secundário (momento, rótulos, contagem, notas) |
@@ -25,7 +25,7 @@ Branco sobre tomate tem contraste ≥ 5:1 (ok para texto). Não usar texto branc
 - Sem maiúsculas forçadas em rótulos; sem fonte mono.
 
 ## Marca
-- Desenho vetorial inline no `site/index.html` (`.marca-folha` + `.marca-nome`): folha tomate com nervura branca e onda verde-couve; texto "nutri" tomate + "flow" couve em Bricolage 800.
+- Desenho vetorial inline no `site/index.html` (`.marca-folha` + `.marca-nome`): folha tomate com nervura branca e onda verde-couve; texto "fit" tomate + "culinary" couve em Bricolage 800 (até 08/12/2026 era "nutri" + "flow"; a marca mudou de NutriFlow para FitCulinary).
 - Ícones (folha tomate + onda couve, traços engrossados para tamanho pequeno): `site/favicon.svg` (navegadores modernos), `site/favicon.ico` (16/32/48 px, Safari e antigos), `site/favicon.png` (32 px) e `site/marca/icone.png` (180 px com fundo branco, tela inicial do iPhone). Gerados por `python3 -m ferramentas.gerar_icones`; ao mudar o desenho, atualize o SVG e os pontos no script, e suba o `?v=` dos ícones no `index.html`.
 - Arquivos antigos em `site/marca/` (`*.webp` e `Logo_NutriFlow_com_Folha_e_Ondas-removebg-preview.png`) não são mais usados.
 

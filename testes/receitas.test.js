@@ -71,10 +71,10 @@ test('escaparHtml neutraliza HTML', () => {
   assert.equal(escaparHtml(null), '');
 });
 
-test('preparo elaborado pelo NutriFlow ganha um aviso no modo de preparo', () => {
+test('preparo elaborado pelo FitCulinary ganha um aviso no modo de preparo', () => {
   const secoes = montarSecoes({ ingredientes: ['2 ovos'], passos: ['Bata.'], origemPreparo: 'nutriflow' });
   const preparo = secoes.find((s) => s.titulo === 'Modo de preparo');
-  assert.equal(preparo.nota, 'Preparo elaborado pelo NutriFlow a partir dos ingredientes.');
+  assert.equal(preparo.nota, 'Preparo elaborado pelo FitCulinary a partir dos ingredientes.');
   assert.equal(secoes.find((s) => s.titulo === 'Ingredientes').nota, undefined);
 });
 
