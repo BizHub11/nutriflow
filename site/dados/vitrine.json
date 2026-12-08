@@ -1,0 +1,3281 @@
+[
+  {
+    "id": "abobrinha-de-forno",
+    "titulo": "Abobrinha de Forno",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 27,
+    "tempoAtivo": 7,
+    "nutrientes": [
+      "Fibras da abobrinha",
+      "Cálcio do parmesão",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Fatie a abobrinha em rodelas finas.",
+      "Tempere com azeite, sal, orégano e parmesão.",
+      "Asse a 200 °C até dourar."
+    ],
+    "foto": "fotos/abobrinha-de-forno.jpg",
+    "amostra": false
+  },
+  {
+    "id": "almondegas-de-frango-fit-com-aveia",
+    "titulo": "Almôndegas de Frango Fit com Aveia",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 35,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína do frango",
+      "Fibras da aveia",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Misture frango, aveia, alho, cebola e cenoura.",
+      "Modele as almôndegas e doure na frigideira.",
+      "Termine o cozimento no molho de tomate."
+    ],
+    "foto": "fotos/almondegas-de-frango-fit-com-aveia.jpg",
+    "amostra": false
+  },
+  {
+    "id": "arroz-de-forno-rapido",
+    "titulo": "Arroz de Forno Rápido",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 23,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Proteína magra",
+      "Fibras do milho e da ervilha",
+      "Cálcio do queijo"
+    ],
+    "resumo": [
+      "Misture o arroz com peru, legumes e requeijão.",
+      "Coloque na travessa e cubra com muçarela.",
+      "Gratine a 200 °C por 15 minutos."
+    ],
+    "foto": "fotos/arroz-de-forno-rapido.jpg",
+    "amostra": false
+  },
+  {
+    "id": "avocado-toast-com-ovo",
+    "titulo": "Avocado Toast com Ovo",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 10,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Gorduras boas do abacate",
+      "Proteína do ovo",
+      "Fibras do pão integral"
+    ],
+    "resumo": [
+      "Toste o pão.",
+      "Espalhe o abacate amassado com limão, sal e pimenta.",
+      "Cubra com o ovo e finalize com azeite."
+    ],
+    "foto": "fotos/avocado-toast-com-ovo.jpg",
+    "amostra": false
+  },
+  {
+    "id": "balinhas-de-goma-de-chia",
+    "titulo": "Balinhas de goma de chia",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 150,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras da chia",
+      "Proteínas",
+      "Antioxidantes",
+      "Gengibre e canela"
+    ],
+    "resumo": [
+      "Hidrate a chia no café e prepare uma infusão de gengibre, canela e chá verde.",
+      "Dissolva a gelatina no chá quente e misture a chia.",
+      "Distribua em formas e leve à geladeira até firmar."
+    ],
+    "foto": "fotos/balinhas-de-goma-de-chia.webp",
+    "amostra": false
+  },
+  {
+    "id": "banana-quente-com-tahine",
+    "titulo": "Banana quente com tahine",
+    "categoria": "doces",
+    "momento": "pré/pós-treino",
+    "tempoTotal": 8,
+    "tempoAtivo": null,
+    "rendimento": "1 porção",
+    "nutrientes": [
+      "Magnésio",
+      "Fibras",
+      "Energia estável"
+    ],
+    "ingredientes": [
+      "1 banana-prata",
+      "1 colher (sopa) de tahine",
+      "½ colher (chá) de canela",
+      "1 colher (chá) de cacau nibs ou aveia",
+      "1 colher (chá) de óleo de coco, opcional"
+    ],
+    "utensilios": [
+      "Frigideira antiaderente",
+      "Espátula",
+      "Faca",
+      "Prato"
+    ],
+    "antesDeComecar": "Corte a banana no sentido do comprimento para aquecer por igual.",
+    "calor": "Não vai ao forno. Frigideira em fogo médio por 2–3 minutos de cada lado.",
+    "passos": [
+      "Aqueça a frigideira. Se necessário, pincele o óleo de coco e coloque a banana com o corte para baixo.",
+      "Doure até caramelizar levemente, vire com a espátula e aqueça o outro lado.",
+      "Transfira para o prato, regue com tahine e finalize com canela e cacau nibs."
+    ],
+    "resumo": [
+      "Corte a banana ao meio e aqueça na frigideira.",
+      "Regue com tahine e polvilhe canela.",
+      "Acrescente cacau nibs ou aveia para crocância."
+    ],
+    "substituicoes": "Tahine pode ser pasta de amendoim ou de castanha. Cacau nibs podem virar coco sem açúcar.",
+    "dica": "Medidas organizadas para 1 porção generosa.",
+    "fonte": null,
+    "foto": "fotos/banana-quente-com-tahine.webp",
+    "descricaoFoto": "",
+    "adicionadaEm": null,
+    "amostra": true
+  },
+  {
+    "id": "barrinha-de-chocolate-sem-acucar",
+    "titulo": "Barrinha de Chocolate Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Antioxidantes do cacau",
+      "Proteína do whey",
+      "Gorduras do coco"
+    ],
+    "resumo": [
+      "Misture cacau, xilitol, óleo de coco e whey.",
+      "Espalhe na assadeira forrada.",
+      "Leve ao freezer e corte em barrinhas."
+    ],
+    "foto": "fotos/barrinha-de-chocolate-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bauru-de-forno-com-pao-de-forma",
+    "titulo": "Bauru de Forno com Pão de Forma",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 28,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Proteína do presunto e do queijo",
+      "Fibras do pão integral",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Forre a travessa com pão e requeijão.",
+      "Monte camadas de presunto, queijo e tomate.",
+      "Asse a 190 °C até gratinar."
+    ],
+    "foto": "fotos/bauru-de-forno-com-pao-de-forma.jpg",
+    "amostra": false
+  },
+  {
+    "id": "beijinho-saudavel",
+    "titulo": "Beijinho Saudável",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 13,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Proteína do leite",
+      "Cálcio",
+      "Fibras do coco"
+    ],
+    "resumo": [
+      "Misture leite em pó, coco e adoçante.",
+      "Junte o leite de coco até dar ponto.",
+      "Enrole as bolinhas e passe no coco."
+    ],
+    "foto": "fotos/beijinho-saudavel.jpg",
+    "amostra": false
+  },
+  {
+    "id": "beirute-de-frango",
+    "titulo": "Beirute de Frango",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 13,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do frango",
+      "Cálcio do queijo",
+      "Fibras do pão integral"
+    ],
+    "resumo": [
+      "Abra o pão sírio.",
+      "Recheie com frango, peito de peru, queijo e tomate.",
+      "Doure na frigideira ou prensa."
+    ],
+    "foto": "fotos/beirute-de-frango.jpg",
+    "amostra": false
+  },
+  {
+    "id": "berinjela-a-parmegiana",
+    "titulo": "Berinjela à Parmegiana",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 35,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Fibras da berinjela",
+      "Proteína do ovo e do queijo",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Empane as fatias de berinjela e doure.",
+      "Monte camadas com molho e muçarela.",
+      "Gratine a 200 °C por 20 minutos."
+    ],
+    "foto": "fotos/berinjela-a-parmegiana.jpg",
+    "amostra": false
+  },
+  {
+    "id": "biscoito-salgado-de-chia",
+    "titulo": "Biscoito Salgado de Chia",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Fibras da chia e do trigo integral",
+      "Ômega-3 da chia",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Misture farinha, chia, azeite, sal e ervas.",
+      "Junte a água, abra a massa fina e corte.",
+      "Asse a 180 °C até dourar."
+    ],
+    "foto": "fotos/biscoito-salgado-de-chia.jpg",
+    "amostra": false
+  },
+  {
+    "id": "blondie-zero-acucar",
+    "titulo": "Blondie Zero Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Gorduras boas das amêndoas",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Derreta o chocolate branco com a manteiga.",
+      "Junte eritritol, ovos e farinha.",
+      "Asse a 180 °C por 15 a 20 minutos."
+    ],
+    "foto": "fotos/blondie-zero-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolinhas-de-leite-em-po-saudavel",
+    "titulo": "Bolinhas de Leite em Pó Saudável",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 15,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do leite",
+      "Cálcio",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Coloque o leite em pó na tigela.",
+      "Junte a água gelada aos poucos até dar ponto.",
+      "Enrole as bolinhas e gele."
+    ],
+    "foto": "fotos/bolinhas-de-leite-em-po-saudavel.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolinho-de-quinoa",
+    "titulo": "Bolinho de Quinoa",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 37,
+    "tempoAtivo": 12,
+    "nutrientes": [
+      "Proteína vegetal da quinoa",
+      "Fibras",
+      "Betacaroteno da cenoura"
+    ],
+    "resumo": [
+      "Misture quinoa, legumes, ovo e parmesão.",
+      "Modele os bolinhos na assadeira.",
+      "Asse a 190 °C por 25 minutos, virando na metade."
+    ],
+    "foto": "fotos/bolinho-de-quinoa.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolo-de-chocolate-com-farinha-de-amendoas",
+    "titulo": "Bolo de Chocolate com Farinha de Amêndoas",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 50,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Gorduras boas das amêndoas",
+      "Antioxidantes do cacau",
+      "Proteína dos ovos"
+    ],
+    "resumo": [
+      "Bata ovos, óleo de coco e adoçante.",
+      "Junte farinha, cacau e fermento.",
+      "Asse a 180 °C por 35 a 40 minutos."
+    ],
+    "foto": "fotos/bolo-de-chocolate-com-farinha-de-amendoas.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolo-de-coco-fit",
+    "titulo": "Bolo de Coco Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 38,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Fibras do coco",
+      "Proteína dos ovos",
+      "Gorduras do coco"
+    ],
+    "resumo": [
+      "Bata no liquidificador ovos, leite de coco e xilitol.",
+      "Misture coco, farinha e fermento.",
+      "Asse a 180 °C por 25 a 30 minutos."
+    ],
+    "foto": "fotos/bolo-de-coco-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolo-de-limao-fit",
+    "titulo": "Bolo de Limão Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 40,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Vitamina C do limão",
+      "Proteína dos ovos"
+    ],
+    "resumo": [
+      "Bata ovos, suco de limão, raspas, xilitol e azeite.",
+      "Junte a farinha de aveia e o fermento.",
+      "Asse a 180 °C por 30 minutos."
+    ],
+    "foto": "fotos/bolo-de-limao-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolo-prestigio-fit",
+    "titulo": "Bolo Prestígio Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 42,
+    "tempoAtivo": 12,
+    "nutrientes": [
+      "Fibras da aveia e do coco",
+      "Antioxidantes do cacau",
+      "Proteína dos ovos"
+    ],
+    "resumo": [
+      "Bata a massa de aveia, cacau e ovos e asse.",
+      "Cozinhe o recheio de coco até engrossar.",
+      "Cubra o bolo com o recheio."
+    ],
+    "foto": "fotos/bolo-prestigio-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolo-saudavel-de-banana",
+    "titulo": "Bolo Saudável de Banana",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 45,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Potássio da banana",
+      "Fibras da aveia",
+      "Proteína dos ovos"
+    ],
+    "resumo": [
+      "Amasse as bananas e misture os ovos.",
+      "Junte aveia, passas, canela e fermento.",
+      "Asse a 180 °C por 30 a 35 minutos."
+    ],
+    "foto": "fotos/bolo-saudavel-de-banana.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bombom-de-leite-em-po-zero-acucar",
+    "titulo": "Bombom de Leite em Pó Zero Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 45,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína do leite",
+      "Cálcio",
+      "Antioxidantes do cacau"
+    ],
+    "resumo": [
+      "Derreta o chocolate e forre as forminhas.",
+      "Prepare o recheio de leite em pó.",
+      "Recheie, cubra com chocolate e gele."
+    ],
+    "foto": "fotos/bombom-de-leite-em-po-zero-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bowl-crocante-de-grao-de-bico",
+    "titulo": "Bowl crocante de grão-de-bico",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 12,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras prebióticas",
+      "Magnésio",
+      "Proteínas magras"
+    ],
+    "resumo": [
+      "Doure o grão-de-bico com azeite e páprica por 8 min.",
+      "Junte folhas, pepino e tomate em uma tigela.",
+      "Finalize com limão, tahine e sementes."
+    ],
+    "foto": "fotos/bowl-crocante-de-grao-de-bico.webp",
+    "amostra": false
+  },
+  {
+    "id": "brigadeiro-fit",
+    "titulo": "Brigadeiro Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 25,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Potássio da banana",
+      "Antioxidantes do cacau",
+      "Cálcio do leite"
+    ],
+    "resumo": [
+      "Misture banana, cacau e leite em pó.",
+      "Cozinhe em fogo baixo até desgrudar da panela.",
+      "Gele e enrole."
+    ],
+    "foto": "fotos/brigadeiro-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "brocolis-gratinado-fit",
+    "titulo": "Brócolis Gratinado Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Vitamina C do brócolis",
+      "Proteína dos ovos",
+      "Fibras"
+    ],
+    "resumo": [
+      "Distribua o brócolis e os legumes na travessa.",
+      "Cubra com os ovos batidos temperados.",
+      "Polvilhe queijo e asse a 180 °C."
+    ],
+    "foto": "fotos/brocolis-gratinado-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "brownie-de-whey-com-banana-e-cacau",
+    "titulo": "Brownie de whey com banana e cacau",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 35,
+    "tempoAtivo": null,
+    "rendimento": "6 quadrados",
+    "nutrientes": [
+      "Proteínas",
+      "Fibras",
+      "Banana",
+      "Gorduras boas"
+    ],
+    "ingredientes": [
+      "2 bananas maduras amassadas",
+      "2 ovos",
+      "1 scoop de whey de chocolate (30 g)",
+      "½ xícara de farinha de coco (45 g)",
+      "1 colher (sopa) de óleo de coco",
+      "1 colher (sopa) de cacau em pó",
+      "1 pitada de sal",
+      "Cobertura: ½ scoop de whey, 1 colher (chá) de cacau e 2 colheres (sopa) de leite vegetal"
+    ],
+    "utensilios": [
+      "Tigela",
+      "Garfo",
+      "Forma pequena 18 × 18 cm",
+      "Papel-manteiga",
+      "Espátula",
+      "Forno"
+    ],
+    "antesDeComecar": "Forre a forma e pré-aqueça o forno antes de misturar o fermento, se usar.",
+    "calor": "Forno pré-aquecido a 180 °C por 20–25 minutos. O centro deve ficar úmido, mas sem massa líquida.",
+    "passos": [
+      "Misture banana, ovos, óleo de coco e sal. Acrescente whey, cacau e farinha de coco até formar uma massa densa.",
+      "Espalhe na forma forrada e asse a 180 °C por 20–25 minutos. Espere amornar antes de cortar.",
+      "Para a cobertura, misture whey, cacau e leite vegetal aos poucos. Espalhe sobre o brownie já morno."
+    ],
+    "resumo": [
+      "Misture banana, ovos, whey, farinha de coco, óleo de coco e sal.",
+      "Asse a 180 °C por 20 a 25 minutos.",
+      "Finalize com cobertura de whey, cacau e leite vegetal."
+    ],
+    "substituicoes": "Use leite de amêndoas no lugar do leite de coco na cobertura.",
+    "dica": "Medidas organizadas para 1 porção generosa.",
+    "fonte": {
+      "nome": "Brownie proteico — G Suplementos",
+      "url": "https://blog.gsuplementos.com.br/receitas-fit/"
+    },
+    "foto": "fotos/brownie-de-whey-com-banana-e-cacau.webp",
+    "descricaoFoto": "",
+    "adicionadaEm": null,
+    "amostra": true
+  },
+  {
+    "id": "brownie-vegano-sem-acucar",
+    "titulo": "Brownie Vegano Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 35,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Antioxidantes do cacau",
+      "Gorduras boas do amendoim",
+      "Fibras"
+    ],
+    "resumo": [
+      "Processe todos os ingredientes.",
+      "Espalhe na assadeira forrada.",
+      "Asse a 180 °C por 20 a 25 minutos."
+    ],
+    "foto": "fotos/brownie-vegano-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cafe-da-manha-dos-campeoes",
+    "titulo": "Café da Manhã dos Campeões",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 2,
+    "tempoAtivo": 2,
+    "nutrientes": [
+      "Proteína do iogurte e do whey",
+      "Cálcio",
+      "Vitamina C da fruta"
+    ],
+    "resumo": [
+      "Misture o whey ao iogurte.",
+      "Mexa até ficar cremoso.",
+      "Cubra com a fruta."
+    ],
+    "foto": "fotos/cafe-da-manha-dos-campeoes.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cajuina",
+    "titulo": "Cajuína",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 90,
+    "tempoAtivo": 20,
+    "nutrientes": [
+      "Vitamina C do caju",
+      "Hidratação",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Clarifique o suco de caju e coe várias vezes.",
+      "Envase em garrafas de vidro.",
+      "Cozinhe em banho-maria até ficar âmbar."
+    ],
+    "foto": "fotos/cajuina.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cajuzinho-fit",
+    "titulo": "Cajuzinho Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 10,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Gorduras boas do amendoim",
+      "Proteína do leite",
+      "Antioxidantes do cacau"
+    ],
+    "resumo": [
+      "Misture pasta de amendoim, leite em pó, cacau e eritritol.",
+      "Modele os cajuzinhos.",
+      "Decore com um amendoim."
+    ],
+    "foto": "fotos/cajuzinho-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "caldo-de-grao-de-bico-com-ovos",
+    "titulo": "Caldo de grão-de-bico com ovos",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 35,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Fibras",
+      "Vegetais",
+      "Cúrcuma"
+    ],
+    "resumo": [
+      "Refogue cebola, alho, tomate, cenoura e brócolis com temperos.",
+      "Cubra com água, cozinhe e misture o grão-de-bico amassado.",
+      "Adicione ovos batidos em fio e finalize com cebolinha."
+    ],
+    "foto": "fotos/caldo-de-grao-de-bico-com-ovos.webp",
+    "amostra": false
+  },
+  {
+    "id": "canjica-doce-sem-leite-condensado",
+    "titulo": "Canjica Doce Sem Leite Condensado",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 90,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Carboidrato do milho",
+      "Cálcio do leite",
+      "Fibras do coco"
+    ],
+    "resumo": [
+      "Cozinhe a canjica demolhada na pressão.",
+      "Junte leite, adoçante, canela e cravo.",
+      "Apure no fogão e finalize com coco."
+    ],
+    "foto": "fotos/canjica-doce-sem-leite-condensado.jpg",
+    "amostra": false
+  },
+  {
+    "id": "carne-de-panela-de-pressao",
+    "titulo": "Carne de Panela de Pressão",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 35,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína da carne",
+      "Ferro",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Sele a carne no azeite.",
+      "Junte cebola, alho, tomate e água.",
+      "Cozinhe na pressão por 20 a 25 minutos."
+    ],
+    "foto": "fotos/carne-de-panela-de-pressao.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cheesecake-de-chocolate-fit",
+    "titulo": "Cheesecake de Chocolate Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 230,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína da ricota",
+      "Antioxidantes do cacau",
+      "Cálcio"
+    ],
+    "resumo": [
+      "Forre a forma com a base de biscoito.",
+      "Bata ricota, cacau, ovos e xilitol e despeje.",
+      "Asse a 160 °C e gele por 3 horas."
+    ],
+    "foto": "fotos/cheesecake-de-chocolate-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "chips-de-legumes",
+    "titulo": "Chips de Legumes",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 40,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Betacaroteno da batata-doce",
+      "Fibras",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Fatie a batata-doce bem fina.",
+      "Tempere com azeite, alecrim e sal.",
+      "Asse em uma camada até ficar crocante."
+    ],
+    "foto": "fotos/chips-de-legumes.jpg",
+    "amostra": false
+  },
+  {
+    "id": "chocolate-quente-supercremoso-fit",
+    "titulo": "Chocolate Quente Supercremoso Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 13,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Antioxidantes do cacau",
+      "Fibras da chia",
+      "Cálcio (se usar leite)"
+    ],
+    "resumo": [
+      "Misture cacau e xilitol no leite.",
+      "Junte a chia e aqueça mexendo.",
+      "Cozinhe até encorpar."
+    ],
+    "foto": "fotos/chocolate-quente-supercremoso-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cocada-sem-acucar",
+    "titulo": "Cocada Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 60,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Fibras do coco",
+      "Gorduras do coco",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Junte coco, leite de coco, adoçante e água.",
+      "Cozinhe em fogo baixo até desgrudar.",
+      "Modele as cocadas e deixe esfriar."
+    ],
+    "foto": "fotos/cocada-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cone-de-rap10-na-air-fryer",
+    "titulo": "Cone de Rap10 na Air Fryer",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 15,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do frango",
+      "Fibras da massa integral",
+      "Cálcio do requeijão"
+    ],
+    "resumo": [
+      "Enrole a massa nos moldes de cone.",
+      "Doure na air fryer.",
+      "Recheie com frango, requeijão e milho."
+    ],
+    "foto": "fotos/cone-de-rap10-na-air-fryer.jpg",
+    "amostra": false
+  },
+  {
+    "id": "coxinha-de-batata-doce-fit",
+    "titulo": "Coxinha de Batata-Doce Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Betacaroteno da batata-doce",
+      "Proteína do frango",
+      "Fibras da aveia"
+    ],
+    "resumo": [
+      "Misture batata-doce, aveia e temperos.",
+      "Recheie com frango e modele as coxinhas.",
+      "Asse a 200 °C por 20 a 25 minutos."
+    ],
+    "foto": "fotos/coxinha-de-batata-doce-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cozido-de-lentilha",
+    "titulo": "Cozido de Lentilha",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 28,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Proteína vegetal da lentilha",
+      "Ferro",
+      "Fibras"
+    ],
+    "resumo": [
+      "Refogue cebola, alho e cenoura.",
+      "Junte lentilha, louro e caldo.",
+      "Cozinhe até a lentilha ficar macia."
+    ],
+    "foto": "fotos/cozido-de-lentilha.jpg",
+    "amostra": false
+  },
+  {
+    "id": "creme-de-avela-sem-acucar",
+    "titulo": "Creme de Avelã Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 40,
+    "tempoAtivo": 20,
+    "nutrientes": [
+      "Gorduras boas da avelã",
+      "Antioxidantes do cacau",
+      "Vitamina E"
+    ],
+    "resumo": [
+      "Toste as avelãs e tire as peles.",
+      "Processe até virar pasta.",
+      "Junte cacau, xilitol e óleo de coco."
+    ],
+    "foto": "fotos/creme-de-avela-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "crepioca-fit",
+    "titulo": "Crepioca Fit",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 12,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do ovo",
+      "Fibras e vitaminas do cogumelo",
+      "Energia da tapioca"
+    ],
+    "resumo": [
+      "Bata o ovo com a tapioca.",
+      "Faça a crepioca na frigideira.",
+      "Recheie com shimeji refogado no shoyu."
+    ],
+    "foto": "fotos/crepioca-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "curau-de-milho-sem-acucar-e-lactose",
+    "titulo": "Curau de Milho Sem Açúcar e Lactose",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Fibras do milho",
+      "Carboidrato",
+      "Sem lactose (com leite vegetal)"
+    ],
+    "resumo": [
+      "Bata o milho com o leite e coe.",
+      "Cozinhe em fogo baixo com xilitol até engrossar.",
+      "Sirva com canela."
+    ],
+    "foto": "fotos/curau-de-milho-sem-acucar-e-lactose.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cuscuz-com-ovo-facil",
+    "titulo": "Cuscuz com Ovo Fácil",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 15,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Energia do milho",
+      "Proteína do ovo",
+      "Sem glúten"
+    ],
+    "resumo": [
+      "Hidrate o flocão com água e sal.",
+      "Cozinhe no vapor da cuscuzeira.",
+      "Sirva com ovo frito."
+    ],
+    "foto": "fotos/cuscuz-com-ovo-facil.jpg",
+    "amostra": false
+  },
+  {
+    "id": "cuscuz-de-panela-com-sardinha",
+    "titulo": "Cuscuz de panela com sardinha",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 18,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Ômega-3",
+      "Proteínas magras",
+      "Fibras"
+    ],
+    "resumo": [
+      "Hidrate o cuscuz com água quente e uma pitada de sal.",
+      "Misture sardinha, milho, tomate e cheiro-verde.",
+      "Deixe descansar 5 min e solte com garfo."
+    ],
+    "foto": "fotos/cuscuz-de-panela-com-sardinha.webp",
+    "amostra": false
+  },
+  {
+    "id": "cuscuz-paulista",
+    "titulo": "Cuscuz Paulista",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 25,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Ômega-3 da sardinha",
+      "Proteína do ovo",
+      "Fibras da ervilha e do milho"
+    ],
+    "resumo": [
+      "Refogue cebola, molho e legumes com a sardinha.",
+      "Junte o flocão até dar liga.",
+      "Monte na forma decorada com ovo e tomate."
+    ],
+    "foto": "fotos/cuscuz-paulista.jpg",
+    "amostra": false
+  },
+  {
+    "id": "danoninho-caseiro-sem-acucar",
+    "titulo": "Danoninho Caseiro Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 35,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do iogurte",
+      "Cálcio",
+      "Vitamina C do morango"
+    ],
+    "resumo": [
+      "Bata o iogurte com morangos e leite de coco.",
+      "Distribua em potinhos.",
+      "Gele por 30 minutos."
+    ],
+    "foto": "fotos/danoninho-caseiro-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "doce-de-abobora-sem-acucar",
+    "titulo": "Doce de Abóbora Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 125,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Betacaroteno da abóbora",
+      "Fibras",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Cozinhe a abóbora com cravo e canela.",
+      "Junte o eritritol e apure em fogo baixo.",
+      "Finalize com coco ralado."
+    ],
+    "foto": "fotos/doce-de-abobora-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "doce-de-banana-sem-acucar",
+    "titulo": "Doce de Banana Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 45,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Potássio da banana",
+      "Fibras",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Junte bananas, água, cravo e canela.",
+      "Cozinhe em fogo baixo mexendo.",
+      "Apure até ficar escuro e firme."
+    ],
+    "foto": "fotos/doce-de-banana-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "doce-de-leite-sem-acucar",
+    "titulo": "Doce de Leite Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 15,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do leite",
+      "Cálcio",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Doure o leite em pó na panela seca.",
+      "Bata com água quente e xilitol.",
+      "Deixe esfriar para engrossar."
+    ],
+    "foto": "fotos/doce-de-leite-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "doce-de-leite-vegano",
+    "titulo": "Doce de leite vegano",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 15,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Gorduras do coco",
+      "Energia",
+      "Sem leite animal"
+    ],
+    "resumo": [
+      "Bata água e aveia até ficar liso e transfira para a panela sem coar.",
+      "Com o fogo desligado, misture leite de coco, açúcar e baunilha.",
+      "Cozinhe mexendo até engrossar e atingir ponto de fita."
+    ],
+    "foto": "fotos/doce-de-leite-vegano.webp",
+    "amostra": false
+  },
+  {
+    "id": "doce-tres-sabores-zero-acucar",
+    "titulo": "Doce Três Sabores Zero Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína do leite",
+      "Antioxidantes do cacau e do morango",
+      "Fibras da granola"
+    ],
+    "resumo": [
+      "Prepare três cremes: chocolate, morango e coco.",
+      "Monte em camadas nas taças.",
+      "Gele entre camadas e decore com granola."
+    ],
+    "foto": "fotos/doce-tres-sabores-zero-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "docinho-funcional-de-damasco",
+    "titulo": "Docinho Funcional de Damasco",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 5,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Fibras do damasco",
+      "Gorduras boas das nozes",
+      "Potássio"
+    ],
+    "resumo": [
+      "Processe damascos, coco e nozes.",
+      "Enrole bolinhas.",
+      "Passe no coco ralado."
+    ],
+    "foto": "fotos/docinho-funcional-de-damasco.jpg",
+    "amostra": false
+  },
+  {
+    "id": "empada-fit-com-5-ingredientes",
+    "titulo": "Empada Fit com 5 Ingredientes",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 42,
+    "tempoAtivo": 12,
+    "nutrientes": [
+      "Betacaroteno da batata-doce",
+      "Proteína do frango",
+      "Fibras da aveia"
+    ],
+    "resumo": [
+      "Faça a massa de batata-doce, aveia e ovo.",
+      "Forre as forminhas e recheie com frango.",
+      "Cubra e asse a 180 °C."
+    ],
+    "foto": "fotos/empada-fit-com-5-ingredientes.jpg",
+    "amostra": false
+  },
+  {
+    "id": "escondidinho-com-batata-doce",
+    "titulo": "Escondidinho com Batata-Doce",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 27,
+    "tempoAtivo": 12,
+    "nutrientes": [
+      "Betacaroteno da batata-doce",
+      "Proteína da carne",
+      "Ferro"
+    ],
+    "resumo": [
+      "Refogue a carne com cebola e tomate.",
+      "Cubra com o purê de batata-doce e clara.",
+      "Gratine com parmesão a 200 °C."
+    ],
+    "foto": "fotos/escondidinho-com-batata-doce.jpg",
+    "amostra": false
+  },
+  {
+    "id": "esfiha-aberta-fit",
+    "titulo": "Esfiha Aberta Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 37,
+    "tempoAtivo": 12,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Cálcio do queijo",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Misture aveia, leite e fermento.",
+      "Abra discos na assadeira e cubra com queijo e tomate.",
+      "Asse a 200 °C por 20 a 25 minutos."
+    ],
+    "foto": "fotos/esfiha-aberta-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "espaguete-de-abobrinha",
+    "titulo": "Espaguete de Abobrinha",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 18,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Fibras da abobrinha",
+      "Licopeno do tomate",
+      "Baixo em carboidrato"
+    ],
+    "resumo": [
+      "Corte a abobrinha em fios.",
+      "Prepare o molho de tomate pelado.",
+      "Salteie a abobrinha em fogo alto e misture ao molho."
+    ],
+    "foto": "fotos/espaguete-de-abobrinha.jpg",
+    "amostra": false
+  },
+  {
+    "id": "estrogonofe-de-carne-rapido",
+    "titulo": "Estrogonofe de Carne Rápido",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 25,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína da carne",
+      "Ferro",
+      "Vitaminas do cogumelo"
+    ],
+    "resumo": [
+      "Sele a carne em fogo alto.",
+      "Junte cebola, cogumelo, mostarda e extrato.",
+      "Finalize com o creme fora do fogo alto."
+    ],
+    "foto": "fotos/estrogonofe-de-carne-rapido.jpg",
+    "amostra": false
+  },
+  {
+    "id": "file-de-tilapia-empanado",
+    "titulo": "Filé de Tilápia Empanado",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 22,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína magra do peixe",
+      "Fibras da aveia",
+      "Ômega-3"
+    ],
+    "resumo": [
+      "Tempere a tilápia com limão e alho.",
+      "Passe no ovo e na farinha de aveia.",
+      "Asse ou doure até ficar crocante."
+    ],
+    "foto": "fotos/file-de-tilapia-empanado.jpg",
+    "amostra": false
+  },
+  {
+    "id": "gelatina-unicornio",
+    "titulo": "Gelatina Unicórnio",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 170,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do iogurte",
+      "Cálcio",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Dissolva cada gelatina em água quente.",
+      "Bata cada uma com iogurte.",
+      "Monte camadas nas taças e gele."
+    ],
+    "foto": "fotos/gelatina-unicornio.jpg",
+    "amostra": false
+  },
+  {
+    "id": "geleia-de-amora-sem-acucar",
+    "titulo": "Geleia de Amora Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 27,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Antioxidantes da amora",
+      "Vitamina C",
+      "Fibras"
+    ],
+    "resumo": [
+      "Cozinhe as amoras com limão e adoçante.",
+      "Amasse e apure em fogo baixo.",
+      "Deixe esfriar para firmar."
+    ],
+    "foto": "fotos/geleia-de-amora-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "goiabada-sem-acucar",
+    "titulo": "Goiabada Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Vitamina C da goiaba",
+      "Fibras",
+      "Pectina natural da maçã"
+    ],
+    "resumo": [
+      "Bata goiabas e maçã com a água e peneire.",
+      "Cozinhe em fogo baixo mexendo.",
+      "Apure até desgrudar da panela."
+    ],
+    "foto": "fotos/goiabada-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "granola-salgada",
+    "titulo": "Granola Salgada",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 25,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Gorduras boas das sementes",
+      "Ômega-3 da chia"
+    ],
+    "resumo": [
+      "Misture aveia, sementes, azeite, sal e ervas.",
+      "Espalhe na assadeira.",
+      "Asse a 160 °C mexendo até dourar."
+    ],
+    "foto": "fotos/granola-salgada.jpg",
+    "amostra": false
+  },
+  {
+    "id": "iogurte-com-frutas-crocancia",
+    "titulo": "Iogurte com frutas & crocância",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 4,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Antioxidantes",
+      "Proteínas",
+      "Gorduras boas"
+    ],
+    "resumo": [
+      "Coloque iogurte natural em uma tigela.",
+      "Adicione frutas da estação e aveia.",
+      "Finalize com castanhas picadas e canela."
+    ],
+    "foto": "fotos/iogurte-com-frutas-crocancia.webp",
+    "amostra": false
+  },
+  {
+    "id": "iscas-de-peixe",
+    "titulo": "Iscas de Peixe",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 22,
+    "tempoAtivo": 12,
+    "nutrientes": [
+      "Proteína magra do peixe",
+      "Ômega-3",
+      "Vitamina C do limão"
+    ],
+    "resumo": [
+      "Tempere as tiras de peixe com limão e alho.",
+      "Empane no ovo e na farinha.",
+      "Doure na air fryer ou na frigideira."
+    ],
+    "foto": "fotos/iscas-de-peixe.jpg",
+    "amostra": false
+  },
+  {
+    "id": "lasanha-rapida-e-pratica",
+    "titulo": "Lasanha Rápida e Prática",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do presunto e do queijo",
+      "Cálcio",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Espalhe molho no fundo da travessa.",
+      "Alterne massa, presunto, muçarela e molho.",
+      "Termine com parmesão e asse a 190 °C."
+    ],
+    "foto": "fotos/lasanha-rapida-e-pratica.jpg",
+    "amostra": false
+  },
+  {
+    "id": "macarrao-a-carbonara",
+    "titulo": "Macarrão à Carbonara",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 22,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Cálcio do queijo",
+      "Energia da massa"
+    ],
+    "resumo": [
+      "Cozinhe a massa e doure o bacon.",
+      "Misture ovos e queijo numa tigela.",
+      "Junte tudo fora do fogo até virar um creme."
+    ],
+    "foto": "fotos/macarrao-a-carbonara.jpg",
+    "amostra": false
+  },
+  {
+    "id": "maria-mole-funcional",
+    "titulo": "Maria-Mole Funcional",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 315,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Colágeno da gelatina",
+      "Fibras do coco",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Dissolva a gelatina na água fervente.",
+      "Bata com o adoçante até ficar aerado.",
+      "Gele e corte em quadrados com coco."
+    ],
+    "foto": "fotos/maria-mole-funcional.jpg",
+    "amostra": false
+  },
+  {
+    "id": "massa-de-chia-com-queijo-e-tomate",
+    "titulo": "Massa de chia com queijo e tomate",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 15,
+    "tempoAtivo": null,
+    "rendimento": "1 massa recheada",
+    "nutrientes": [
+      "Fibras",
+      "Ômega-3 vegetal",
+      "Saciedade",
+      "Cálcio"
+    ],
+    "ingredientes": [
+      "2 colheres (sopa) de chia",
+      "½ xícara de água (120 ml)",
+      "40 g de queijo branco ou muçarela",
+      "½ tomate em rodelas",
+      "Orégano e sal a gosto"
+    ],
+    "utensilios": [
+      "Tigela pequena",
+      "Frigideira antiaderente",
+      "Espátula",
+      "Colher",
+      "Faca"
+    ],
+    "antesDeComecar": "Hidrate a chia até que todas as sementes estejam envolvidas no gel.",
+    "calor": "Não vai ao forno. Frigideira em fogo baixo por 3–4 minutos de cada lado.",
+    "passos": [
+      "Misture chia, água e sal. Aguarde 10–15 minutos, mexendo uma vez na metade do tempo.",
+      "Espalhe o gel em uma frigideira antiaderente, formando uma camada fina. Cozinhe até a massa firmar e soltar.",
+      "Vire, cubra com queijo, tomate e orégano, dobre e aqueça até o queijo derreter."
+    ],
+    "resumo": [
+      "Hidrate a chia com água até formar um gel.",
+      "Espalhe uma porção fina em frigideira e cozinhe até firmar.",
+      "Recheie com queijo e tomate e aqueça novamente."
+    ],
+    "substituicoes": "Troque o queijo por frango desfiado ou patê caseiro.",
+    "dica": "Medidas organizadas para 1 porção generosa.",
+    "fonte": {
+      "nome": "Substituto do pão com chia — YouTube",
+      "url": "https://www.youtube.com/watch?v=-TldeWRoyyo"
+    },
+    "foto": "fotos/massa-de-chia-com-queijo-e-tomate.webp",
+    "descricaoFoto": "",
+    "adicionadaEm": null,
+    "amostra": true
+  },
+  {
+    "id": "milk-shake-de-acai-com-banana",
+    "titulo": "Milk-Shake de Açaí com Banana",
+    "categoria": "doces",
+    "momento": "pré/pós-treino",
+    "tempoTotal": 5,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Antioxidantes do açaí",
+      "Potássio da banana",
+      "Energia para o treino"
+    ],
+    "resumo": [
+      "Coloque açaí, banana e líquido no liquidificador.",
+      "Bata até ficar cremoso.",
+      "Sirva na hora."
+    ],
+    "foto": "fotos/milk-shake-de-acai-com-banana.jpg",
+    "amostra": false
+  },
+  {
+    "id": "mingau-de-aveia-com-banana",
+    "titulo": "Mingau de aveia com banana",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 10,
+    "tempoAtivo": null,
+    "rendimento": "1 tigela",
+    "nutrientes": [
+      "Aveia",
+      "Fibras",
+      "Banana",
+      "Energia estável"
+    ],
+    "ingredientes": [
+      "½ xícara de aveia em flocos (45 g)",
+      "1 xícara de leite ou bebida vegetal",
+      "1 banana pequena, metade amassada e metade em rodelas",
+      "½ colher (chá) de canela",
+      "1 pitada de sal"
+    ],
+    "utensilios": [
+      "Panela pequena",
+      "Colher de pau",
+      "Tigela",
+      "Faca"
+    ],
+    "antesDeComecar": "Amasse metade da banana antes de ligar o fogo para adoçar e engrossar o mingau.",
+    "calor": "Panela em fogo baixo por 5–7 minutos, mexendo a cada minuto.",
+    "passos": [
+      "Coloque aveia, leite, banana amassada, sal e canela na panela ainda fria.",
+      "Leve ao fogo baixo e mexa até a aveia hidratar e o creme engrossar.",
+      "Desligue, aguarde 1 minuto e sirva com as rodelas de banana e mais canela."
+    ],
+    "resumo": [
+      "Cozinhe a aveia até formar um mingau cremoso.",
+      "Junte a banana e misture ou finalize em rodelas.",
+      "Sirva quente."
+    ],
+    "substituicoes": "Troque parte da banana por maçã picada e canela.",
+    "dica": "Medidas organizadas para 1 porção generosa.",
+    "fonte": {
+      "nome": "Receitas fit — Receiteria",
+      "url": "https://www.receiteria.com.br/receitas-fit/"
+    },
+    "foto": "fotos/mingau-de-aveia-com-banana.webp",
+    "descricaoFoto": "",
+    "adicionadaEm": null,
+    "amostra": true
+  },
+  {
+    "id": "mingau-de-aveia-sem-acucar",
+    "titulo": "Mingau de Aveia Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 7,
+    "tempoAtivo": 2,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Potássio da banana",
+      "Cálcio do leite"
+    ],
+    "resumo": [
+      "Cozinhe a aveia no leite.",
+      "Mexa até engrossar.",
+      "Sirva com banana e canela."
+    ],
+    "foto": "fotos/mingau-de-aveia-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "minissanduiche-integral",
+    "titulo": "Minissanduíche Integral",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 15,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína do atum",
+      "Ômega-3",
+      "Fibras do pão integral"
+    ],
+    "resumo": [
+      "Misture atum, ricota e cheiro-verde.",
+      "Recheie o pão.",
+      "Corte em triângulos."
+    ],
+    "foto": "fotos/minissanduiche-integral.jpg",
+    "amostra": false
+  },
+  {
+    "id": "misto-quente-fit",
+    "titulo": "Misto Quente Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 5,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Proteína do ovo e do peito de peru",
+      "Cálcio do queijo",
+      "Sem glúten"
+    ],
+    "resumo": [
+      "Bata ovo e tapioca e faça o disco na frigideira.",
+      "Recheie com queijo, peito de peru e ricota.",
+      "Dobre e aqueça até o queijo derreter."
+    ],
+    "foto": "fotos/misto-quente-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "molho-caesar-fit",
+    "titulo": "Molho Caesar Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 5,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do iogurte",
+      "Cálcio do parmesão",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Junte iogurte, azeite, parmesão, mostarda e alho.",
+      "Bata até ficar liso.",
+      "Tempere e use na salada."
+    ],
+    "foto": "fotos/molho-caesar-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "moqueca-de-peixe",
+    "titulo": "Moqueca de Peixe",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do peixe",
+      "Ômega-3",
+      "Vitamina C dos pimentões"
+    ],
+    "resumo": [
+      "Tempere o peixe com limão, sal e pimenta.",
+      "Monte camadas de cebola, pimentão, tomate e peixe.",
+      "Regue com leite de coco e dendê e cozinhe tampado."
+    ],
+    "foto": "fotos/moqueca-de-peixe.jpg",
+    "amostra": false
+  },
+  {
+    "id": "mousse-de-3-ingredientes",
+    "titulo": "Mousse de 3 ingredientes",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 135,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Cálcio",
+      "Compostos fenólicos",
+      "Gorduras boas"
+    ],
+    "resumo": [
+      "Misture o iogurte com o leite em pó até ficar liso.",
+      "Derreta o chocolate, junte à mistura e mexa até homogeneizar.",
+      "Distribua em potes e leve à geladeira até firmar."
+    ],
+    "foto": "fotos/mousse-de-3-ingredientes.webp",
+    "amostra": false
+  },
+  {
+    "id": "mousse-de-banana-fit",
+    "titulo": "Mousse de Banana Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 125,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Gorduras boas do abacate",
+      "Proteína do iogurte",
+      "Potássio da banana"
+    ],
+    "resumo": [
+      "Bata abacate ou banana com pasta de amendoim e iogurte.",
+      "Adoce e distribua nas taças.",
+      "Gele e polvilhe canela."
+    ],
+    "foto": "fotos/mousse-de-banana-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "mousse-de-maracuja-fit",
+    "titulo": "Mousse de Maracujá Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 125,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Vitamina C do maracujá",
+      "Proteína do iogurte",
+      "Cálcio"
+    ],
+    "resumo": [
+      "Bata suco de maracujá, iogurte, leite em pó e adoçante.",
+      "Distribua nas taças.",
+      "Gele por 2 horas."
+    ],
+    "foto": "fotos/mousse-de-maracuja-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "mousse-rapida-de-abacate",
+    "titulo": "Mousse rápida de abacate",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 6,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Gorduras boas",
+      "Fibras",
+      "Antioxidantes"
+    ],
+    "resumo": [
+      "Bata abacate, cacau e banana madura.",
+      "Ajuste a textura com um gole de leite.",
+      "Finalize com coco ralado e sirva gelado."
+    ],
+    "foto": "fotos/mousse-rapida-de-abacate.webp",
+    "amostra": false
+  },
+  {
+    "id": "nhoque-pratico",
+    "titulo": "Nhoque Prático",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 20,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Carboidrato da batata",
+      "Potássio",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Misture batata, farinha, gema e temperos.",
+      "Faça rolinhos e corte os nhoques.",
+      "Cozinhe até flutuarem e cubra com molho."
+    ],
+    "foto": "fotos/nhoque-pratico.jpg",
+    "amostra": false
+  },
+  {
+    "id": "omelete-de-legumes",
+    "titulo": "Omelete de Legumes",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 9,
+    "tempoAtivo": 4,
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Betacaroteno da cenoura",
+      "Fibras dos legumes"
+    ],
+    "resumo": [
+      "Bata os ovos com sal.",
+      "Junte abobrinha, cenoura, tomate e salsinha.",
+      "Cozinhe dos dois lados em fogo médio-baixo."
+    ],
+    "foto": "fotos/omelete-de-legumes.jpg",
+    "amostra": false
+  },
+  {
+    "id": "omelete-de-verdes-em-10-min",
+    "titulo": "Omelete de verdes em 10 min",
+    "categoria": "salgadas",
+    "momento": "pré/pós-treino",
+    "tempoTotal": 10,
+    "tempoAtivo": null,
+    "rendimento": "1 omelete",
+    "nutrientes": [
+      "Proteínas magras",
+      "Ferro",
+      "Colina"
+    ],
+    "ingredientes": [
+      "2 ovos",
+      "½ xícara de folhas verdes picadas",
+      "¼ de tomate em cubos",
+      "1 colher (sopa) de cebola picada",
+      "1 colher (chá) de azeite",
+      "1 fatia de pão integral para acompanhar",
+      "Sal e pimenta a gosto"
+    ],
+    "utensilios": [
+      "Tigela",
+      "Garfo",
+      "Frigideira antiaderente",
+      "Espátula",
+      "Tábua"
+    ],
+    "antesDeComecar": "Pique os vegetais em pedaços pequenos para que cozinhem junto com os ovos.",
+    "calor": "Não vai ao forno. Fogo baixo a médio por 3–4 minutos.",
+    "passos": [
+      "Bata os ovos com sal e pimenta. Aqueça o azeite e refogue a cebola por 1 minuto.",
+      "Junte as folhas e o tomate, mexa por 30 segundos e despeje os ovos batidos.",
+      "Cozinhe até as bordas firmarem, dobre com a espátula e sirva com o pão tostado."
+    ],
+    "resumo": [
+      "Bata os ovos e misture folhas picadas.",
+      "Cozinhe em frigideira antiaderente até firmar.",
+      "Sirva com tomate e uma fatia de pão integral."
+    ],
+    "substituicoes": "Sem espinafre? Couve, rúcula ou brócolis picadinho entram no lugar sem complicar.",
+    "dica": "Medidas organizadas para 1 porção generosa.",
+    "fonte": null,
+    "foto": "fotos/omelete-de-verdes-em-10-min.webp",
+    "descricaoFoto": "",
+    "adicionadaEm": null,
+    "amostra": true
+  },
+  {
+    "id": "omelete-enrolada-de-cenoura-e-abobrinha",
+    "titulo": "Omelete enrolada de cenoura e abobrinha",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 15,
+    "tempoAtivo": 10,
+    "rendimento": "",
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Betacaroteno da cenoura",
+      "Cálcio do queijo"
+    ],
+    "ingredientes": [
+      "2 ovos",
+      "1 cenoura pequena ralada",
+      "½ abobrinha pequena ralada",
+      "Sal a gosto",
+      "1 colher (sopa) de amido de milho",
+      "Queijo muçarela para o recheio",
+      "Óleo ou azeite para untar a frigideira"
+    ],
+    "utensilios": [
+      "Tigela",
+      "Ralador",
+      "Frigideira antiaderente",
+      "Espátula"
+    ],
+    "antesDeComecar": "",
+    "calor": "Fogão, em frigideira untada",
+    "passos": [
+      "Quebre os ovos numa tigela.",
+      "Rale a cenoura e a abobrinha e junte aos ovos.",
+      "Acrescente o amido de milho e o sal e misture bem.",
+      "Unte a frigideira e espalhe a massa, cobrindo todo o fundo.",
+      "Quando dourar embaixo, vire com a espátula.",
+      "Cubra com fatias de muçarela, enrole a omelete ainda na frigideira e sirva em pedaços."
+    ],
+    "resumo": [
+      "Misture ovos, cenoura e abobrinha raladas, amido e sal.",
+      "Espalhe na frigideira untada e vire quando dourar.",
+      "Cubra com muçarela e enrole."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "Mamãe Vida Saudável — YouTube",
+      "url": "https://www.youtube.com/shorts/PrpNJ4MEQ1U"
+    },
+    "foto": "fotos/omelete-enrolada-de-cenoura-e-abobrinha.jpg",
+    "descricaoFoto": "A rolled vegetable omelette on a white plate: the outside is plain golden egg flecked with tiny orange bits of grated carrot and green bits of grated zucchini. It is cut in half, and melted mozzarella is visible only at the cut ends. No sauce and nothing on top. A whole carrot and a whole zucchini on the table beside the plate.",
+    "origemPreparo": "fonte",
+    "adicionadaEm": "2026-11-29",
+    "amostra": true
+  },
+  {
+    "id": "omelete-rapido",
+    "titulo": "Omelete rápido",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 4,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Gorduras naturais",
+      "Saciedade",
+      "Baixo carboidrato"
+    ],
+    "resumo": [
+      "Bata os ovos e tempere.",
+      "Cozinhe em frigideira até firmar.",
+      "Dobre e sirva imediatamente."
+    ],
+    "foto": "fotos/omelete-rapido.webp",
+    "amostra": false
+  },
+  {
+    "id": "overnight-de-cacau-chia",
+    "titulo": "Overnight de cacau & chia",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 5,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras prebióticas",
+      "Magnésio",
+      "Proteínas"
+    ],
+    "resumo": [
+      "Misture aveia, chia, leite e cacau num pote.",
+      "Leve à geladeira por pelo menos 30 min (ou de um dia para o outro).",
+      "Finalize com banana e pasta de amendoim."
+    ],
+    "foto": "fotos/overnight-de-cacau-chia.webp",
+    "amostra": false
+  },
+  {
+    "id": "pacoca-sem-acucar",
+    "titulo": "Paçoca Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 10,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Gorduras boas do amendoim",
+      "Proteína",
+      "Proteína do iogurte"
+    ],
+    "resumo": [
+      "Processe o amendoim com o eritritol.",
+      "Junte a pasta de amendoim e o iogurte.",
+      "Sirva na taça."
+    ],
+    "foto": "fotos/pacoca-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "palha-italiana-de-banana-fit",
+    "titulo": "Palha Italiana de Banana Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 50,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Amido resistente da biomassa",
+      "Antioxidantes do cacau",
+      "Gorduras boas das castanhas"
+    ],
+    "resumo": [
+      "Cozinhe biomassa, cacau e xilitol até engrossar.",
+      "Misture castanhas e coco.",
+      "Espalhe na travessa, gele e corte."
+    ],
+    "foto": "fotos/palha-italiana-de-banana-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "panqueca-de-banana-e-coco",
+    "titulo": "Panqueca de banana e coco",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 10,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Fibras",
+      "Potássio",
+      "Gorduras do coco"
+    ],
+    "resumo": [
+      "Amasse a banana e misture com coco ralado e ovos.",
+      "Cozinhe porções em frigideira untada, virando para dourar.",
+      "Sirva pura ou com mel opcional."
+    ],
+    "foto": "fotos/panqueca-de-banana-e-coco.webp",
+    "amostra": false
+  },
+  {
+    "id": "panqueca-de-banana-fit-com-aveia",
+    "titulo": "Panqueca de Banana Fit com Aveia",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 10,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Potássio da banana",
+      "Fibras da aveia",
+      "Proteína do ovo e do whey"
+    ],
+    "resumo": [
+      "Misture banana, ovo, aveia e canela.",
+      "Cozinhe pequenas panquecas em fogo baixo.",
+      "Sirva com a calda de whey."
+    ],
+    "foto": "fotos/panqueca-de-banana-fit-com-aveia.jpg",
+    "amostra": false
+  },
+  {
+    "id": "panqueca-de-frango-desfiado",
+    "titulo": "Panqueca de Frango Desfiado",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 30,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína do frango",
+      "Cálcio do queijo",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Bata a massa e faça os discos.",
+      "Recheie com frango e enrole.",
+      "Cubra com molho e queijo e gratine."
+    ],
+    "foto": "fotos/panqueca-de-frango-desfiado.jpg",
+    "amostra": false
+  },
+  {
+    "id": "panqueca-fit-de-banana-e-ovo",
+    "titulo": "Panqueca fit de banana e ovo",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 10,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Potássio",
+      "Fibras",
+      "Vitaminas"
+    ],
+    "resumo": [
+      "Bata os ovos e a banana no liquidificador ou mixer.",
+      "Despeje em frigideira antiaderente em fogo baixo.",
+      "Doure os dois lados e sirva."
+    ],
+    "foto": "fotos/panqueca-fit-de-banana-e-ovo.webp",
+    "amostra": false
+  },
+  {
+    "id": "panqueca-fit-de-whey-e-cacau",
+    "titulo": "Panqueca fit de whey e cacau",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 15,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Cacau",
+      "Whey protein",
+      "Energia"
+    ],
+    "resumo": [
+      "Misture os ingredientes até obter uma massa.",
+      "Cozinhe porções em frigideira até firmarem.",
+      "Sirva no café da manhã."
+    ],
+    "foto": "fotos/panqueca-fit-de-whey-e-cacau.webp",
+    "amostra": false
+  },
+  {
+    "id": "pao-de-aveia-com-iogurte",
+    "titulo": "Pão de Aveia com Iogurte",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 43,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Fibras dos farelos",
+      "Proteína dos ovos e do iogurte",
+      "Saciedade"
+    ],
+    "resumo": [
+      "Bata ovos e iogurte.",
+      "Junte os farelos, o sal, as ervas e o fermento.",
+      "Asse a 180 °C por 30 a 35 minutos."
+    ],
+    "foto": "fotos/pao-de-aveia-com-iogurte.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pao-de-aveia-na-airfryer",
+    "titulo": "Pão de Aveia na Airfryer",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 25,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Proteína do iogurte e do ovo",
+      "Saciedade"
+    ],
+    "resumo": [
+      "Misture aveia, iogurte, ovo, sal e fermento.",
+      "Coloque na forminha e cubra com sementes.",
+      "Asse na air fryer a 160 °C."
+    ],
+    "foto": "fotos/pao-de-aveia-na-airfryer.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pao-de-mel-saudavel-de-caneca",
+    "titulo": "Pão de Mel Saudável de Caneca",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 5,
+    "tempoAtivo": 2,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Antioxidantes do cacau",
+      "Proteína do ovo"
+    ],
+    "resumo": [
+      "Misture tudo na caneca, menos o chocolate.",
+      "Leve ao micro-ondas por 2 a 3 minutos.",
+      "Cubra com o chocolate derretido."
+    ],
+    "foto": "fotos/pao-de-mel-saudavel-de-caneca.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pao-de-queijo-fit-de-tapioca",
+    "titulo": "Pão de Queijo Fit de Tapioca",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 10,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Proteína do ovo e dos queijos",
+      "Cálcio",
+      "Sem glúten"
+    ],
+    "resumo": [
+      "Misture tapioca, queijos, ovo e sal.",
+      "Despeje na frigideira e tampe.",
+      "Doure dos dois lados."
+    ],
+    "foto": "fotos/pao-de-queijo-fit-de-tapioca.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pao-fit-de-frigideira",
+    "titulo": "Pão Fit de Frigideira",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 7,
+    "tempoAtivo": 2,
+    "nutrientes": [
+      "Proteína do ovo",
+      "Fibras da aveia",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Misture ovo, aveia, azeite, sal e fermento.",
+      "Cozinhe tampado na frigideira.",
+      "Vire e doure o outro lado."
+    ],
+    "foto": "fotos/pao-fit-de-frigideira.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pasta-de-pistache-pura",
+    "titulo": "Pasta de Pistache Pura",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 20,
+    "tempoAtivo": 20,
+    "nutrientes": [
+      "Gorduras boas do pistache",
+      "Proteína vegetal",
+      "Vitamina B6"
+    ],
+    "resumo": [
+      "Coloque os pistaches no processador.",
+      "Processe raspando as laterais.",
+      "Continue até virar uma pasta lisa."
+    ],
+    "foto": "fotos/pasta-de-pistache-pura.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pastel-de-forno-fit",
+    "titulo": "Pastel de Forno Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do frango",
+      "Fibras da aveia",
+      "Cálcio da ricota"
+    ],
+    "resumo": [
+      "Prepare a massa ou use discos de wrap.",
+      "Recheie com frango e ricota e feche com garfo.",
+      "Pincele gema e asse a 190 °C."
+    ],
+    "foto": "fotos/pastel-de-forno-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pate-de-frango-fit-simples",
+    "titulo": "Patê de Frango Fit Simples",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 5,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do frango",
+      "Cálcio da ricota",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Processe o frango.",
+      "Misture a ricota, o azeite e os temperos.",
+      "Sirva com pão ou torradas."
+    ],
+    "foto": "fotos/pate-de-frango-fit-simples.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pate-de-ovo-fit",
+    "titulo": "Patê de Ovo Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 13,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Colina",
+      "Cálcio"
+    ],
+    "resumo": [
+      "Cozinhe os ovos por 10 minutos.",
+      "Amasse com requeijão ou iogurte.",
+      "Tempere com cebolinha, sal e pimenta."
+    ],
+    "foto": "fotos/pate-de-ovo-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "peixe-grelhado-com-molho-de-abacaxi",
+    "titulo": "Peixe Grelhado com Molho de Abacaxi",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 20,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do peixe",
+      "Vitamina C do abacaxi",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Tempere e grelhe o peixe.",
+      "Cozinhe abacaxi, suco e alho e engrosse com amido.",
+      "Sirva o peixe com o molho."
+    ],
+    "foto": "fotos/peixe-grelhado-com-molho-de-abacaxi.jpg",
+    "amostra": false
+  },
+  {
+    "id": "peixe-na-airfryer-com-limao",
+    "titulo": "Peixe na airfryer com limão",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Peixe",
+      "Limão",
+      "Pouca gordura"
+    ],
+    "resumo": [
+      "Tempere o peixe e coloque-o na airfryer.",
+      "Asse até cozinhar e dourar.",
+      "Finalize com limão ao servir."
+    ],
+    "foto": "fotos/peixe-na-airfryer-com-limao.webp",
+    "amostra": false
+  },
+  {
+    "id": "pizza-de-frigideira-fit-facil",
+    "titulo": "Pizza de Frigideira Fit Fácil",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 15,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Proteína do ovo",
+      "Cálcio do queijo"
+    ],
+    "resumo": [
+      "Misture aveia, ovo e água.",
+      "Cozinhe o disco na frigideira e vire.",
+      "Cubra, tampe e deixe o queijo derreter."
+    ],
+    "foto": "fotos/pizza-de-frigideira-fit-facil.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pizza-low-carb-de-couve-flor",
+    "titulo": "Pizza low carb de couve-flor",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 35,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Couve-flor",
+      "Fibras",
+      "Baixo carboidrato",
+      "Proteínas do recheio"
+    ],
+    "resumo": [
+      "Prepare a base de couve-flor e leve ao forno para firmar.",
+      "Cubra com o recheio escolhido.",
+      "Asse novamente até dourar."
+    ],
+    "foto": "fotos/pizza-low-carb-de-couve-flor.webp",
+    "amostra": false
+  },
+  {
+    "id": "pudim-de-chia-com-cacau",
+    "titulo": "Pudim de Chia com Cacau",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 63,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Fibras da chia",
+      "Ômega-3",
+      "Antioxidantes do cacau"
+    ],
+    "resumo": [
+      "Misture leite, cacau e adoçante.",
+      "Junte a chia e mexa bem.",
+      "Gele até firmar."
+    ],
+    "foto": "fotos/pudim-de-chia-com-cacau.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pudim-de-chocolate-diet",
+    "titulo": "Pudim de Chocolate Diet",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 190,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Cálcio do leite",
+      "Antioxidantes do cacau",
+      "Colágeno da gelatina"
+    ],
+    "resumo": [
+      "Aqueça leite com cacau e eritritol.",
+      "Bata com a gelatina dissolvida.",
+      "Coloque nas forminhas e gele."
+    ],
+    "foto": "fotos/pudim-de-chocolate-diet.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pudim-fit-de-coco-com-calda-de-frutas-vermelhas",
+    "titulo": "Pudim Fit de Coco com Calda de Frutas Vermelhas",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 190,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Gorduras do coco",
+      "Antioxidantes das frutas vermelhas",
+      "Cálcio"
+    ],
+    "resumo": [
+      "Bata leite de coco, leite, gelatina e xilitol.",
+      "Gele na forma por 2 a 3 horas.",
+      "Cubra com a calda de frutas vermelhas."
+    ],
+    "foto": "fotos/pudim-fit-de-coco-com-calda-de-frutas-vermelhas.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pure-de-mandioca-fit",
+    "titulo": "Purê de Mandioca Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 15,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Energia da mandioca",
+      "Fibras",
+      "Sem glúten"
+    ],
+    "resumo": [
+      "Esprema a mandioca cozida ainda quente.",
+      "Junte manteiga e cream cheese.",
+      "Aqueça mexendo e tempere."
+    ],
+    "foto": "fotos/pure-de-mandioca-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "quibe-assado-vegetariano",
+    "titulo": "Quibe Assado Vegetariano",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 35,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína vegetal do grão-de-bico",
+      "Fibras do trigo",
+      "Cálcio da ricota"
+    ],
+    "resumo": [
+      "Misture grão-de-bico, trigo, quinoa e temperos.",
+      "Monte camadas de massa e recheio de ricota.",
+      "Asse a 180 °C por 20 minutos."
+    ],
+    "foto": "fotos/quibe-assado-vegetariano.jpg",
+    "amostra": false
+  },
+  {
+    "id": "quibe-de-abobora",
+    "titulo": "Quibe de Abóbora",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 45,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Betacaroteno da abóbora",
+      "Fibras do trigo",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Misture abóbora, trigo, cebola, hortelã e temperos.",
+      "Espalhe na assadeira e faça cortes.",
+      "Asse a 190 °C por 30 minutos."
+    ],
+    "foto": "fotos/quibe-de-abobora.jpg",
+    "amostra": false
+  },
+  {
+    "id": "quiche-de-queijo",
+    "titulo": "Quiche de Queijo",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína dos ovos e do queijo",
+      "Cálcio",
+      "Energia da massa"
+    ],
+    "resumo": [
+      "Faça a massa, forre a forma e pré-asse.",
+      "Bata ovos, creme de leite, queijo e temperos.",
+      "Recheie e asse a 180 °C por 25 minutos."
+    ],
+    "foto": "fotos/quiche-de-queijo.jpg",
+    "amostra": false
+  },
+  {
+    "id": "quiche-de-shimeji-fit",
+    "titulo": "Quiche de Shimeji Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Gorduras boas das amêndoas",
+      "Proteína do cottage",
+      "Vitaminas do cogumelo"
+    ],
+    "resumo": [
+      "Faça a massa de amêndoas e forre as forminhas.",
+      "Recheie com shimeji ou palmito, cottage e cenoura.",
+      "Asse a 180 °C por 25 a 30 minutos."
+    ],
+    "foto": "fotos/quiche-de-shimeji-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "rabanada-fit-de-frigideira",
+    "titulo": "Rabanada Fit de Frigideira",
+    "categoria": "doces",
+    "momento": "café",
+    "tempoTotal": 13,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Fibras do pão integral",
+      "Proteína do ovo",
+      "Cálcio do leite"
+    ],
+    "resumo": [
+      "Passe o pão no leite e no ovo.",
+      "Doure na frigideira dos dois lados.",
+      "Polvilhe canela e xilitol."
+    ],
+    "foto": "fotos/rabanada-fit-de-frigideira.jpg",
+    "amostra": false
+  },
+  {
+    "id": "rap10-integral-com-pasta-de-atum",
+    "titulo": "Rap10 Integral com Pasta de Atum",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 7,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do atum",
+      "Ômega-3",
+      "Fibras da massa integral"
+    ],
+    "resumo": [
+      "Misture atum, ricota, cenoura e salsinha.",
+      "Aqueça a massa por 30 segundos, se quiser.",
+      "Recheie e enrole."
+    ],
+    "foto": "fotos/rap10-integral-com-pasta-de-atum.jpg",
+    "amostra": false
+  },
+  {
+    "id": "refogado-de-legumes",
+    "titulo": "Refogado de Legumes",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 18,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Vitamina C do brócolis",
+      "Betacaroteno da cenoura",
+      "Fibras"
+    ],
+    "resumo": [
+      "Refogue cebola e alho.",
+      "Junte cenoura, depois brócolis e abobrinha.",
+      "Salteie em fogo alto e tempere."
+    ],
+    "foto": "fotos/refogado-de-legumes.jpg",
+    "amostra": false
+  },
+  {
+    "id": "risoto-de-shitake",
+    "titulo": "Risoto de Shitake",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Vitaminas do shitake",
+      "Cálcio do parmesão",
+      "Energia do arroz"
+    ],
+    "resumo": [
+      "Refogue a cebola e toste o arroz.",
+      "Junte vinho e depois o caldo aos poucos, mexendo.",
+      "Finalize com cogumelos, manteiga e parmesão."
+    ],
+    "foto": "fotos/risoto-de-shitake.jpg",
+    "amostra": false
+  },
+  {
+    "id": "rosquinha-de-polvilho-fit",
+    "titulo": "Rosquinha de Polvilho Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Sem glúten",
+      "Gorduras boas do azeite",
+      "Proteína do ovo"
+    ],
+    "resumo": [
+      "Escalde o polvilho com água e azeite ferventes.",
+      "Junte o ovo e sove.",
+      "Modele as rosquinhas e asse a 180 °C."
+    ],
+    "foto": "fotos/rosquinha-de-polvilho-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salada-de-atum-com-feijao-fradinho",
+    "titulo": "Salada de atum com feijão-fradinho",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 15,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Fibras",
+      "Carboidrato complexo",
+      "Vitaminas"
+    ],
+    "resumo": [
+      "Misture o atum e o feijão-fradinho.",
+      "Junte cebola roxa, tomate e milho.",
+      "Tempere e sirva fria."
+    ],
+    "foto": "fotos/salada-de-atum-com-feijao-fradinho.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salada-de-frutas-simples",
+    "titulo": "Salada de Frutas Simples",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 15,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Vitamina C",
+      "Fibras",
+      "Antioxidantes das frutas"
+    ],
+    "resumo": [
+      "Pique as frutas.",
+      "Misture e regue com suco de laranja.",
+      "Guarde na geladeira."
+    ],
+    "foto": "fotos/salada-de-frutas-simples.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salada-de-macarrao-fit",
+    "titulo": "Salada de Macarrão Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 20,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Fibras do macarrão integral",
+      "Proteína do atum ou frango",
+      "Vitamina C do brócolis"
+    ],
+    "resumo": [
+      "Cozinhe o macarrão al dente e esfrie.",
+      "Misture atum ou frango e legumes.",
+      "Envolva com o requeijão."
+    ],
+    "foto": "fotos/salada-de-macarrao-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salada-de-quinoa",
+    "titulo": "Salada de Quinoa",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 13,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Proteína vegetal da quinoa",
+      "Fibras",
+      "Vitamina C do tomate e do limão"
+    ],
+    "resumo": [
+      "Lave e cozinhe a quinoa.",
+      "Esfrie e misture tomate, pepino e cebola roxa.",
+      "Tempere com limão, azeite, sal e salsinha."
+    ],
+    "foto": "fotos/salada-de-quinoa.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salada-de-quinoa-com-vegetais",
+    "titulo": "Salada de quinoa com vegetais",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 20,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas vegetais",
+      "Fibras",
+      "Gorduras boas",
+      "Micronutrientes"
+    ],
+    "resumo": [
+      "Cozinhe a quinoa e deixe esfriar.",
+      "Misture com cebola, cogumelos, cenoura, azeitona, tomate e salsinha.",
+      "Tempere e sirva."
+    ],
+    "foto": "fotos/salada-de-quinoa-com-vegetais.webp",
+    "amostra": false
+  },
+  {
+    "id": "salada-fitness-no-pote",
+    "titulo": "Salada Fitness no Pote",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 10,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do frango",
+      "Fibras da ervilha",
+      "Betacaroteno da cenoura"
+    ],
+    "resumo": [
+      "Coloque o molho no fundo do pote.",
+      "Faça camadas: ervilha, cenoura, frango e alface.",
+      "Feche e guarde na geladeira."
+    ],
+    "foto": "fotos/salada-fitness-no-pote.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salada-simples",
+    "titulo": "Salada Simples",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 5,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Fibras das folhas",
+      "Vitamina C",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Lave e seque as folhas.",
+      "Junte tomates e pepino.",
+      "Tempere com azeite, limão e sal na hora."
+    ],
+    "foto": "fotos/salada-simples.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salgadinho-fit-de-batata-doce-com-frango-e-queijo",
+    "titulo": "Salgadinho Fit de Batata-Doce com Frango e Queijo",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 45,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Betacaroteno da batata-doce",
+      "Proteína do frango",
+      "Cálcio do queijo"
+    ],
+    "resumo": [
+      "Abra porções de batata-doce na mão.",
+      "Recheie com frango e queijo e feche.",
+      "Asse a 200 °C até dourar."
+    ],
+    "foto": "fotos/salgadinho-fit-de-batata-doce-com-frango-e-queijo.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salgado-proteico-low-carb",
+    "titulo": "Salgado Proteico Low Carb",
+    "categoria": "salgadas",
+    "momento": "pré/pós-treino",
+    "tempoTotal": 28,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Proteína do frango e do ovo",
+      "Gorduras boas das amêndoas",
+      "Baixo em carboidrato"
+    ],
+    "resumo": [
+      "Processe frango, ovo, farinha e fermento.",
+      "Modele com recheio de ricota.",
+      "Polvilhe gergelim e asse a 200 °C."
+    ],
+    "foto": "fotos/salgado-proteico-low-carb.jpg",
+    "amostra": false
+  },
+  {
+    "id": "salpicao-de-frango-simples",
+    "titulo": "Salpicão de Frango Simples",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 25,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína do frango",
+      "Betacaroteno da cenoura",
+      "Gorduras boas das amêndoas"
+    ],
+    "resumo": [
+      "Misture frango, cenoura e tomates.",
+      "Envolva com iogurte, azeite e sal.",
+      "Gele e finalize com amêndoas e salsinha."
+    ],
+    "foto": "fotos/salpicao-de-frango-simples.jpg",
+    "amostra": false
+  },
+  {
+    "id": "sanduiche-arais",
+    "titulo": "Sanduíche Arais",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 22,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína da carne",
+      "Ferro",
+      "Energia do pão"
+    ],
+    "resumo": [
+      "Tempere a carne com cebola e especiarias.",
+      "Recheie o pão pita com uma camada fina.",
+      "Grelhe dos dois lados até a carne cozinhar."
+    ],
+    "foto": "fotos/sanduiche-arais.jpg",
+    "amostra": false
+  },
+  {
+    "id": "sanduiche-integral",
+    "titulo": "Sanduíche Integral",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 7,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do frango e do cottage",
+      "Fibras do pão integral",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Monte o sanduíche com frango, cottage e tomate.",
+      "Tempere com sal e orégano.",
+      "Doure na frigideira."
+    ],
+    "foto": "fotos/sanduiche-integral.jpg",
+    "amostra": false
+  },
+  {
+    "id": "sanduiche-natural-de-frango-com-iogurte",
+    "titulo": "Sanduíche Natural de Frango com Iogurte",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 7,
+    "tempoAtivo": 7,
+    "nutrientes": [
+      "Proteína do frango",
+      "Fibras do pão multigrão",
+      "Betacaroteno da cenoura"
+    ],
+    "resumo": [
+      "Misture frango, iogurte, cenoura e sal.",
+      "Espalhe no pão com rúcula.",
+      "Feche e corte ao meio."
+    ],
+    "foto": "fotos/sanduiche-natural-de-frango-com-iogurte.jpg",
+    "amostra": false
+  },
+  {
+    "id": "sanduiche-vegano-colorido",
+    "titulo": "Sanduíche Vegano Colorido",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 10,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína vegetal do homus",
+      "Ferro do espinafre",
+      "Antioxidantes da beterraba"
+    ],
+    "resumo": [
+      "Espalhe o homus no pão.",
+      "Cubra com cenoura, beterraba e folhas.",
+      "Tempere com azeite e sal e feche."
+    ],
+    "foto": "fotos/sanduiche-vegano-colorido.jpg",
+    "amostra": false
+  },
+  {
+    "id": "shake-proteico",
+    "titulo": "Shake Proteico",
+    "categoria": "doces",
+    "momento": "pré/pós-treino",
+    "tempoTotal": 3,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Proteína do whey",
+      "Fibras do farelo de aveia",
+      "Potássio"
+    ],
+    "resumo": [
+      "Coloque fruta, líquido, aveia e whey no liquidificador.",
+      "Bata até ficar cremoso.",
+      "Beba logo em seguida."
+    ],
+    "foto": "fotos/shake-proteico.jpg",
+    "amostra": false
+  },
+  {
+    "id": "snack-de-grao-de-bico",
+    "titulo": "Snack de Grão-de-Bico",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 35,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína vegetal",
+      "Fibras",
+      "Ferro"
+    ],
+    "resumo": [
+      "Seque bem o grão-de-bico.",
+      "Tempere com azeite, páprica, sal e pimenta.",
+      "Asse a 200 °C até ficar crocante."
+    ],
+    "foto": "fotos/snack-de-grao-de-bico.jpg",
+    "amostra": false
+  },
+  {
+    "id": "sopa-de-cebola",
+    "titulo": "Sopa de Cebola",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Compostos sulfurados da cebola",
+      "Cálcio do queijo",
+      "Hidratação"
+    ],
+    "resumo": [
+      "Caramelize a cebola na manteiga.",
+      "Junte a farinha e o caldo e cozinhe.",
+      "Cubra com pão e queijo e gratine."
+    ],
+    "foto": "fotos/sopa-de-cebola.jpg",
+    "amostra": false
+  },
+  {
+    "id": "sorvete-fit-de-banana-com-pasta-de-amendoim",
+    "titulo": "Sorvete Fit de Banana com Pasta de Amendoim",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 125,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Potássio da banana",
+      "Gorduras boas do amendoim",
+      "Sem açúcar adicionado"
+    ],
+    "resumo": [
+      "Congele a banana em rodelas.",
+      "Processe com a pasta de amendoim até ficar cremoso.",
+      "Sirva na hora ou congele para firmar."
+    ],
+    "foto": "fotos/sorvete-fit-de-banana-com-pasta-de-amendoim.jpg",
+    "amostra": false
+  },
+  {
+    "id": "suco-verde-com-ora-pro-nobis",
+    "titulo": "Suco Verde com Ora-Pro-Nóbis",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 5,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína vegetal da ora-pro-nóbis",
+      "Ferro",
+      "Vitamina C do limão"
+    ],
+    "resumo": [
+      "Bata as folhas com limão e água gelada.",
+      "Coe se preferir.",
+      "Sirva com gelo."
+    ],
+    "foto": "fotos/suco-verde-com-ora-pro-nobis.jpg",
+    "amostra": false
+  },
+  {
+    "id": "sufle-de-legumes-fit",
+    "titulo": "Suflê de Legumes Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 50,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína dos ovos e da ricota",
+      "Fibras dos legumes",
+      "Cálcio"
+    ],
+    "resumo": [
+      "Refogue os legumes e misture com ricota, gemas e queijo.",
+      "Incorpore as claras em neve.",
+      "Asse a 180 °C sem abrir o forno."
+    ],
+    "foto": "fotos/sufle-de-legumes-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "sufle-de-repolho-fit",
+    "titulo": "Suflê de Repolho Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Vitamina C do repolho",
+      "Proteína dos ovos",
+      "Fibras"
+    ],
+    "resumo": [
+      "Refogue o repolho com cebola.",
+      "Misture as gemas e o queijo e incorpore as claras em neve.",
+      "Asse a 180 °C por 25 a 30 minutos."
+    ],
+    "foto": "fotos/sufle-de-repolho-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "suspiro-sem-acucar",
+    "titulo": "Suspiro Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 60,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína das claras",
+      "Sem açúcar adicionado",
+      "Sem gordura"
+    ],
+    "resumo": [
+      "Bata as claras em neve com gotas de limão.",
+      "Junte o adoçante aos poucos até ficar firme.",
+      "Modele e asse a 100 °C."
+    ],
+    "foto": "fotos/suspiro-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "tapioca-com-queijo-e-ovo",
+    "titulo": "Tapioca com Queijo e Ovo",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 8,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Cálcio do queijo",
+      "Energia da tapioca"
+    ],
+    "resumo": [
+      "Peneire a tapioca na frigideira.",
+      "Recheie com ovos mexidos e queijo.",
+      "Dobre e sirva."
+    ],
+    "foto": "fotos/tapioca-com-queijo-e-ovo.jpg",
+    "amostra": false
+  },
+  {
+    "id": "tomate-recheado-com-queijo",
+    "titulo": "Tomate Recheado com Queijo",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 13,
+    "tempoAtivo": 8,
+    "nutrientes": [
+      "Licopeno do tomate",
+      "Cálcio dos queijos",
+      "Vitamina C"
+    ],
+    "resumo": [
+      "Corte a tampa e retire o miolo dos tomates.",
+      "Recheie com os queijos e temperos.",
+      "Aqueça até o queijo derreter."
+    ],
+    "foto": "fotos/tomate-recheado-com-queijo.jpg",
+    "amostra": false
+  },
+  {
+    "id": "torta-de-carne-moida-low-carb",
+    "titulo": "Torta de Carne Moída Low Carb",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 45,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Proteína da carne e dos ovos",
+      "Ferro",
+      "Baixo em carboidrato"
+    ],
+    "resumo": [
+      "Refogue a carne com cebola e alho.",
+      "Bata ovos, creme, farinha, parmesão e fermento.",
+      "Misture com a carne e asse a 180 °C."
+    ],
+    "foto": "fotos/torta-de-carne-moida-low-carb.jpg",
+    "amostra": false
+  },
+  {
+    "id": "torta-de-legumes-fit",
+    "titulo": "Torta de Legumes Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 65,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Fibras da farinha integral e da couve",
+      "Proteína dos ovos e da ricota",
+      "Ferro da couve"
+    ],
+    "resumo": [
+      "Bata ovos, leite, ricota e farinha.",
+      "Misture a couve e a abobrinha.",
+      "Asse a 180 °C por 40 a 50 minutos."
+    ],
+    "foto": "fotos/torta-de-legumes-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "torta-de-maca-fit",
+    "titulo": "Torta de Maçã Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 60,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Fibras da aveia e da maçã",
+      "Proteína dos ovos",
+      "Canela"
+    ],
+    "resumo": [
+      "Misture farinha de aveia, ovos, adoçante e fermento.",
+      "Cubra com fatias de maçã com limão e canela.",
+      "Asse a 180 °C por 40 a 45 minutos."
+    ],
+    "foto": "fotos/torta-de-maca-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "torta-de-salsicha-de-liquidificador",
+    "titulo": "Torta de Salsicha de Liquidificador",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Proteína dos ovos e da salsicha",
+      "Cálcio do leite e do queijo",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Bata leite, óleo, ovos, farinha e queijo.",
+      "Monte massa, recheio de salsicha e molho, e massa.",
+      "Asse a 180 °C por 30 minutos."
+    ],
+    "foto": "fotos/torta-de-salsicha-de-liquidificador.jpg",
+    "amostra": false
+  },
+  {
+    "id": "torta-fria-de-frango-com-pure-de-batata",
+    "titulo": "Torta Fria de Frango com Purê de Batata",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 50,
+    "tempoAtivo": 20,
+    "nutrientes": [
+      "Proteína do frango",
+      "Fibras do pão integral",
+      "Betacaroteno da cenoura"
+    ],
+    "resumo": [
+      "Misture frango, iogurte e cenoura.",
+      "Alterne pão e recheio na travessa.",
+      "Cubra com purê e gele por 30 minutos."
+    ],
+    "foto": "fotos/torta-fria-de-frango-com-pure-de-batata.jpg",
+    "amostra": false
+  },
+  {
+    "id": "torta-salgada-de-sardinha-e-legumes",
+    "titulo": "Torta salgada de sardinha e legumes",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 25,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteínas",
+      "Cálcio",
+      "Fibras",
+      "Gorduras insaturadas"
+    ],
+    "resumo": [
+      "Misture ovos, iogurte, azeite, temperos e farinha; incorpore o fermento.",
+      "Misture sardinha, tomate, pimentão, cebola, azeitonas e milho.",
+      "Monte massa e recheio e asse por 25 minutos."
+    ],
+    "foto": "fotos/torta-salgada-de-sardinha-e-legumes.webp",
+    "amostra": false
+  },
+  {
+    "id": "tortinha-de-frango-fitness",
+    "titulo": "Tortinha de Frango Fitness",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 8,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Proteína do frango e do ovo",
+      "Fibras da aveia",
+      "Cálcio do iogurte"
+    ],
+    "resumo": [
+      "Misture aveia, iogurte, ovo e temperos.",
+      "Junte frango, azeitonas e fermento.",
+      "Cozinhe na caneca no micro-ondas."
+    ],
+    "foto": "fotos/tortinha-de-frango-fitness.jpg",
+    "amostra": false
+  },
+  {
+    "id": "tosta-verde-de-abacate",
+    "titulo": "Tosta verde de abacate",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 7,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Gorduras boas",
+      "Fibras",
+      "Magnésio"
+    ],
+    "resumo": [
+      "Amasse o abacate com limão e uma pitada de sal.",
+      "Espalhe sobre o pão integral tostado.",
+      "Cubra com ovo, sementes e pimenta."
+    ],
+    "foto": "fotos/tosta-verde-de-abacate.webp",
+    "amostra": false
+  },
+  {
+    "id": "trufa-de-uva-sem-acucar",
+    "titulo": "Trufa de Uva Sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 22,
+    "tempoAtivo": 12,
+    "nutrientes": [
+      "Proteína do leite",
+      "Antioxidantes do cacau",
+      "Vitaminas da uva"
+    ],
+    "resumo": [
+      "Faça a massa de leite em pó com água e adoçante.",
+      "Envolva cada uva com a massa.",
+      "Passe no cacau e gele."
+    ],
+    "foto": "fotos/trufa-de-uva-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "vitamina-de-pitaya",
+    "titulo": "Vitamina de Pitaya",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 3,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Antioxidantes da pitaya",
+      "Fibras",
+      "Cálcio do leite"
+    ],
+    "resumo": [
+      "Retire a polpa da pitaya.",
+      "Bata com o leite e o adoçante.",
+      "Sirva gelada."
+    ],
+    "foto": "fotos/vitamina-de-pitaya.jpg",
+    "amostra": false
+  },
+  {
+    "id": "waffle-low-carb",
+    "titulo": "Waffle Low Carb",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 8,
+    "tempoAtivo": 3,
+    "nutrientes": [
+      "Proteína do ovo",
+      "Gorduras boas das amêndoas",
+      "Baixo em carboidrato"
+    ],
+    "resumo": [
+      "Misture ovo, farinha de amêndoas, creme e adoçante.",
+      "Junte fermento e baunilha.",
+      "Asse na máquina de waffle."
+    ],
+    "foto": "fotos/waffle-low-carb.jpg",
+    "amostra": false
+  },
+  {
+    "id": "wrap-fit-integral-facil",
+    "titulo": "Wrap Fit Integral Fácil",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 20,
+    "tempoAtivo": 15,
+    "nutrientes": [
+      "Fibras da farinha integral",
+      "Proteína do frango",
+      "Vitaminas das folhas"
+    ],
+    "resumo": [
+      "Faça a massa com farinha, água, azeite e sal.",
+      "Abra discos finos e doure na frigideira.",
+      "Recheie com frango, leguminosas e folhas."
+    ],
+    "foto": "fotos/wrap-fit-integral-facil.jpg",
+    "amostra": false
+  }
+]

@@ -6,11 +6,12 @@ nomes internos (projeto Pages `nutriflow`, pasta, repositório, valor `origemPre
 
 ## Estrutura
 - `site/` — **a única pasta publicada.** HTML + CSS + JS puro em módulos ES, sem build.
-  - `site/dados/receitas.json` — fonte única das receitas (lista ordenada por `id`).
+  - `site/dados/vitrine.json` — **gerado** por `gerar_vitrine` (nunca editar à mão): todas as receitas só com os campos do cartão; as 6 com `amostra: true` levam o texto completo.
   - `site/fotos/<id>.jpg|.webp` — uma foto por receita; `_padrao-salgadas.webp` e `_padrao-doces.webp` são as fotos reserva.
   - `site/js/receitas.js` — lógica pura (busca, filtros, rotas, escape, seções), testada no Node.
   - `site/app.js` — DOM e eventos. Todo texto vindo de receita passa por `escaparHtml`.
-- `ferramentas/` — Python só com biblioteca padrão: `validar.py`, `gerar_foto.py`, `aplicar_revisao.py`, `migrar.py` (uso único), `publicar.sh`, `estilo-fotos.md`, `gerar_icones.py` (ícones do app).
+- `dados/receitas.json` — **fonte única das receitas** (lista ordenada por `id`), fora de `site/` para não ser publicada. Exatamente 6 receitas têm `amostra: true` (3 salgadas, 3 doces).
+- `ferramentas/` — Python só com biblioteca padrão: `validar.py`, `gerar_vitrine.py`, `gerar_foto.py`, `aplicar_revisao.py`, `migrar.py` (uso único), `publicar.sh`, `estilo-fotos.md`, `gerar_icones.py` (ícones do app).
 - `testes/` (Node) e `ferramentas/testes/` (unittest).
 - `DESIGN.md` — identidade visual "Feira" (cores, fontes, marca, layout). Consulte antes de mexer no visual.
 - `docs/specs/` e `docs/plans/` — desenho e plano aprovados. `legado/` — versão antiga do Manus, só consulta.
@@ -18,7 +19,8 @@ nomes internos (projeto Pages `nutriflow`, pasta, repositório, valor `origemPre
 
 ## Comandos
 ```bash
-python3 -m ferramentas.validar                              # confere receitas e fotos
+python3 -m ferramentas.gerar_vitrine                        # refaz site/dados/vitrine.json (rodar após mexer em dados/receitas.json)
+python3 -m ferramentas.validar                              # confere receitas, fotos e as 6 amostras
 python3 -m unittest discover -s ferramentas/testes -t .      # testes das ferramentas
 npm test                                                     # testes do app
 python3 -m ferramentas.gerar_foto gerar <id> "<descrição em inglês>" -n 3
@@ -26,6 +28,7 @@ python3 -m ferramentas.gerar_foto finalizar rascunhos/fotos/<id>-<n>.jpg <id>
 python3 -m ferramentas.gerar_icones                       # refaz favicon.ico/png e ícone do iPhone
 ferramentas/publicar.sh                                      # valida, testa e publica site/
 ```
+Atenção: até a Tarefa 6 da porta de acesso, o app local ainda busca `dados/receitas.json` dentro de `site/` e não funciona; não publicar nesse intervalo.
 App local: `preview_start` com a configuração `nutriflow` (serve só `site/` na porta 8080).
 
 ## Regras

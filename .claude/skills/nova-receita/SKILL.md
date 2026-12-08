@@ -18,7 +18,7 @@ O dono manda um ou mais links. Para cada um, siga os passos em ordem. Fale com o
 - **YouTube:** leia a descrição do vídeo. Se ela não trouxer ingredientes e preparo, explique ao dono que precisa da legenda e peça permissão para instalar o `yt-dlp` (`python3 -m pip install --user yt-dlp`) e baixar **só a legenda** (`yt-dlp --skip-download --write-auto-subs --sub-langs pt.* -o "rascunhos/legenda" <link>`). Nunca baixe o vídeo.
 
 ## 2. Conferir duplicada
-Abra `site/dados/receitas.json` e procure receita com o mesmo `fonte.url` ou com título parecido (sem acentos e maiúsculas). Se existir, pergunte ao dono se quer substituir ou pular.
+Abra `dados/receitas.json` e procure receita com o mesmo `fonte.url` ou com título parecido (sem acentos e maiúsculas). Se existir, pergunte ao dono se quer substituir ou pular.
 
 ## 3. Montar a receita
 Formato exato (veja `docs/specs/2026-11-29-nutriflow-receitas-design.md`, seção "Formato de uma receita"):
@@ -44,8 +44,9 @@ Envie as fotos aprovadas (SendUserFile) e um resumo: título, categoria, momento
 ```bash
 python3 -m ferramentas.gerar_foto finalizar rascunhos/fotos/<id>-<n>.jpg <id>
 ```
-Adicione a receita a `site/dados/receitas.json` (mantenha a lista em ordem alfabética do `id`) e rode:
+Adicione a receita a `dados/receitas.json` (mantenha a lista em ordem alfabética do `id`) e rode:
 ```bash
+python3 -m ferramentas.gerar_vitrine
 python3 -m ferramentas.validar
 npm test
 ```
@@ -53,7 +54,7 @@ Os dois precisam passar. Abra o app local (`preview_start` com a configuração 
 
 ## 7. Salvar e publicar
 ```bash
-git add site/
+git add dados/ site/
 git commit -m "Receita: <título>"
 ferramentas/publicar.sh
 ```

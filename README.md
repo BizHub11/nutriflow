@@ -4,7 +4,7 @@ Receitas saudáveis e fitness, rápidas e fáceis, sempre à mão. App estático
 publicado no Cloudflare Pages: https://fitculinary.com.br
 
 ## Pastas
-- `site/` — o app publicado. As receitas ficam em `site/dados/receitas.json` e as fotos em `site/fotos/`.
+- `site/` — o app publicado. As receitas ficam em `dados/receitas.json` e as fotos em `site/fotos/`.
 - `ferramentas/` — scripts em Python (só biblioteca padrão): validar receitas, gerar fotos, publicar.
 - `docs/` — desenho e plano do projeto.
 - `legado/` — a versão antiga (Manus), guardada só para consulta.

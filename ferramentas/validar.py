@@ -1,4 +1,4 @@
-"""Confere site/dados/receitas.json e as fotos.
+"""Confere dados/receitas.json e as fotos de site/fotos/.
 
 Uso: python3 -m ferramentas.validar
 """
@@ -28,6 +28,7 @@ LISTAS_DE_TEXTO = ("ingredientes", "passos", "nutrientes", "resumo", "utensilios
 TEXTOS = ("rendimento", "calor", "antesDeComecar", "substituicoes")
 LIMITE_CALOR = 160
 FOTOS_PADRAO = ("fotos/_padrao-salgadas.webp", "fotos/_padrao-doces.webp")
+TOTAL_AMOSTRAS = 6
 ID_VALIDO = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
@@ -106,9 +107,23 @@ def validar_receita(r, pasta_site):
     return erros
 
 
-def validar(receitas, pasta_site):
+def validar_amostras(receitas):
+    amostras = [r for r in receitas if r.get("amostra") is True]
+    erros = []
+    if len(amostras) != TOTAL_AMOSTRAS:
+        erros.append(f"amostra: devem ser {TOTAL_AMOSTRAS} receitas com amostra: true (há {len(amostras)})")
+    for categoria in sorted(CATEGORIAS):
+        n = sum(1 for r in amostras if r.get("categoria") == categoria)
+        if n != TOTAL_AMOSTRAS // 2:
+            erros.append(f"amostra: devem ser {TOTAL_AMOSTRAS // 2} de {categoria} (há {n})")
+    return erros
+
+
+def validar(receitas, pasta_site, exigir_amostras=False):
     pasta_site = Path(pasta_site)
     erros = [f"foto padrão ausente: {p}" for p in FOTOS_PADRAO if not (pasta_site / p).is_file()]
+    if exigir_amostras:
+        erros.extend(validar_amostras(receitas))
     vistos = set()
     for r in receitas:
         if r.get("id") in vistos:
@@ -120,8 +135,8 @@ def validar(receitas, pasta_site):
 
 def main():
     pasta_site = RAIZ / "site"
-    receitas = json.loads((pasta_site / "dados" / "receitas.json").read_text(encoding="utf-8"))
-    erros = validar(receitas, pasta_site)
+    receitas = json.loads((RAIZ / "dados" / "receitas.json").read_text(encoding="utf-8"))
+    erros = validar(receitas, pasta_site, exigir_amostras=True)
     for e in erros:
         print(e)
     print(f"{len(receitas)} receitas, {len(erros)} erros")

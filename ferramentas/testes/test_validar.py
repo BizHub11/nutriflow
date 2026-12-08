@@ -135,6 +135,28 @@ class TestValidar(unittest.TestCase):
         (self.site / "fotos" / "_padrao-doces.webp").unlink()
         self.assertErro(validar([copy.deepcopy(RECEITA_OK)], self.site), "foto padrão ausente")
 
+    def _lote(self, salgadas, doces):
+        lote = []
+        for i in range(salgadas + doces):
+            r = copy.deepcopy(RECEITA_OK)
+            r["id"] = f"r{i}"
+            r["categoria"] = "salgadas" if i < salgadas else "doces"
+            r["foto"] = "fotos/a.jpg"
+            r["amostra"] = True
+            lote.append(r)
+        return lote
+
+    def test_exige_seis_amostras(self):
+        self.assertErro(validar(self._lote(3, 2), self.site, exigir_amostras=True), "amostra")
+        self.assertEqual(validar(self._lote(3, 3), self.site, exigir_amostras=True), [])
+
+    def test_amostra_tres_de_cada_categoria(self):
+        self.assertErro(validar(self._lote(4, 2), self.site, exigir_amostras=True), "amostra")
+        self.assertErro(validar(self._lote(2, 4), self.site, exigir_amostras=True), "amostra")
+
+    def test_amostras_so_sao_exigidas_quando_pedido(self):
+        self.assertEqual(validar(self._lote(1, 0), self.site), [])
+
 
 if __name__ == "__main__":
     unittest.main()

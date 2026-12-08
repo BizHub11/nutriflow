@@ -277,7 +277,8 @@
     "fonte": null,
     "foto": "fotos/banana-quente-com-tahine.webp",
     "descricaoFoto": "",
-    "adicionadaEm": null
+    "adicionadaEm": null,
+    "amostra": true
   },
   {
     "id": "barrinha-de-chocolate-sem-acucar",
@@ -1155,7 +1156,8 @@
     },
     "foto": "fotos/brownie-de-whey-com-banana-e-cacau.webp",
     "descricaoFoto": "",
-    "adicionadaEm": null
+    "adicionadaEm": null,
+    "amostra": true
   },
   {
     "id": "brownie-vegano-sem-acucar",
@@ -3102,7 +3104,8 @@
     },
     "foto": "fotos/massa-de-chia-com-queijo-e-tomate.webp",
     "descricaoFoto": "",
-    "adicionadaEm": null
+    "adicionadaEm": null,
+    "amostra": true
   },
   {
     "id": "milk-shake-de-acai-com-banana",
@@ -3193,7 +3196,8 @@
     },
     "foto": "fotos/mingau-de-aveia-com-banana.webp",
     "descricaoFoto": "",
-    "adicionadaEm": null
+    "adicionadaEm": null,
+    "amostra": true
   },
   {
     "id": "mingau-de-aveia-sem-acucar",
@@ -3733,7 +3737,8 @@
     "fonte": null,
     "foto": "fotos/omelete-de-verdes-em-10-min.webp",
     "descricaoFoto": "",
-    "adicionadaEm": null
+    "adicionadaEm": null,
+    "amostra": true
   },
   {
     "id": "omelete-enrolada-de-cenoura-e-abobrinha",
@@ -3787,7 +3792,8 @@
     "foto": "fotos/omelete-enrolada-de-cenoura-e-abobrinha.jpg",
     "descricaoFoto": "A rolled vegetable omelette on a white plate: the outside is plain golden egg flecked with tiny orange bits of grated carrot and green bits of grated zucchini. It is cut in half, and melted mozzarella is visible only at the cut ends. No sauce and nothing on top. A whole carrot and a whole zucchini on the table beside the plate.",
     "origemPreparo": "fonte",
-    "adicionadaEm": "2026-11-29"
+    "adicionadaEm": "2026-11-29",
+    "amostra": true
   },
   {
     "id": "omelete-rapido",

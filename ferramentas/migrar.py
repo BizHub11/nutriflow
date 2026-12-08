@@ -1,4 +1,4 @@
-"""Migração única do catálogo antigo (pasta legado/) para site/dados/receitas.json.
+"""Migração única do catálogo antigo (pasta legado/) para dados/receitas.json.
 
 Uso: python3 -m ferramentas.migrar
 """
@@ -82,8 +82,8 @@ def migrar(raiz=RAIZ):
         receita["id"] = id_
         receita["foto"] = _copiar_foto(receita["foto"], id_, receita["categoria"])
     novas.sort(key=lambda r: slug(r["titulo"]))
-    (SITE / "dados").mkdir(exist_ok=True)
-    (SITE / "dados" / "receitas.json").write_text(
+    (RAIZ / "dados").mkdir(exist_ok=True)
+    (RAIZ / "dados" / "receitas.json").write_text(
         json.dumps(novas, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{len(novas)} receitas migradas")
     return novas

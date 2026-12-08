@@ -8,7 +8,7 @@ import json
 import sys
 from pathlib import Path
 
-ARQUIVO = Path(__file__).resolve().parent.parent / "site" / "dados" / "receitas.json"
+ARQUIVO = Path(__file__).resolve().parent.parent / "dados" / "receitas.json"
 CAMPOS = ("nutrientes", "resumo", "passos", "antesDeComecar", "substituicoes", "calor", "dica", "origemPreparo")
 
 
