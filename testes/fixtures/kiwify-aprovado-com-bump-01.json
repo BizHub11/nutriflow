@@ -1,0 +1,20 @@
+{
+  "order_id": "9b1c2d3e-0000-4000-8000-000000000001",
+  "order_status": "paid",
+  "webhook_event_type": "order_approved",
+  "payment_method": "credit_card",
+  "Customer": {
+    "full_name": "Maria Exemplo",
+    "email": "  Maria@Exemplo.com "
+  },
+  "Product": {
+    "product_id": "ID-APP",
+    "product_name": "FitCulinary App"
+  },
+  "order_bumps": [
+    {
+      "product_id": "ID-BUMP",
+      "product_name": "Cardapio da Semana"
+    }
+  ]
+}

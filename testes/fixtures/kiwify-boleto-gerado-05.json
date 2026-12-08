@@ -1,0 +1,14 @@
+{
+  "order_id": "9b1c2d3e-0000-4000-8000-000000000005",
+  "order_status": "waiting_payment",
+  "webhook_event_type": "billet_created",
+  "payment_method": "credit_card",
+  "Customer": {
+    "full_name": "Maria Exemplo",
+    "email": "  Maria@Exemplo.com "
+  },
+  "Product": {
+    "product_id": "ID-APP",
+    "product_name": "FitCulinary App"
+  }
+}

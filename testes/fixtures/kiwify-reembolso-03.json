@@ -1,0 +1,14 @@
+{
+  "order_id": "9b1c2d3e-0000-4000-8000-000000000003",
+  "order_status": "refunded",
+  "webhook_event_type": "order_refunded",
+  "payment_method": "credit_card",
+  "Customer": {
+    "full_name": "Maria Exemplo",
+    "email": "  Maria@Exemplo.com "
+  },
+  "Product": {
+    "product_id": "ID-APP",
+    "product_name": "FitCulinary App"
+  }
+}
