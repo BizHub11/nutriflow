@@ -34,8 +34,22 @@ App local: `preview_start` com a configuração `nutriflow` (serve só `site/` n
 - **Fotos:** Cloudflare Workers AI, FLUX Schnell (gratuito). Gere 3 opções, olhe cada uma e descarte as com defeito (letras, objetos deformados, ingrediente errado). Fotos novas: JPEG 1200 px, qualidade 80.
 - **Publicar** só com o OK do dono. Antes, `validar` e os dois conjuntos de testes precisam passar (o `publicar.sh` já confere).
 - **TDD:** mudança de comportamento começa com teste que falha.
-- **Registro:** toda mudança importante (visual, estrutura, regras, comandos) deve ser gravada neste `CLAUDE.md` e, se for de visual, no `DESIGN.md`, no mesmo commit.
+- **Registro (pedido do dono):** toda mudança importante (visual, estrutura, regras, comandos) e toda **decisão de negócio** deve ser gravada neste `CLAUDE.md` (seção "Situação atual") e, se for de visual, no `DESIGN.md`, no mesmo commit, seguido de `git push`. Objetivo: nunca perder contexto entre conversas.
 - **Cache:** ao mudar CSS/JS, suba o `?v=N` em `site/index.html` e no import de `site/app.js`.
 - **Commits** em português, terminando com a linha de coautoria do Claude.
 - **GitHub:** repositório privado `BizHub11/nutriflow` (remoto `origin`, via SSH com a chave `~/.ssh/id_ed25519` do Mac). Depois de commitar, `git push` para manter a cópia salva.
 - `wrangler pages deploy` publica no Pages clássico; não usar `--force` (só foi preciso para criar o projeto).
+
+## Situação atual (atualize a cada decisão)
+_Última atualização: 08/12/2026._
+
+**Venda do app (em desenho)** — `docs/specs/2026-12-08-porta-de-acesso-design.md` (rascunho, falta aprovação final do dono):
+- Plataforma Kiwify (conta criada). Pagamento único, 1 ano de acesso; renovação = comprar de novo (soma 1 ano).
+- Vitrine com amostra: todas as receitas visíveis, 6 abertas; demais com cadeado e botão "Liberar acesso".
+- App continua completo (não separar salgadas/doces). Order bump: **Cardápio Semanal dentro do app** (desenhar depois). Sem promessas de dieta/emagrecimento.
+- Construção: tudo no Cloudflare (Pages Functions + D1), login por e-mail com código de 6 dígitos, e-mail via Resend (exige domínio próprio). Interruptor `vendaLigada`; testes numa publicação de prévia.
+- Fase 2: versão em inglês para os EUA, adaptada (ingredientes, medidas), com preço em USD.
+
+**Nome da marca:** o domínio "nutriflow" já é usado por outros; o dono pediu um **nome novo** (forte, fácil de lembrar, falar e usar, com domínio livre). Escolha em andamento. Depois de escolhido: registrar domínio, trocar nome no app, ícones, `DESIGN.md`, este arquivo e (se o dono quiser) a pasta e o repositório.
+
+**Pendências do dono:** nome/domínio, e-mail de suporte, responsável pelos dados (LGPD).
