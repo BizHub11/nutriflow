@@ -110,7 +110,7 @@ O acesso válido a um produto é o maior `vence_em` entre as linhas `ativo` daqu
 - A escolha das 6 receitas de amostra: 3 salgadas e 3 doces, de momentos diferentes, entre as com `origemPreparo: "fonte"` ou com as fotos mais bonitas. O dono pode trocar depois.
 - A busca para quem não comprou funciona só pelo título. A busca por ingrediente fica para quem tem acesso.
 
-## Perguntas em aberto (do dono)
-1. **Domínio próprio.** Ver a seção de e-mail. Também deixa o endereço do app mais confiável para vender do que `nutriflow-c0x.pages.dev`.
-2. **E-mail de contato e suporte** que aparece no rodapé e na página de privacidade.
-3. **Responsável pelos dados** na página de privacidade, exigido pela LGPD: nome da pessoa ou empresa e CNPJ, se houver.
+## Respostas do dono (08/12/2026)
+- **Marca e domínio:** FitCulinary, em `fitculinary.com.br`, já ligado ao Cloudflare e ao projeto Pages. Os e-mails de código saem de um endereço como `acesso@fitculinary.com.br`.
+- **E-mail de suporte:** `contato@fitculinary.com.br`, criado pelo dono. Ele precisa receber mensagens: conferir os registros MX no DNS do Cloudflare.
+- **Responsável pelos dados:** pessoa física durante a construção e os testes; troca para CNPJ antes de ligar a venda. O nome e o documento ficam no arquivo de configuração do site, e o lançamento só acontece com o CNPJ preenchido (item da lista de lançamento).
