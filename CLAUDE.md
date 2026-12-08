@@ -11,7 +11,7 @@ nomes internos (projeto Pages `nutriflow`, pasta, repositório, valor `origemPre
   - `site/js/receitas.js` — lógica pura (busca, filtros, rotas, escape, seções), testada no Node.
   - `site/app.js` — DOM e eventos. Todo texto vindo de receita passa por `escaparHtml`.
 - `dados/receitas.json` — **fonte única das receitas** (lista ordenada por `id`), fora de `site/` para não ser publicada. Exatamente 6 receitas têm `amostra: true` (3 salgadas, 3 doces).
-- `ferramentas/` — Python só com biblioteca padrão: `validar.py`, `gerar_vitrine.py`, `gerar_foto.py`, `aplicar_revisao.py`, `migrar.py` (uso único), `publicar.sh`, `estilo-fotos.md`, `gerar_icones.py` (ícones do app).
+- `ferramentas/` — Python só com biblioteca padrão: `validar.py`, `gerar_vitrine.py`, `gerar_foto.py`, `aplicar_revisao.py`, `migrar.py` (uso único), `publicar.sh`, `estilo-fotos.md`, `gerar_icones.py` (ícones do app), `acesso.py` (libera/cancela acessos à mão no banco).
 - `testes/` (Node) e `ferramentas/testes/` (unittest).
 - `DESIGN.md` — identidade visual "Feira" (cores, fontes, marca, layout). Consulte antes de mexer no visual.
 - `docs/specs/` e `docs/plans/` — desenho e plano aprovados. `legado/` — versão antiga do Manus, só consulta.
