@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
   <header class="topo">
@@ -20,7 +20,9 @@
       <svg class="marca-folha" aria-hidden="true" viewBox="0 0 64 64"><path class="folha" d="M8 50C8 25 27 7 57 7c1 27-17 45-42 45-2 0-5 0-7-2z"/><path class="nervura" d="M14 46C24 33 35 23 49 15"/><path class="onda" d="M3 56c9-6 17-6 25-1s16 5 25-1 8-4 8-4"/></svg>
       <span class="marca-nome">fit<b>culinary</b></span>
     </a>
+    <nav class="conta" id="conta" aria-label="Sua conta" hidden></nav>
   </header>
+  <div class="faixa" id="faixa" role="status" hidden></div>
 
   <main>
     <section id="tela-lista" class="tela">
@@ -73,10 +75,32 @@
       </div>
     </section>
 
+    <section id="tela-entrar" class="tela entrar" hidden>
+      <a class="voltar" href="#">← Voltar às receitas</a>
+      <div class="entrar-caixa">
+        <h1 tabindex="-1">Entrar no FitCulinary</h1>
+        <form id="form-email" novalidate>
+          <p class="entrar-texto">Digite o e-mail da sua compra. Enviamos um código de 6 números para ele.</p>
+          <label class="campo" for="campo-email">E-mail</label>
+          <input class="entrada" id="campo-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
+          <button class="botao" type="submit">Enviar código</button>
+        </form>
+        <form id="form-codigo" novalidate hidden>
+          <p class="entrar-texto" id="msg-codigo"></p>
+          <label class="campo" for="campo-codigo">Código de 6 números</label>
+          <input class="entrada entrada-codigo" id="campo-codigo" name="codigo" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" required>
+          <button class="botao" type="submit">Entrar</button>
+          <button class="botao-link" type="button" id="reenviar" disabled>Enviar o código de novo</button>
+          <button class="botao-link" type="button" id="trocar-email">Usar outro e-mail</button>
+        </form>
+        <p class="entrar-erro" id="entrar-erro" role="alert" hidden></p>
+      </div>
+    </section>
+
     <article id="tela-receita" class="tela receita" hidden></article>
   </main>
 
-  <footer class="rodape">FitCulinary · fotos ilustrativas</footer>
-  <script type="module" src="app.js?v=5"></script>
+  <footer class="rodape">FitCulinary · fotos ilustrativas · <a href="privacidade.html">Privacidade</a></footer>
+  <script type="module" src="app.js?v=6"></script>
 </body>
 </html>

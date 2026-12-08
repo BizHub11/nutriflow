@@ -173,6 +173,81 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 20px 64px; }
 
 .rodape { padding: 32px 20px; text-align: center; font-size: 14px; background: var(--tinta); color: #f6e9e2; }
 
+/* Conta no topo: "Entrar" ou menu com o e-mail e "Sair". */
+.topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.conta { position: relative; min-width: 0; }
+.botao-entrar {
+  display: inline-block; padding: 8px 20px; border: 1.5px solid var(--tinta); border-radius: var(--pilula);
+  font-weight: 700; text-decoration: none;
+}
+.botao-entrar:hover { background: var(--tinta); color: var(--branco); }
+.menu-conta summary {
+  list-style: none; cursor: pointer; max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  padding: 8px 18px; border: 1.5px solid var(--linha); border-radius: var(--pilula); font-size: 15px; font-weight: 600;
+}
+.menu-conta summary::-webkit-details-marker { display: none; }
+.menu-conta summary:hover, .menu-conta[open] summary { border-color: var(--tinta); }
+.menu-conta-lista {
+  position: absolute; right: 0; top: calc(100% + 8px); min-width: 140px; padding: 6px;
+  background: var(--branco); border: 1.5px solid var(--linha); border-radius: var(--raio-foto);
+}
+.menu-conta-lista button {
+  width: 100%; padding: 10px 14px; border: 0; border-radius: 14px; background: transparent;
+  text-align: left; font-weight: 700; cursor: pointer; color: var(--tinta);
+}
+.menu-conta-lista button:hover { background: var(--manga-claro); }
+
+/* Faixa de renovação: creme de manga, logo abaixo do topo. */
+.faixa { padding: 12px 20px; background: var(--manga-claro); text-align: center; font-weight: 600; border-bottom: 1px solid var(--linha); }
+.faixa a { color: var(--tomate); font-weight: 700; text-underline-offset: 3px; }
+
+/* Selo de cadeado nos cartões da vitrine (canto de cima da foto; o tempo fica embaixo). */
+.selo-cadeado {
+  position: absolute; right: 12px; top: 12px;
+  background: var(--tinta); color: var(--branco);
+  border-radius: var(--pilula); padding: 4px 12px; font-size: 14px; font-weight: 700;
+}
+.cartao-trancado .foto { filter: saturate(0.85); }
+
+/* Tela trancada: bloco creme com os dois botões. */
+.trancada { margin-top: 32px; padding: 28px 24px; background: var(--manga-claro); border-radius: var(--raio-bloco); }
+.trancada h2 { font: 800 28px/1.15 var(--titulo); letter-spacing: -0.03em; }
+.trancada p { margin-top: 10px; max-width: 52ch; }
+.trancada-acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.botao { display: inline-block; text-decoration: none; text-align: center; }
+.botao-contorno { background: var(--branco); color: var(--tinta); border: 1.5px solid var(--tinta); padding: 9.5px 22px; }
+.botao-contorno:hover { background: var(--tinta); color: var(--branco); }
+
+/* Tela de entrar */
+.entrar { padding-top: 20px; }
+.entrar-caixa { max-width: 520px; margin: 8px auto 0; padding: 32px 24px; background: var(--manga-claro); border-radius: var(--raio-bloco); }
+.entrar-caixa h1 { font: 800 clamp(32px, 6vw, 44px)/1.05 var(--titulo); letter-spacing: -0.04em; }
+.entrar-caixa form { display: grid; gap: 10px; margin-top: 18px; }
+.entrar-texto { margin-bottom: 4px; }
+.campo { font-size: 15px; font-weight: 700; color: var(--apoio); }
+.entrada {
+  height: 54px; padding: 0 20px; font: inherit; color: var(--tinta);
+  border: 2px solid var(--tinta); border-radius: var(--pilula); background: var(--branco);
+}
+.entrada:focus { outline: 0; border-color: var(--couve); box-shadow: 0 0 0 4px var(--couve-claro); }
+.entrada-codigo { font: 800 28px/1 var(--titulo); letter-spacing: 0.4em; text-align: center; }
+.entrar-caixa .botao { margin-top: 6px; padding: 14px 22px; }
+.botao-link {
+  border: 0; background: transparent; padding: 8px; font-weight: 700; color: var(--couve);
+  cursor: pointer; text-decoration: underline; text-underline-offset: 3px;
+}
+.botao-link:disabled { color: var(--apoio); text-decoration: none; cursor: default; }
+.entrar-erro { margin-top: 16px; padding: 12px 18px; border-radius: var(--raio-foto); background: var(--branco); border: 2px solid var(--tomate); font-weight: 600; }
+
+/* Página de privacidade */
+.texto-legal { max-width: 720px; margin: 0 auto; padding: 32px 0 0; }
+.texto-legal h1 { font: 800 clamp(34px, 6vw, 52px)/1.05 var(--titulo); letter-spacing: -0.04em; margin: 8px 0 20px; }
+.texto-legal h2 { font: 800 24px/1.2 var(--titulo); letter-spacing: -0.03em; margin: 28px 0 8px; }
+.texto-legal ul { margin: 8px 0 0; padding-left: 20px; }
+.texto-legal li::marker { color: var(--tomate); }
+.texto-legal a { color: var(--couve); font-weight: 700; text-underline-offset: 3px; }
+.rodape a { color: inherit; text-underline-offset: 3px; }
+
 /* Tablet */
 @media (min-width: 768px) {
   .topo { padding-left: max(32px, calc(50vw - 558px)); padding-right: max(32px, calc(50vw - 558px)); }

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes } from '../site/js/receitas.js';
+import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes, decidirTela, receitaTrancada } from '../site/js/receitas.js';
 
 const r = (titulo, extra = {}) => ({
   id: titulo, titulo, categoria: 'salgadas', momento: 'lanche', tempoTotal: 15,
@@ -101,4 +101,55 @@ test('montarSecoes diz em que coluna cada seção fica', () => {
     'Em resumo': 'topo', Ingredientes: 'lado', 'Utensílios': 'lado', 'Antes de começar': 'principal',
     'Forno / calor': 'principal', 'Modo de preparo': 'principal', 'Substituições': 'principal', Dica: 'principal',
   });
+});
+
+const HOJE = '2026-12-08';
+
+test('decidirTela: com a venda desligada o app é completo, sem aviso', () => {
+  assert.deepEqual(decidirTela({ vendaLigada: false }, HOJE), { modo: 'completo', aviso: null });
+});
+
+test('decidirTela: venda ligada e sem acesso mostra a vitrine', () => {
+  assert.deepEqual(
+    decidirTela({ vendaLigada: true, conectado: false, acessos: {} }, HOJE),
+    { modo: 'vitrine', aviso: null });
+});
+
+test('decidirTela: acesso ativo perto de vencer ganha aviso com data', () => {
+  const eu = { vendaLigada: true, conectado: true, acessos: { app: { ativo: true, vence_em: '2026-12-18', diasRestantes: 10 } } };
+  assert.deepEqual(decidirTela(eu, HOJE), { modo: 'completo', aviso: { venceEm: '18/12/2026', dias: 10 } });
+});
+
+test('decidirTela: acesso ativo com mais de 15 dias não tem aviso', () => {
+  const eu = { vendaLigada: true, acessos: { app: { ativo: true, vence_em: '2027-12-01', diasRestantes: 358 } } };
+  assert.deepEqual(decidirTela(eu, HOJE), { modo: 'completo', aviso: null });
+});
+
+test('decidirTela: exatamente 15 dias ainda avisa', () => {
+  const eu = { vendaLigada: true, acessos: { app: { ativo: true, vence_em: '2026-12-23', diasRestantes: 15 } } };
+  assert.equal(decidirTela(eu, HOJE).aviso.dias, 15);
+});
+
+test('decidirTela: acesso vencido (inativo) volta para a vitrine', () => {
+  const eu = { vendaLigada: true, conectado: true, acessos: { app: { ativo: false, vence_em: '2026-12-01', diasRestantes: 0 } } };
+  assert.deepEqual(decidirTela(eu, HOJE), { modo: 'vitrine', aviso: null });
+});
+
+test('decidirTela: sem resposta da API cai na vitrine', () => {
+  assert.deepEqual(decidirTela(null, HOJE), { modo: 'vitrine', aviso: null });
+});
+
+test('receitaTrancada: item da vitrine sem amostra é trancado, com ingredientes não', () => {
+  assert.equal(receitaTrancada({ id: 'a', titulo: 'A', amostra: false }), true);
+  assert.equal(receitaTrancada({ id: 'a', titulo: 'A', amostra: true, ingredientes: ['x'] }), false);
+});
+
+test('na vitrine, a busca por ingrediente não encontra receita trancada, só pelo título', () => {
+  const lista = [r('Bolo de cenoura'), r('Sopa', { ingredientes: ['cenoura'] })].map((x, i) => (i === 0 ? { ...x, ingredientes: undefined } : x));
+  assert.deepEqual(titulos(filtrar(lista, { ...TODOS, busca: 'cenoura' })), ['Bolo de cenoura', 'Sopa']);
+  assert.deepEqual(titulos(filtrar(lista, { ...TODOS, busca: 'sopa' })), ['Sopa']);
+});
+
+test('lerRota reconhece a tela de entrar', () => {
+  assert.deepEqual(lerRota('#entrar'), { tela: 'entrar' });
 });

@@ -28,6 +28,7 @@ export function filtrar(receitas, { categoria, tempo, momento, busca }) {
 }
 
 export function lerRota(hash) {
+  if (hash === '#entrar') return { tela: 'entrar' };
   const achado = /^#receita\/(.+)$/.exec(hash || '');
   if (!achado) return { tela: 'lista' };
   try {
@@ -69,4 +70,23 @@ export function montarSecoes(r) {
       if (titulo === 'Modo de preparo' && r.origemPreparo === 'nutriflow') secao.nota = NOTA_PREPARO_NUTRIFLOW;
       return secao;
     });
+}
+
+const DIAS_DO_AVISO = 15;
+
+// Decide o que o app mostra: receitas completas ou vitrine (com cadeados), e se há aviso de renovação.
+export function decidirTela(eu) {
+  if (!eu) return { modo: 'vitrine', aviso: null };
+  if (!eu.vendaLigada) return { modo: 'completo', aviso: null };
+  const app = eu.acessos?.app;
+  if (!app?.ativo) return { modo: 'vitrine', aviso: null };
+  const dias = app.diasRestantes;
+  if (typeof dias !== 'number' || dias > DIAS_DO_AVISO) return { modo: 'completo', aviso: null };
+  const [ano, mes, dia] = String(app.vence_em).split('-');
+  return { modo: 'completo', aviso: { venceEm: `${dia}/${mes}/${ano}`, dias } };
+}
+
+// Na vitrine, receita sem ingredientes é a que está atrás do cadeado.
+export function receitaTrancada(r) {
+  return !r.ingredientes;
 }

@@ -1,0 +1,10 @@
+# Mínimo para o teste local (wrangler pages dev). A Tarefa 7 define o arquivo definitivo.
+name = "nutriflow"
+pages_build_output_dir = "site"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nutriflow-local"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migracoes"

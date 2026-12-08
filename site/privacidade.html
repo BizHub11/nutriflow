@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d62b21">
+  <link rel="icon" href="favicon.ico?v=5" sizes="48x48">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=5">
+  <title>Privacidade — FitCulinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="./" aria-label="FitCulinary, início">
+      <svg class="marca-folha" aria-hidden="true" viewBox="0 0 64 64"><path class="folha" d="M8 50C8 25 27 7 57 7c1 27-17 45-42 45-2 0-5 0-7-2z"/><path class="nervura" d="M14 46C24 33 35 23 49 15"/><path class="onda" d="M3 56c9-6 17-6 25-1s16 5 25-1 8-4 8-4"/></svg>
+      <span class="marca-nome">fit<b>culinary</b></span>
+    </a>
+  </header>
+
+  <main>
+    <article class="texto-legal">
+      <a class="voltar" href="./">← Voltar às receitas</a>
+      <h1>Privacidade</h1>
+      <p>Este texto explica, de forma simples, quais dados o FitCulinary guarda de quem compra o acesso.</p>
+
+      <h2>O que guardamos</h2>
+      <ul>
+        <li>o seu e-mail;</li>
+        <li>os dados do pedido feito na Kiwify (produto, data e situação da compra);</li>
+        <li>a data em que você entrou no app.</li>
+      </ul>
+
+      <h2>Para que usamos</h2>
+      <p>Só para liberar o seu acesso: conferir que a compra existe, enviar o código de entrada para o seu e-mail e saber até quando o acesso vale.</p>
+
+      <h2>Por quanto tempo</h2>
+      <p>Enquanto o seu acesso durar. Registros técnicos de segurança (como as tentativas de entrada) ficam mais 90 dias.</p>
+
+      <h2>Como pedir a exclusão</h2>
+      <p>Escreva para <a id="contato" href="mailto:contato@fitculinary.com.br">contato@fitculinary.com.br</a> e apagamos os seus dados.</p>
+
+      <h2>Responsável pelos dados</h2>
+      <p id="responsavel">a definir</p>
+    </article>
+  </main>
+
+  <footer class="rodape">FitCulinary · <a href="privacidade.html">Privacidade</a></footer>
+  <script type="module">
+    import { CONFIG } from './config.js?v=6';
+    const contato = document.getElementById('contato');
+    contato.textContent = CONFIG.contato;
+    contato.href = `mailto:${CONFIG.contato}`;
+    document.getElementById('responsavel').textContent = CONFIG.responsavel || 'a definir';
+  </script>
+</body>
+</html>

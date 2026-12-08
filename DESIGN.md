@@ -35,5 +35,13 @@ Branco sobre tomate tem contraste ≥ 5:1 (ok para texto). Não usar texto branc
 - Sem sombras; profundidade vem dos blocos de cor.
 - Página da receita: "Em resumo" largura toda; no computador (≥1100px) duas colunas independentes — Ingredientes/Utensílios à esquerda (fixa ao rolar, `top: 90px`), demais seções à direita. Celular: tudo empilhado.
 
+## Porta de acesso (telas de venda, 08/12/2026)
+- **Selo de cadeado:** nos cartões da vitrine sem amostra, canto de cima da foto, pílula tinta com texto branco "🔒 Completo" (o selo de tempo manga fica embaixo). A foto fica levemente dessaturada.
+- **Tela trancada:** mesma página da receita (foto, título, tempo, nutrientes, "Em resumo"), com um bloco creme de manga (raio 28px) com "Receita completa no FitCulinary" e dois botões: "Liberar acesso" (verde-couve, só aparece com `CONFIG.checkoutApp`) e "Já comprei, entrar" (contorno tinta).
+- **Tela de entrar:** caixa creme de manga, largura máx. 520px, campos em pílula com borda tinta (foco couve), código em Bricolage 800 com letras espaçadas; erros em caixa branca com borda tomate; "Enviar o código de novo" fica desligado por 60 s.
+- **Topo:** "Entrar" (pílula com contorno) ou menu com o e-mail e "Sair". Só aparecem com a venda ligada.
+- **Faixa de renovação:** creme de manga, abaixo do topo, texto central "Seu acesso vence em DD/MM. Renovar" (link tomate), a partir de 15 dias antes.
+- **Privacidade:** `site/privacidade.html`, coluna de texto de 720px, título Bricolage; link no rodapé.
+
 ## Ao mudar o visual
 Atualize este arquivo e o `CLAUDE.md`. Ao trocar CSS/JS, suba o `?v=N` em `site/index.html` (e no import de `app.js`) para o navegador não usar versão antiga.
