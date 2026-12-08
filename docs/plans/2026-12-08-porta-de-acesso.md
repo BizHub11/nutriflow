@@ -29,7 +29,7 @@
 
 ---
 
-### Tarefa 1: Receitas fora do site e vitrine gerada
+### Task 1: Receitas fora do site e vitrine gerada
 
 **Arquivos:**
 - Mover: `site/dados/receitas.json` → `dados/receitas.json` (com `git mv`)
@@ -54,7 +54,7 @@
 
 > Aviso: entre esta tarefa e a Tarefa 6, o app local (`preview_start nutriflow`) não encontra `dados/receitas.json`. Não publicar no meio do caminho.
 
-### Tarefa 2: Regras de acesso (lógica pura)
+### Task 2: Regras de acesso (lógica pura)
 
 **Arquivos:** criar `servidor/acesso.js` e `testes/acesso.test.js`.
 
@@ -75,7 +75,7 @@
 - [ ] **Passo 4:** `npm test` → passa.
 - [ ] **Passo 5:** commit e push.
 
-### Tarefa 3: Aviso da Kiwify (leitura e assinatura)
+### Task 3: Aviso da Kiwify (leitura e assinatura)
 
 **Arquivos:** criar `servidor/kiwify.js`, `servidor/produtos.js`, `testes/kiwify.test.js` e `testes/fixtures/kiwify-*.json`.
 
@@ -98,7 +98,7 @@
 - [ ] **Passo 4:** implementar, usando `crypto.subtle` (funciona no Node e no Workers) e comparação em tempo constante.
 - [ ] **Passo 5:** `npm test` → passa. Commit e push.
 
-### Tarefa 4: Banco (esquema e operações)
+### Task 4: Banco (esquema e operações)
 
 **Arquivos:** criar `migracoes/0001_inicial.sql`, `servidor/banco.js`, `testes/apoio/d1-falso.js` e `testes/banco.test.js`.
 
@@ -139,7 +139,7 @@
 - [ ] **Passo 3:** implementar, sempre com `bind` (nunca colar texto no SQL). O reembolso que chega antes da aprovação grava a linha já `cancelado`, para a aprovação atrasada não reativar.
 - [ ] **Passo 4:** `npm test` → passa. Commit e push.
 
-### Tarefa 5: Functions da API e envio do código
+### Task 5: Functions da API e envio do código
 
 **Arquivos:** criar `servidor/email.js`, `servidor/sessao.js`, `functions/api/kiwify.js`, `functions/api/entrar.js`, `functions/api/confirmar.js`, `functions/api/sair.js`, `functions/api/eu.js`, `functions/api/receitas.js` e `testes/api.test.js`.
 
@@ -174,7 +174,7 @@
 - [ ] **Passo 3:** implementar. O IP vem de `request.headers.get('CF-Connecting-IP')`.
 - [ ] **Passo 4:** `npm test` → passa. Commit e push.
 
-### Tarefa 6: Telas do app (vitrine, cadeado, entrar, aviso)
+### Task 6: Telas do app (vitrine, cadeado, entrar, aviso)
 
 **Arquivos:**
 - Modificar: `site/js/receitas.js`, `site/app.js`, `site/index.html`, `site/styles.css`, `DESIGN.md`, `testes/receitas.test.js`
@@ -211,7 +211,7 @@
 - [ ] **Passo 7:** subir `?v=` do CSS e do JS (inclusive no import de `app.js`). Testar no app local de desenvolvimento da Tarefa 7, no celular e no computador. Se a Tarefa 7 ainda não existir, fazer pelo menos `wrangler pages dev` (com `dados` e `functions`). Atualizar o DESIGN.md (selo de cadeado, tela trancada, tela de entrar, faixa de aviso).
 - [ ] **Passo 8:** os dois conjuntos de testes passam. Commit e push.
 
-### Tarefa 7: Infraestrutura, publicação de prévia e ferramenta de acesso
+### Task 7: Infraestrutura, publicação de prévia e ferramenta de acesso
 
 **Arquivos:**
 - Criar: `wrangler.toml`, `ferramentas/acesso.py` e `ferramentas/testes/test_acesso.py`
@@ -243,7 +243,7 @@
 - [ ] **Passo 8:** `ferramentas/publicar.sh previa` (só com o OK do dono). Conferir que o endereço de prévia responde em `/api/eu` com `vendaLigada:true`, e que a produção continua igual a hoje, com `vendaLigada:false` e as receitas completas.
 - [ ] **Passo 9:** CLAUDE.md (comandos novos, `acesso.py`, prévia, secrets por nome e nunca por valor), commit e push.
 
-### Tarefa 8: Teste de ponta a ponta e lista de lançamento
+### Task 8: Teste de ponta a ponta e lista de lançamento
 
 **Arquivos:** criar `docs/lancamento.md`; modificar `servidor/produtos.js`, `site/config.js` e `CLAUDE.md`.
 
