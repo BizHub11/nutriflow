@@ -44,7 +44,7 @@ App local: `preview_start` com a configuração `nutriflow` (serve só `site/` n
 ## Situação atual (atualize a cada decisão)
 _Última atualização: 08/12/2026 (FitCulinary publicado em fitculinary.com.br)._
 
-**Venda do app (em desenho)** — `docs/specs/2026-12-08-porta-de-acesso-design.md` (rascunho, falta aprovação final do dono):
+**Venda do app (em desenho)** — `docs/specs/2026-12-08-porta-de-acesso-design.md` (**aprovado pelo dono em 08/12/2026**; próximo: plano de construção):
 - Plataforma Kiwify (conta criada). Pagamento único, 1 ano de acesso; renovação = comprar de novo (soma 1 ano).
 - Vitrine com amostra: todas as receitas visíveis, 6 abertas; demais com cadeado e botão "Liberar acesso".
 - App continua completo (não separar salgadas/doces). Order bump: **Cardápio Semanal dentro do app** (desenhar depois). Sem promessas de dieta/emagrecimento.
@@ -55,4 +55,4 @@ _Última atualização: 08/12/2026 (FitCulinary publicado em fitculinary.com.br)
 
 **E-mail:** caixa `contato@fitculinary.com.br` na Hostinger; DNS no Cloudflare com MX mx1/mx2.hostinger.com, SPF `include:_spf.mail.hostinger.com` e DKIM `hostingermail1._domainkey` (TXT), conferidos em 08/12. Ao adicionar o Resend (e-mail dos códigos), **juntar** o SPF num registro só, sem apagar o da Hostinger.
 
-**Pendências do dono:** aprovar o desenho da venda; responsável pelos dados = pessoa física na construção, CNPJ antes do lançamento; conferir a marca no INPI.
+**Pendências do dono:** responsável pelos dados = pessoa física na construção, CNPJ antes do lançamento; conferir a marca no INPI.

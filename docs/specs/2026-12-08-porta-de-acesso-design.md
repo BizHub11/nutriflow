@@ -1,6 +1,6 @@
 # Porta de acesso pago do NutriFlow — desenho
 
-Data: 08/12/2026. Situação: rascunho, esperando aprovação do dono.
+Data: 08/12/2026. Situação: **aprovado pelo dono em 08/12/2026**.
 
 ## Intenção
 O dono quer vender o acesso ao NutriFlow pela **Kiwify**. Quem compra ganha acesso por **1 ano**, liberado automaticamente pelo aviso de compra da Kiwify (webhook), e entra digitando o e-mail e um código de 6 dígitos recebido por e-mail. Quem não comprou vê uma **vitrine com amostra**: todas as receitas aparecem com foto e nome, mas só 6 abrem por inteiro. As outras mostram um cadeado e o botão "Liberar acesso", que leva ao checkout da Kiwify.
