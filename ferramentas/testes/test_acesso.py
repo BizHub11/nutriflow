@@ -8,9 +8,20 @@ class TestMontarSql(unittest.TestCase):
         sql = montar_sql("liberar", [" Maria@X.com ", "app"], hoje="2026-12-08")
         self.assertIn("'maria@x.com'", sql)
         self.assertIn("'app'", sql)
-        self.assertIn("'manual-20261208-liberar'", sql)
+        self.assertIn("'manual-20261208-liberar-", sql)
         self.assertIn("+365 days", sql)
         self.assertIn("ON CONFLICT (pedido_id, produto) DO NOTHING", sql)
+
+    def test_pedido_id_unico_por_email_e_por_momento(self):
+        import re
+        def pid(email, hora):
+            sql = montar_sql("liberar", [email, "app"], hoje="2026-12-08", hora=hora)
+            return re.search(r"'(manual-[^']+)'", sql).group(1)
+        a = pid("a@x.com", "101010")
+        self.assertNotEqual(a, pid("b@x.com", "101010"))
+        self.assertNotEqual(a, pid("a@x.com", "101011"))
+        self.assertEqual(a, pid(" A@X.com ", "101010"))
+        self.assertTrue(a.startswith("manual-20261208-liberar-101010-"))
 
     def test_liberar_com_dias(self):
         self.assertIn("+30 days", montar_sql("liberar", ["a@b.com", "cardapio", "30"], hoje="2026-12-08"))

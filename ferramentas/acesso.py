@@ -9,6 +9,7 @@ Uso:
 Produtos: app, cardapio. Sem --previa usa o banco de produção (fitculinary).
 As chaves do Cloudflare vêm do .env e nunca são exibidas.
 """
+import hashlib
 import os
 import re
 import subprocess
@@ -55,16 +56,20 @@ def _exigir(args, minimo, maximo, sub):
         raise ValueError(f"Número de argumentos errado para '{sub}'.")
 
 
-def montar_sql(subcomando, args, hoje=None):
+def montar_sql(subcomando, args, hoje=None, hora=None):
     """Valida tudo e devolve o SQL. Só entram no texto valores que passaram pela lista/regex."""
     args = list(args)
-    hoje = hoje or datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    agora = datetime.now(timezone.utc)
+    hoje = hoje or agora.strftime("%Y-%m-%d")
+    hora = hora or agora.strftime("%H%M%S")
     if subcomando == "liberar":
         _exigir(args, 2, 3, subcomando)
         email = validar_email(args[0])
         produto = validar_produto(args[1])
         dias = validar_dias(args[2]) if len(args) == 3 else DIAS_PADRAO
-        pedido_id = f"manual-{hoje.replace('-', '')}-liberar"
+        # Único por chamada (hora + parte do hash do e-mail): dois clientes no mesmo dia não se chocam.
+        marca = hashlib.sha256(email.encode()).hexdigest()[:6]
+        pedido_id = f"manual-{hoje.replace('-', '')}-liberar-{hora}-{marca}"
         # Mesma regra do app (inicioDoNovoPedido): renovação soma a partir do que for mais tarde,
         # hoje ou o vencimento atual. Mesma chave (pedido_id, produto): repetir não duplica.
         return (
@@ -123,7 +128,13 @@ def main(argv=None):
     except ValueError as erro:
         print(f"Erro: {erro}")
         return 1
-    return executar(sql, previa)
+    codigo = executar(sql, previa)
+    if codigo == 0 and argv[0] in ("liberar", "cancelar", "trocar-email"):
+        # Mostra como o e-mail ficou, para um comando que não fez nada não passar despercebido.
+        afetado = argv[2] if argv[0] == "trocar-email" else argv[1]
+        print("Situação atual:")
+        codigo = executar(montar_sql("ver", [afetado]), previa)
+    return codigo
 
 
 if __name__ == "__main__":
