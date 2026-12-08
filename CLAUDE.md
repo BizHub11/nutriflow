@@ -42,7 +42,7 @@ App local: `preview_start` com a configuração `nutriflow` (serve só `site/` n
 - `wrangler pages deploy` publica no Pages clássico; não usar `--force` (só foi preciso para criar o projeto).
 
 ## Situação atual (atualize a cada decisão)
-_Última atualização: 08/12/2026 (nome trocado no app; falta publicar)._
+_Última atualização: 08/12/2026 (FitCulinary publicado em fitculinary.com.br)._
 
 **Venda do app (em desenho)** — `docs/specs/2026-12-08-porta-de-acesso-design.md` (rascunho, falta aprovação final do dono):
 - Plataforma Kiwify (conta criada). Pagamento único, 1 ano de acesso; renovação = comprar de novo (soma 1 ano).
