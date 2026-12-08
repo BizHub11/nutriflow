@@ -53,4 +53,6 @@ _Última atualização: 08/12/2026 (FitCulinary publicado em fitculinary.com.br)
 
 **Nome da marca: FitCulinary** (escolha do dono em 08/12/2026; substitui "NutriFlow", cujo domínio já era de outros). Domínio **fitculinary.com.br** registrado pelo dono na Hostinger em 08/12/2026. Situação dos outros endereços em 08/12: fitculinary.com tem dono desde 2009 (uso desconhecido, risco a avaliar na fase EUA); fitculinary.app, getfitculinary.com e fitculinaryapp.com livres. Domínio no Cloudflare (plano Free, nameservers bruce/ziggy.ns.cloudflare.com) e **ligado ao projeto Pages `nutriflow` em 08/12** (fitculinary.com.br e www; registros antigos da Hostinger apagados). Nome trocado no app (topo, título, rodapé, aviso de preparo) e no `DESIGN.md` em 08/12. Ícones são só desenho, sem texto: não mudaram. Pasta e repositório: só se o dono pedir.
 
-**Pendências do dono:** aprovar o desenho da venda; fazer o contato@fitculinary.com.br receber e-mails (MX); responsável pelos dados = pessoa física na construção, CNPJ antes do lançamento; conferir a marca no INPI.
+**E-mail:** caixa `contato@fitculinary.com.br` na Hostinger; DNS no Cloudflare com MX mx1/mx2.hostinger.com, SPF `include:_spf.mail.hostinger.com` e DKIM `hostingermail1._domainkey` (TXT), conferidos em 08/12. Ao adicionar o Resend (e-mail dos códigos), **juntar** o SPF num registro só, sem apagar o da Hostinger.
+
+**Pendências do dono:** aprovar o desenho da venda; responsável pelos dados = pessoa física na construção, CNPJ antes do lançamento; conferir a marca no INPI.
