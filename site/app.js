@@ -1,5 +1,5 @@
-import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada } from './js/receitas.js?v=6';
-import { CONFIG } from './config.js?v=6';
+import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada } from './js/receitas.js?v=7';
+import { CONFIG } from './config.js?v=7';
 
 const TITULO_PADRAO = document.title;
 const estado = { categoria: 'salgadas', tempo: 'todos', momento: 'todos', busca: '' };
@@ -249,7 +249,7 @@ async function enviarCodigo() {
   mostrarErroEntrar('');
   try {
     const { ok, dados } = await chamar('/api/entrar', { email: emailDigitado });
-    if (!ok) throw new Error('falha');
+    if (!ok) { mostrarErroEntrar(dados.erro || 'Não foi possível enviar agora. Tente de novo em instantes.'); return; }
     $('#msg-codigo').textContent = dados.mensagem || FRASE_ENTRAR;
     $('#form-email').hidden = true;
     $('#form-codigo').hidden = false;
@@ -270,7 +270,12 @@ async function confirmarCodigo(e) {
     mostrarErroEntrar('Não foi possível entrar agora. Tente de novo.');
     return;
   }
-  await carregar();
+  try {
+    await carregar();
+  } catch {
+    mostrarErroEntrar('Você entrou, mas não conseguimos carregar as receitas agora. Recarregue a página.');
+    return;
+  }
   location.hash = '';
 }
 

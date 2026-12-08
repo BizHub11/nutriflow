@@ -4,14 +4,39 @@
     {
       "name": "nutriflow",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8080", "-d", "site"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8080",
+        "-d",
+        "site"
+      ],
       "port": 8080
     },
     {
       "name": "rascunhos",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-m", "http.server", "8081", "-d", "rascunhos"],
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8081",
+        "-d",
+        "rascunhos"
+      ],
       "port": 8081
+    },
+    {
+      "name": "fitculinary-dev",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "wrangler",
+        "pages",
+        "dev",
+        "site",
+        "--port",
+        "8788"
+      ],
+      "port": 8788
     }
   ]
 }
