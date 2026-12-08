@@ -44,7 +44,7 @@ App local: `preview_start` com a configuração `nutriflow` (serve só `site/` n
 ## Situação atual (atualize a cada decisão)
 _Última atualização: 08/12/2026 (FitCulinary publicado em fitculinary.com.br)._
 
-**Venda do app (em desenho)** — `docs/specs/2026-12-08-porta-de-acesso-design.md` (**aprovado pelo dono em 08/12/2026**; próximo: plano de construção):
+**Venda do app (em desenho)** — `docs/specs/2026-12-08-porta-de-acesso-design.md` (**aprovado pelo dono em 08/12/2026**). Plano: `docs/plans/2026-12-08-porta-de-acesso.md` (8 tarefas), esperando o dono revisar e escolher como executar:
 - Plataforma Kiwify (conta criada). Pagamento único, 1 ano de acesso; renovação = comprar de novo (soma 1 ano).
 - Vitrine com amostra: todas as receitas visíveis, 6 abertas; demais com cadeado e botão "Liberar acesso".
 - App continua completo (não separar salgadas/doces). Order bump: **Cardápio Semanal dentro do app** (desenhar depois). Sem promessas de dieta/emagrecimento.
