@@ -26,9 +26,15 @@ npm test                                                     # testes do app
 python3 -m ferramentas.gerar_foto gerar <id> "<descrição em inglês>" -n 3
 python3 -m ferramentas.gerar_foto finalizar rascunhos/fotos/<id>-<n>.jpg <id>
 python3 -m ferramentas.gerar_icones                       # refaz favicon.ico/png e ícone do iPhone
-ferramentas/publicar.sh                                      # valida, testa e publica site/
+ferramentas/publicar.sh                                      # valida, testa, aplica as migrações do banco e publica em produção
+ferramentas/publicar.sh previa                               # o mesmo, na prévia de testes (branch previa, banco fitculinary-previa)
+python3 -m ferramentas.acesso [--previa] liberar <email> <app|cardapio> [dias=365]   # libera acesso à mão
+python3 -m ferramentas.acesso [--previa] cancelar <email> <produto>                  # também: trocar-email <antigo> <novo>, ver <email>
+npx wrangler d1 migrations apply DB --local                  # cria o banco local de teste (uma vez)
 ```
-Atenção: até a Tarefa 6 da porta de acesso, o app local ainda busca `dados/receitas.json` dentro de `site/` e não funciona; não publicar nesse intervalo.
+App local completo (API + banco local): `preview_start` com `fitculinary-dev` (porta 8788; precisa do `.dev.vars` com os secrets de teste). A configuração `nutriflow` (porta 8080) serve só os arquivos de `site/`, sem API.
+`publicar.sh` recusa publicar enquanto o `wrangler.toml` tiver o id provisório de banco (`00000000-...`).
+**Secrets** (só pelo nome; o valor o dono digita no Terminal, nunca no chat): `KIWIFY_TOKEN`, `RESEND_API_KEY`, `SEGREDO_APP`. Em produção e na prévia (`wrangler pages secret put NOME --project-name nutriflow` e, para a prévia, `--env preview`); local, no `.dev.vars` (fora do git). Variável comum `VENDA_LIGADA` ("sim" liga a porta) fica no `wrangler.toml`.
 App local: `preview_start` com a configuração `nutriflow` (serve só `site/` na porta 8080).
 
 ## Regras
@@ -46,6 +52,8 @@ App local: `preview_start` com a configuração `nutriflow` (serve só `site/` n
 
 ## Situação atual (atualize a cada decisão)
 _Última atualização: 08/12/2026 (FitCulinary publicado em fitculinary.com.br)._
+
+**Tarefa 7 (infraestrutura) — código pronto, falta o dono:** `wrangler.toml` definitivo (produção com `VENDA_LIGADA="nao"` e banco `fitculinary`; prévia com `"sim"` e `fitculinary-previa`), `publicar.sh previa` e `ferramentas/acesso.py` prontos e testados. Os ids dos bancos ainda são provisórios. Faltam, com a conta do dono: criar os dois bancos D1 (o token precisa de "D1 Edit"), criar a conta no Resend e os registros de DNS (`send` e `resend._domainkey`, sem mexer no SPF da Hostinger), digitar os secrets e só então publicar a prévia.
 
 **Venda do app (em desenho)** — `docs/specs/2026-12-08-porta-de-acesso-design.md` (**aprovado pelo dono em 08/12/2026**). Plano: `docs/plans/2026-12-08-porta-de-acesso.md` (8 tarefas), esperando o dono revisar e escolher como executar:
 - Plataforma Kiwify (conta criada). Pagamento único, 1 ano de acesso; renovação = comprar de novo (soma 1 ano).

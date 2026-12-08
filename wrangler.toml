@@ -1,10 +1,26 @@
-# Mínimo para o teste local (wrangler pages dev). A Tarefa 7 define o arquivo definitivo.
+# Configuração do Cloudflare Pages (projeto nutriflow) + banco D1 da porta de acesso.
+# No Pages, as seções de ambiente NÃO herdam variáveis nem bancos: por isso tudo é repetido.
+# Sem [env.production], o topo vale para a produção; [env.preview] vale para a prévia.
+# Os ids abaixo são provisórios: o controlador troca pelos ids reais depois de criar os bancos
+# (wrangler d1 create fitculinary / fitculinary-previa). O publicar.sh recusa publicar com o id provisório.
 name = "nutriflow"
 pages_build_output_dir = "site"
-compatibility_date = "2026-01-01"
+compatibility_date = "2026-12-08"
+
+[vars]
+VENDA_LIGADA = "nao"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "nutriflow-local"
+database_name = "fitculinary"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migracoes"
+
+[env.preview.vars]
+VENDA_LIGADA = "sim"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "fitculinary-previa"
 database_id = "00000000-0000-0000-0000-000000000000"
 migrations_dir = "migracoes"
