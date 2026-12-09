@@ -1,8 +1,7 @@
 # Configuração do Cloudflare Pages (projeto nutriflow) + banco D1 da porta de acesso.
 # No Pages, as seções de ambiente NÃO herdam variáveis nem bancos: por isso tudo é repetido.
 # Sem [env.production], o topo vale para a produção; [env.preview] vale para a prévia.
-# Os ids abaixo são provisórios: o controlador troca pelos ids reais depois de criar os bancos
-# (wrangler d1 create fitculinary / fitculinary-previa). O publicar.sh recusa publicar com o id provisório.
+# Bancos criados em 09/12/2026 (wrangler d1 create fitculinary / fitculinary-previa).
 name = "nutriflow"
 pages_build_output_dir = "site"
 compatibility_date = "2026-12-08"
@@ -13,7 +12,7 @@ VENDA_LIGADA = "nao"
 [[d1_databases]]
 binding = "DB"
 database_name = "fitculinary"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "1cce4d64-534d-4f5e-a9b6-89ac7523258f"
 migrations_dir = "migracoes"
 
 [env.preview.vars]
@@ -22,5 +21,5 @@ VENDA_LIGADA = "sim"
 [[env.preview.d1_databases]]
 binding = "DB"
 database_name = "fitculinary-previa"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "a99eb2d2-e29c-4e89-bdf1-ec4f804bf2ad"
 migrations_dir = "migracoes"
