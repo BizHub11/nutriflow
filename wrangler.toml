@@ -7,7 +7,7 @@ pages_build_output_dir = "site"
 compatibility_date = "2026-12-08"
 
 [vars]
-VENDA_LIGADA = "nao"
+VENDA_LIGADA = "sim"
 
 [[d1_databases]]
 binding = "DB"
