@@ -73,3 +73,14 @@ test('bump que vem como aviso separado funciona (só o produto dele)', () => {
   c.Product.product_id = 'ID-BUMP';
   assert.deepEqual(lerAviso(c, MAPA).itens, ['cardapio']);
 });
+
+test('produto real da Kiwify (FitCulinary: 1 ano de acesso) libera o app', async () => {
+  const { PRODUTOS_KIWIFY } = await import('../servidor/produtos.js');
+  const aviso = lerAviso({
+    order_id: 'pedido-real', order_status: 'paid', webhook_event_type: 'order_approved',
+    Product: { product_id: 'ca9750b0-f419-11f1-8713-53773e5e5868', product_name: 'FitCulinary' },
+    Customer: { email: 'Cliente@Exemplo.com' },
+  }, PRODUTOS_KIWIFY);
+  assert.deepEqual(aviso.itens, ['app']);
+  assert.deepEqual(aviso.desconhecidos, []);
+});

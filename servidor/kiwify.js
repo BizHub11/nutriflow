@@ -9,12 +9,11 @@
 //    chargedback, trial, canceled) e `webhook_event_type` (billet_created, pix_created,
 //    order_approved, order_rejected, order_refunded, chargeback, subscription_*).
 //
-// SUPOSTO (a documentação pública não mostra o exemplo completo; conferir na tarefa 8 com um pedido
-// de teste real, usando "Testar Webhook" / "Ver logs" no painel da Kiwify):
-//  - e-mail do cliente em `Customer.email`;
-//  - produto em `Product.product_id`;
-//  - order bump como lista `order_bumps: [{ product_id }]` no mesmo aviso. Se a Kiwify mandar o
-//    bump como aviso separado, o leitor também funciona: cada aviso tem o seu próprio produto.
+// CONFIRMADO no aviso real de 10/12/2026 (compra de teste aprovada): e-mail do cliente em
+// `Customer.email` e produto em `Product.product_id`.
+// AINDA SUPOSTO (conferir quando o Cardápio for vendido como order bump): bump como lista
+// `order_bumps: [{ product_id }]` no mesmo aviso. Se a Kiwify mandar o bump como aviso separado,
+// o leitor também funciona: cada aviso tem o seu próprio produto.
 
 import { normalizarEmail } from './acesso.js';
 
