@@ -70,4 +70,6 @@ _Última atualização: 09/12/2026 (FitCulinary publicado em fitculinary.com.br)
 
 **E-mail:** caixa `contato@fitculinary.com.br` na Hostinger; DNS no Cloudflare com MX mx1/mx2.hostinger.com, SPF `include:_spf.mail.hostinger.com` e DKIM `hostingermail1._domainkey` (TXT), conferidos em 08/12. **Resend** (e-mail dos códigos; conta criada pelo dono em 09/12/2026, região São Paulo, sem rastreio de cliques/aberturas, recebimento desligado): registros criados pelo "Auto configure" em 09/12 — TXT `resend._domainkey`, CNAME `rsend` e CNAME `send` (→ rmta.net). O SPF e o MX da raiz continuam só da Hostinger (conferido com `dig`).
 
-**Pendências do dono:** responsável pelos dados = pessoa física na construção, CNPJ antes do lançamento; conferir a marca no INPI.
+**Decisão de 10/12/2026 (dono):** lançar a venda já, com o **CPF** (pessoa física) na Kiwify e como responsável pelos dados; trocar para o CNPJ assim que ele sair (Kiwify "Alterar minha conta para CNPJ" + `CONFIG.responsavel`).
+
+**Pendências do dono:** CNPJ (troca depois do lançamento); conferir a marca no INPI; verificação de identidade na Kiwify para os saques.
