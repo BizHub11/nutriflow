@@ -11,9 +11,10 @@
 //
 // CONFIRMADO no aviso real de 10/12/2026 (compra de teste aprovada): e-mail do cliente em
 // `Customer.email` e produto em `Product.product_id`.
-// AINDA SUPOSTO (conferir quando o Cardápio for vendido como order bump): bump como lista
-// `order_bumps: [{ product_id }]` no mesmo aviso. Se a Kiwify mandar o bump como aviso separado,
-// o leitor também funciona: cada aviso tem o seu próprio produto.
+// CONFIRMADO na compra real de 10/12/2026: o order bump vira uma VENDA SEPARADA na Kiwify, com
+// aviso próprio (Product.product_id = o produto do bump); o aviso do produto principal não traz o
+// bump. Por isso o webhook da Kiwify precisa cobrir TODOS os produtos (o app e o Cardápio).
+// A leitura de `order_bumps: [{ product_id }]` fica como garantia, caso a Kiwify mude o formato.
 
 import { normalizarEmail } from './acesso.js';
 
