@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes, decidirTela, receitaTrancada } from '../site/js/receitas.js';
+import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana } from '../site/js/receitas.js';
 
 const r = (titulo, extra = {}) => ({
   id: titulo, titulo, categoria: 'salgadas', momento: 'lanche', tempoTotal: 15,
@@ -152,4 +152,33 @@ test('na vitrine, a busca por ingrediente não encontra receita trancada, só pe
 
 test('lerRota reconhece a tela de entrar', () => {
   assert.deepEqual(lerRota('#entrar'), { tela: 'entrar' });
+});
+
+test('lerRota reconhece o cardápio, com e sem semana', () => {
+  assert.deepEqual(lerRota('#cardapio'), { tela: 'cardapio', semana: null });
+  assert.deepEqual(lerRota('#cardapio/semana-2'), { tela: 'cardapio', semana: 'semana-2' });
+  assert.deepEqual(lerRota('#cardapio/semana%201'), { tela: 'cardapio', semana: 'semana 1' });
+});
+
+test('decidirCardapio: cada situação', () => {
+  const ativo = { ativo: true };
+  const vencido = { ativo: false };
+  assert.equal(decidirCardapio({ vendaLigada: false, conectado: false, acessos: {} }), 'aberto');
+  assert.equal(decidirCardapio(null), 'entrar');
+  assert.equal(decidirCardapio({ vendaLigada: true, conectado: false, acessos: {} }), 'entrar');
+  assert.equal(decidirCardapio({ vendaLigada: true, conectado: true, acessos: { app: ativo, cardapio: ativo } }), 'aberto');
+  assert.equal(decidirCardapio({ vendaLigada: true, conectado: true, acessos: { app: vencido, cardapio: ativo } }), 'renovar-app');
+  assert.equal(decidirCardapio({ vendaLigada: true, conectado: true, acessos: { cardapio: ativo } }), 'renovar-app');
+  assert.equal(decidirCardapio({ vendaLigada: true, conectado: true, acessos: { app: ativo } }), 'comprar');
+  assert.equal(decidirCardapio({ vendaLigada: true, conectado: true, acessos: { app: ativo, cardapio: vencido } }), 'comprar');
+  assert.equal(decidirCardapio({ vendaLigada: true, conectado: true, acessos: {} }), 'sem-app');
+});
+
+test('escolherSemana: a pedida, senão a primeira; nada com lista vazia', () => {
+  const lista = [{ id: 'semana-1' }, { id: 'semana-2' }];
+  assert.equal(escolherSemana(lista, 'semana-2').id, 'semana-2');
+  assert.equal(escolherSemana(lista, 'semana-9').id, 'semana-1');
+  assert.equal(escolherSemana(lista, null).id, 'semana-1');
+  assert.equal(escolherSemana([], 'semana-1'), null);
+  assert.equal(escolherSemana(null, null), null);
 });

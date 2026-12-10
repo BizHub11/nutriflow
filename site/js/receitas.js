@@ -29,6 +29,15 @@ export function filtrar(receitas, { categoria, tempo, momento, busca }) {
 
 export function lerRota(hash) {
   if (hash === '#entrar') return { tela: 'entrar' };
+  if (hash === '#cardapio') return { tela: 'cardapio', semana: null };
+  const semana = /^#cardapio\/(.+)$/.exec(hash || '');
+  if (semana) {
+    try {
+      return { tela: 'cardapio', semana: decodeURIComponent(semana[1]) };
+    } catch {
+      return { tela: 'cardapio', semana: semana[1] };
+    }
+  }
   const achado = /^#receita\/(.+)$/.exec(hash || '');
   if (!achado) return { tela: 'lista' };
   try {
@@ -89,4 +98,22 @@ export function decidirTela(eu) {
 // Na vitrine, receita sem ingredientes é a que está atrás do cadeado.
 export function receitaTrancada(r) {
   return !r.ingredientes;
+}
+
+// Decide o que a área do Cardápio Semanal mostra. O cardápio só funciona junto com o app.
+export function decidirCardapio(eu) {
+  if (eu && eu.vendaLigada === false) return 'aberto';
+  if (!eu?.conectado) return 'entrar';
+  const app = !!eu.acessos?.app?.ativo;
+  const cardapio = !!eu.acessos?.cardapio?.ativo;
+  if (app && cardapio) return 'aberto';
+  if (cardapio) return 'renovar-app';
+  if (app) return 'comprar';
+  return 'sem-app';
+}
+
+// A semana pedida no endereço; se não existir (ou não foi pedida), a primeira.
+export function escolherSemana(cardapios, id) {
+  if (!Array.isArray(cardapios) || !cardapios.length) return null;
+  return cardapios.find((s) => s.id === id) ?? cardapios[0];
 }
