@@ -43,3 +43,21 @@ test('resumirAcessos: vencendo hoje ainda vale; vencida ontem não', () => {
   assert.equal(ontem.a.ativo, false);
   assert.equal(ontem.a.diasRestantes, 0);
 });
+
+test('resumirAcessos: renovação conta só a partir do próprio início', () => {
+  const linhas = [
+    { produto: 'app', inicio: '2026-12-08', vence_em: '2027-12-08', situacao: 'cancelado' },
+    { produto: 'app', inicio: '2027-12-08', vence_em: '2028-12-07', situacao: 'ativo' },
+  ];
+  assert.equal(resumirAcessos(linhas, '2027-01-01').app.ativo, false);
+  assert.equal(resumirAcessos(linhas, '2027-12-08').app.ativo, true);
+});
+
+test('resumirAcessos: ano atual + renovação seguida somam o vencimento', () => {
+  const r = resumirAcessos([
+    { produto: 'app', inicio: '2026-12-08', vence_em: '2027-12-08', situacao: 'ativo' },
+    { produto: 'app', inicio: '2027-12-08', vence_em: '2028-12-07', situacao: 'ativo' },
+  ], '2027-01-01');
+  assert.equal(r.app.ativo, true);
+  assert.equal(r.app.vence_em, '2028-12-07');
+});

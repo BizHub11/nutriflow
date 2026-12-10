@@ -169,3 +169,13 @@ export async function emailDaSessao(db, tokenHash, agoraISO) {
 export async function apagarSessao(db, tokenHash) {
   await db.prepare('DELETE FROM sessoes WHERE token_hash = ?').bind(tokenHash).run();
 }
+
+// Apaga o que já não serve: sessões vencidas, códigos vencidos há mais de 1 dia (até lá a pessoa ainda
+// vê "Código expirado") e registros de envio com mais de 1 dia (os limites olham no máximo 1 dia para trás).
+export async function limparAntigos(db, agoraISO) {
+  await db.batch([
+    db.prepare('DELETE FROM sessoes WHERE expira_em <= ?').bind(agoraISO),
+    db.prepare('DELETE FROM codigos WHERE expira_em < ?').bind(somarMs(agoraISO, -DIA_MS)),
+    db.prepare('DELETE FROM envios WHERE criado_em < ?').bind(somarMs(agoraISO, -DIA_MS)),
+  ]);
+}

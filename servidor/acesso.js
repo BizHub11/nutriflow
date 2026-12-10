@@ -23,17 +23,29 @@ export function inicioDoNovoPedido(hojeISO, venceAtualISO) {
   return venceAtualISO && venceAtualISO > hojeISO ? venceAtualISO : hojeISO;
 }
 
+// Um pedido só vale dentro do próprio período (inicio..vence_em). Uma renovação começa no fim
+// do período anterior; se o pedido anterior for reembolsado, a renovação só vale a partir do início dela.
 export function resumirAcessos(linhas, hojeISO) {
-  const maior = {};
+  const porProduto = {};
   for (const l of linhas) {
     if (l.situacao !== 'ativo') continue;
-    if (!maior[l.produto] || l.vence_em > maior[l.produto]) maior[l.produto] = l.vence_em;
+    (porProduto[l.produto] ??= []).push(l);
   }
   const saida = {};
-  for (const [produto, vence_em] of Object.entries(maior)) {
-    const ativo = vence_em >= hojeISO;
-    const diasRestantes = ativo ? Math.round((paraMs(vence_em) - paraMs(hojeISO)) / DIA_MS) : 0;
-    saida[produto] = { vence_em, ativo, diasRestantes };
+  for (const [produto, ativas] of Object.entries(porProduto)) {
+    const cobrindo = ativas.filter((l) => (l.inicio ?? '') <= hojeISO && l.vence_em >= hojeISO);
+    if (!cobrindo.length) {
+      const vence_em = ativas.reduce((m, l) => (l.vence_em > m ? l.vence_em : m), '');
+      saida[produto] = { vence_em, ativo: false, diasRestantes: 0 };
+      continue;
+    }
+    // Segue a corrente de renovações emendadas a partir de hoje.
+    let fim = cobrindo.reduce((m, l) => (l.vence_em > m ? l.vence_em : m), '');
+    for (let mudou = true; mudou;) {
+      mudou = false;
+      for (const l of ativas) if ((l.inicio ?? '') <= fim && l.vence_em > fim) { fim = l.vence_em; mudou = true; }
+    }
+    saida[produto] = { vence_em: fim, ativo: true, diasRestantes: Math.round((paraMs(fim) - paraMs(hojeISO)) / DIA_MS) };
   }
   return saida;
 }

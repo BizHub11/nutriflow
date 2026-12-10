@@ -28,7 +28,7 @@ async function assinar(texto) {
   const k = await crypto.subtle.importKey('raw', new TextEncoder().encode(TOKEN_KIWIFY), { name: 'HMAC', hash: 'SHA-1' }, false, ['sign']);
   return Array.from(new Uint8Array(await crypto.subtle.sign('HMAC', k, new TextEncoder().encode(texto))), (b) => b.toString(16).padStart(2, '0')).join('');
 }
-const post = (url, corpo, headers = {}) => new Request(`https://x.test${url}`, { method: 'POST', headers, body: typeof corpo === 'string' ? corpo : JSON.stringify(corpo) });
+const post = (url, corpo, headers = {}) => new Request(`https://x.test${url}`, { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: typeof corpo === 'string' ? corpo : JSON.stringify(corpo) });
 const pedidoKiwify = (extra = {}) => ({ order_id: 'P1', order_status: 'paid', Customer: { email: ' Maria@X.com ' }, Product: { product_id: 'PROD-APP' }, ...extra });
 async function kiwifyReq(env, corpo, sig) {
   const texto = typeof corpo === 'string' ? corpo : JSON.stringify(corpo);
@@ -191,7 +191,7 @@ test('confirmar: expirado -> 400; e-mail inválido -> 400 incorreto', async () =
 test('sair: apaga a sessão e o cookie', async () => {
   const env = ambiente();
   const req = await logar(env);
-  const r = await sair.onRequestPost({ request: new Request('https://x.test/api/sair', { method: 'POST', headers: req.headers }), env });
+  const r = await sair.onRequestPost({ request: new Request('https://x.test/api/sair', { method: 'POST', headers: { Cookie: req.headers.get('Cookie'), 'Content-Type': 'application/json' }, body: '{}' }), env });
   assert.equal(r.status, 200);
   assert.match(r.headers.get('Set-Cookie'), /Max-Age=0/);
   assert.equal(await contar(env, 'sessoes'), 0);
@@ -305,4 +305,49 @@ test('kiwify: guarda só o necessário do aviso (sem nome, CPF, celular ou IP)',
     order_id: 'P1', order_status: 'paid', webhook_event_type: 'order_approved',
     Product: { product_id: 'PROD-APP' }, order_bumps: [{ product_id: 'BUMP-1' }], Customer: { email: 'maria@x.com' },
   });
+});
+
+test('entrar: no máximo 10 códigos por dia por e-mail', async () => {
+  const env = ambiente();
+  await aprovarPedido(env.DB, { pedidoId: 'P1', email: 'maria@x.com', itens: ['app'] }, AGORA);
+  for (let h = 0; h < 11; h++) {
+    const t = new Date(Date.parse(AGORA) + h * 3700000).toISOString();
+    await entrar.onRequestPost({ request: reqEntrar('maria@x.com', `8.8.8.${h}`), env: { ...env, AGORA: t } });
+  }
+  assert.equal(env.chamadas.length, 10);
+});
+
+test('entrar: limpa sessões e códigos vencidos e envios com mais de 1 dia', async () => {
+  const env = ambiente();
+  const velho = '2026-12-01T00:00:00.000Z';
+  await env.DB.prepare('INSERT INTO sessoes (token_hash, email, expira_em, criado_em) VALUES (?, ?, ?, ?)').bind('h1', 'a@x.com', velho, velho).run();
+  await env.DB.prepare('INSERT INTO sessoes (token_hash, email, expira_em, criado_em) VALUES (?, ?, ?, ?)').bind('h2', 'a@x.com', '2030-01-01T00:00:00.000Z', velho).run();
+  await env.DB.prepare('INSERT INTO codigos (email, codigo_hash, expira_em, tentativas, criado_em) VALUES (?, ?, ?, 0, ?)').bind('b@x.com', 'x', velho, velho).run();
+  await env.DB.prepare('INSERT INTO envios (chave, criado_em) VALUES (?, ?)').bind('ip:1', velho).run();
+  await entrar.onRequestPost({ request: reqEntrar('ninguem@x.com'), env });
+  assert.equal(await contar(env, 'sessoes'), 1);
+  assert.equal(await contar(env, 'codigos'), 0);
+  assert.equal((await env.DB.prepare("SELECT COUNT(*) AS n FROM envios WHERE chave = 'ip:1'").first()).n, 0);
+});
+
+test('pedidos que não são JSON (formulário de outro site) são recusados', async () => {
+  const env = ambiente();
+  await aprovarPedido(env.DB, { pedidoId: 'P1', email: 'maria@x.com', itens: ['app'] }, AGORA);
+  await salvarCodigo(env.DB, 'maria@x.com', await hashCodigo('maria@x.com', '123456', SEGREDO), AGORA);
+  const texto = { 'Content-Type': 'text/plain' };
+  const c = await confirmar.onRequestPost({ request: post('/api/confirmar', { email: 'maria@x.com', codigo: '123456' }, texto), env });
+  assert.equal(c.status, 415);
+  assert.equal(c.headers.get('Set-Cookie'), null);
+  const e = await entrar.onRequestPost({ request: post('/api/entrar', { email: 'maria@x.com' }, texto), env });
+  assert.equal(e.status, 415);
+  assert.equal(env.chamadas.length, 0);
+  const req = await logar(env);
+  const s = await sair.onRequestPost({ request: new Request('https://x.test/api/sair', { method: 'POST', headers: { Cookie: req.headers.get('Cookie'), 'Content-Type': 'text/plain' }, body: '{}' }), env });
+  assert.equal(s.status, 415);
+  assert.equal(await contar(env, 'sessoes'), 1);
+});
+
+test('sem SEGREDO_APP o código não é gerado nem conferido (falha fechada)', async () => {
+  await assert.rejects(() => hashCodigo('a@x.com', '111111', ''));
+  await assert.rejects(() => hashCodigo('a@x.com', '111111', undefined));
 });

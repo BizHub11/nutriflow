@@ -69,6 +69,14 @@ export function json(corpo, status = 200, extras = {}) {
   });
 }
 
+// Só aceita pedidos JSON: um formulário comum de outro site não consegue mandar esse tipo
+// sem a permissão do navegador (proteção contra login ou saída forçados).
+export function pedidoJson(request) {
+  return /^application\/json\b/i.test(request.headers.get('Content-Type') ?? '');
+}
+
+export const NAO_JSON = () => json({ erro: 'Pedido inválido.' }, 415);
+
 export async function lerJson(request) {
   try {
     const texto = await request.text();
