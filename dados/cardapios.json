@@ -505,5 +505,269 @@
         ]
       }
     ]
+  },
+  {
+    "id": "semana-3",
+    "titulo": "Semana das almôndegas de frango e dos peixes",
+    "resumo": "As almôndegas e o pão de aveia saem prontos do domingo; no resto da semana entram sardinha, atum e, no fim de semana, estrogonofe e moqueca.",
+    "preparo": [
+      "Comece pelo pão de aveia com iogurte (receita do app): enquanto ele assa, cuide do resto.",
+      "Faça as almôndegas de frango fit com aveia (receita do app, com 400 g de frango moído). Depois que esfriarem, divida com o molho em 3 potes com tampa e escreva o dia: segunda (almoço), terça (jantar) e quinta (almoço).",
+      "Geladeira: os potes de segunda e terça. Congelador: o de quinta. Frango cozido dura de 3 a 4 dias na geladeira e de 2 a 6 meses no congelador. Na quarta à noite, passe o pote de quinta para a geladeira.",
+      "Descasque 1 banana madura, corte em rodelas e leve ao congelador: ela vai no milk-shake de açaí de quarta.",
+      "Quando o pão esfriar, fatie: as fatias de segunda e quarta vão para a geladeira; as de sexta, para o congelador.",
+      "Lembretes da semana: na segunda, a salada de macarrão usa meia lata de atum; guarde a outra metade em pote fechado na geladeira para o rap10 de quarta. No sábado, guarde a sobra do estrogonofe na geladeira para o jantar de domingo."
+    ],
+    "fontes": [
+      {
+        "nome": "FoodSafety.gov, tabela de conservação na geladeira e no congelador (governo dos EUA)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      }
+    ],
+    "dias": [
+      {
+        "dia": "segunda",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-aveia-com-iogurte",
+            "nota": "Fatias do pão de aveia do domingo de preparo."
+          },
+          {
+            "momento": "almoço",
+            "receita": "almondegas-de-frango-fit-com-aveia",
+            "nota": "O pote de segunda, feito no domingo."
+          },
+          {
+            "momento": "lanche",
+            "receita": "banana-quente-com-tahine"
+          },
+          {
+            "momento": "jantar",
+            "receita": "salada-de-macarrao-fit",
+            "nota": "Use meia lata de atum e guarde a outra metade para quarta."
+          }
+        ]
+      },
+      {
+        "dia": "terça",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-mel-saudavel-de-caneca"
+          },
+          {
+            "momento": "almoço",
+            "receita": "cuscuz-de-panela-com-sardinha"
+          },
+          {
+            "momento": "lanche",
+            "receita": "mingau-de-aveia-sem-acucar"
+          },
+          {
+            "momento": "jantar",
+            "receita": "almondegas-de-frango-fit-com-aveia",
+            "nota": "O pote de terça, feito no domingo."
+          }
+        ]
+      },
+      {
+        "dia": "quarta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-aveia-com-iogurte",
+            "nota": "Fatias do pão de aveia do domingo de preparo."
+          },
+          {
+            "momento": "almoço",
+            "receita": "rap10-integral-com-pasta-de-atum",
+            "nota": "Com a meia lata de atum guardada na segunda."
+          },
+          {
+            "momento": "lanche",
+            "receita": "milk-shake-de-acai-com-banana",
+            "nota": "Use a banana que foi para o congelador no domingo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "tomate-recheado-com-queijo"
+          }
+        ]
+      },
+      {
+        "dia": "quinta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "rabanada-fit-de-frigideira"
+          },
+          {
+            "momento": "almoço",
+            "receita": "almondegas-de-frango-fit-com-aveia",
+            "nota": "O pote do congelador: passe para a geladeira na quarta à noite."
+          },
+          {
+            "momento": "lanche",
+            "receita": "cajuzinho-fit"
+          },
+          {
+            "momento": "jantar",
+            "receita": "esfiha-aberta-fit"
+          }
+        ]
+      },
+      {
+        "dia": "sexta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-aveia-com-iogurte",
+            "nota": "As fatias do congelador: passe para a geladeira na quinta à noite."
+          },
+          {
+            "momento": "almoço",
+            "receita": "torta-salgada-de-sardinha-e-legumes"
+          },
+          {
+            "momento": "lanche",
+            "receita": "chocolate-quente-supercremoso-fit"
+          },
+          {
+            "momento": "jantar",
+            "receita": "torta-salgada-de-sardinha-e-legumes",
+            "nota": "O que sobrou da torta do almoço."
+          }
+        ]
+      },
+      {
+        "dia": "sábado",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "sanduiche-vegano-colorido"
+          },
+          {
+            "momento": "almoço",
+            "receita": "estrogonofe-de-carne-rapido",
+            "nota": "Guarde a sobra na geladeira para o jantar de domingo."
+          },
+          {
+            "momento": "lanche",
+            "receita": "pacoca-sem-acucar"
+          },
+          {
+            "momento": "jantar",
+            "receita": "pizza-low-carb-de-couve-flor",
+            "nota": "Use a opção com palmito."
+          }
+        ]
+      },
+      {
+        "dia": "domingo",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "panqueca-de-banana-e-coco"
+          },
+          {
+            "momento": "almoço",
+            "receita": "moqueca-de-peixe"
+          },
+          {
+            "momento": "lanche",
+            "receita": "vitamina-de-pitaya"
+          },
+          {
+            "momento": "jantar",
+            "receita": "estrogonofe-de-carne-rapido",
+            "nota": "A sobra do almoço de sábado."
+          }
+        ]
+      }
+    ],
+    "compras": [
+      {
+        "secao": "Carnes, peixes e ovos",
+        "itens": [
+          "Peito de frango moído: 400 g (almôndegas)",
+          "Carne bovina magra em tiras (alcatra ou filé mignon): 500 g (estrogonofe)",
+          "Postas de peixe fresco (robalo, badejo ou cação): 600 g (moqueca de domingo; compre perto do dia)",
+          "Sardinha em lata: 2 (cuscuz e torta)",
+          "Atum em conserva ao natural: 1 lata (salada de macarrão e rap10)",
+          "Ovos: 9 (6 receitas)"
+        ]
+      },
+      {
+        "secao": "Hortifrúti",
+        "itens": [
+          "Tomates grandes e firmes (débora ou italiano): 4 (tomate recheado)",
+          "Tomates: cerca de 4 (5 receitas)",
+          "Cebolas: cerca de 3 (4 receitas)",
+          "Cenouras: cerca de 2 (4 receitas)",
+          "Beterraba: 2 colheres de sopa ralada (sanduíche vegano)",
+          "Brócolis: ½ xícara cozido (salada de macarrão)",
+          "Couve-flor: 2 xícaras ralada (pizza)",
+          "Pimentões: 1 vermelho, 1 amarelo e mais ¼ (moqueca e torta)",
+          "Cogumelo paris: ½ xícara fatiado (estrogonofe)",
+          "Espinafre ou alface, e folhas para a pizza",
+          "Bananas maduras: 4, sendo 2 do tipo prata (4 receitas)",
+          "Pitaya vermelha: ½ (vitamina)",
+          "Limões: 2 (cuscuz e moqueca)",
+          "Alho: 1 dente (almôndegas)",
+          "Cheiro-verde, salsinha e coentro"
+        ]
+      },
+      {
+        "secao": "Laticínios",
+        "itens": [
+          "Iogurte natural desnatado: 2 potinhos de 170 g, mais 85 g (pão, paçoca e torta)",
+          "Leite desnatado ou bebida vegetal: cerca de 4 xícaras (6 receitas)",
+          "Leite em pó desnatado: ½ xícara (cajuzinho)",
+          "Queijo muçarela: 250 g, mais ½ xícara ralada (tomate recheado, esfiha e pizza)",
+          "Queijo parmesão ralado: 30 g + 1 colher de sopa (2 receitas)",
+          "Requeijão light: 2 colheres de sopa; requeijão cremoso ou ricota: 100 g (2 receitas)",
+          "Creme de leite leve ou creme de ricota: 200 g para o estrogonofe, mais 1 colher de sopa de creme de ricota para o rap10"
+        ]
+      },
+      {
+        "secao": "Mercearia",
+        "itens": [
+          "Farelo de aveia: 1,5 xícara; farelo de trigo: ½ xícara (pão)",
+          "Aveia em flocos finos: ½ xícara; aveia em flocos: 4 colheres de sopa (almôndegas e mingau)",
+          "Farinha de aveia: 1 xícara + 2 colheres de sopa (esfiha e pão de mel)",
+          "Farinha de grão-de-bico: ½ xícara (torta)",
+          "Flocão de milho: ½ xícara (cuscuz)",
+          "Macarrão integral (parafuso ou pena): 150 g (salada)",
+          "Massa Rap10 integral: 1 disco",
+          "Pão integral: 4 fatias (rabanada e sanduíche vegano)",
+          "Homus: 2 colheres de sopa (sanduíche vegano)",
+          "Molho de tomate: 1¾ xícara (almôndegas e pizza)",
+          "Extrato de tomate: 2 colheres de sopa (estrogonofe)",
+          "Mostarda dijon: 1 colher de sopa (estrogonofe)",
+          "Milho: ⅓ xícara + ¼ xícara + 2 colheres de sopa (3 receitas)",
+          "Azeitonas: 1 colher de sopa (torta)",
+          "Palmito: ½ xícara (pizza)",
+          "Leite de coco: 200 ml para a moqueca (e, se quiser, para o chocolate quente)",
+          "Azeite de dendê: 2 colheres de sopa (moqueca)",
+          "Polpa de açaí puro sem açúcar: 100 g (milk-shake; fica no congelador)",
+          "Pasta de amendoim sem açúcar: ½ xícara + 2 colheres de sopa; amendoim torrado sem sal: 1 xícara e mais alguns para decorar (cajuzinho e paçoca)",
+          "Cacau em pó 100%: 4 colheres de sopa (3 receitas); cacau nibs (opcional)",
+          "Chocolate 70%: 20 g (pão de mel)",
+          "Coco ralado sem açúcar: ½ xícara (panqueca)",
+          "Tahine: 1 colher de sopa (banana quente)",
+          "Chia: 1 colher de chá (chocolate quente)",
+          "Mel (opcional), xilitol e eritritol",
+          "Fermento químico: 1 colher de sopa + 1½ colher de chá (4 receitas)",
+          "Azeite de oliva e óleo de coco"
+        ]
+      },
+      {
+        "secao": "Temperos",
+        "itens": [
+          "Sal, pimenta-do-reino, orégano, canela, cravo e ervas secas"
+        ]
+      }
+    ]
   }
 ]
