@@ -43,6 +43,8 @@ Branco sobre tomate tem contraste ≥ 5:1 (ok para texto). Não usar texto branc
 - **Faixa de renovação:** creme de manga, abaixo do topo, texto central "Seu acesso vence em DD/MM. Renovar" (link tomate), a partir de 15 dias antes.
 - **Privacidade:** `site/privacidade.html`, coluna de texto de 720px, título Bricolage; link no rodapé.
 
+- **Foco do teclado (10/12/2026):** moldura couve só em botões, links e campos. Títulos que recebem foco ao abrir uma tela (`tabindex="-1"`, para o leitor de tela anunciar a tela) ficam sem moldura.
+
 ## Ao mudar o visual
 Atualize este arquivo e o `CLAUDE.md`. Ao trocar CSS/JS, suba o `?v=N` em `site/index.html` (e no import de `app.js`) para o navegador não usar versão antiga.
 
