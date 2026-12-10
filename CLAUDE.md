@@ -72,6 +72,6 @@ _Última atualização: 09/12/2026 (FitCulinary publicado em fitculinary.com.br)
 
 **Decisão de 10/12/2026 (dono):** lançar a venda já, com o **CPF** (pessoa física) na Kiwify e como responsável pelos dados; trocar para o CNPJ assim que ele sair (Kiwify "Alterar minha conta para CNPJ" + `CONFIG.responsavel`).
 
-**Lançamento (10/12/2026):** ramo `porta-de-acesso` juntado ao `main`; acesso do dono (`contato@fitculinary.com.br`) liberado no banco da produção até 10/12/2027; `VENDA_LIGADA = "sim"` na produção (`wrangler.toml`). Seguir o resto da `docs/lancamento.md`.
+**Lançamento (10/12/2026):** ramo `porta-de-acesso` juntado ao `main`; acesso do dono (`contato@fitculinary.com.br`) liberado no banco da produção até 10/12/2027; `VENDA_LIGADA = "sim"` na produção (`wrangler.toml`). Responsável pelos dados na privacidade: Bruno Cia Elias Ortolan (pessoa física, sem número de CPF publicado; trocar pelo CNPJ depois). Seguir o resto da `docs/lancamento.md`.
 
 **Pendências do dono:** CNPJ (troca depois do lançamento); conferir a marca no INPI; verificação de identidade na Kiwify para os saques.
