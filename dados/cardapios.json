@@ -769,5 +769,267 @@
         ]
       }
     ]
+  },
+  {
+    "id": "semana-4",
+    "titulo": "Semana da torta de carne e dos pratos de forno",
+    "resumo": "A torta de carne moída e o bolo de coco saem do forno no domingo; a semana segue com peixe, saladas e, no fim, berinjela à parmegiana, lasanha e quiche.",
+    "preparo": [
+      "Comece pelo bolo de coco fit (receita do app): enquanto ele assa, cuide do resto.",
+      "Faça a torta de carne moída low carb (receita do app, com 300 g de carne moída refogada com cebola e alho). Depois que esfriar, corte em 3 partes e guarde em potes com tampa, com o dia escrito: segunda (almoço), terça (jantar) e quinta (almoço).",
+      "Geladeira: os potes de segunda e terça. Congelador: o de quinta. Carne cozida dura de 3 a 4 dias na geladeira e de 2 a 6 meses no congelador. Na quarta à noite, passe o pote de quinta para a geladeira.",
+      "Quando o bolo esfriar, corte as fatias: as de segunda e quarta vão para a geladeira; a de sexta, para o congelador.",
+      "Lembretes da semana: na segunda à noite, monte o overnight de cacau e chia do café de terça. Na quarta, a salada de quinoa rende 2 porções: guarde uma na geladeira para o jantar de quinta. No domingo, faça a mousse de maracujá de manhã, porque ela precisa de cerca de 2 horas na geladeira."
+    ],
+    "fontes": [
+      {
+        "nome": "FoodSafety.gov, tabela de conservação na geladeira e no congelador (governo dos EUA)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      }
+    ],
+    "dias": [
+      {
+        "dia": "segunda",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "tapioca-com-queijo-e-ovo"
+          },
+          {
+            "momento": "almoço",
+            "receita": "torta-de-carne-moida-low-carb",
+            "nota": "O pote de segunda, feito no domingo."
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-de-coco-fit",
+            "nota": "Uma fatia do bolo do domingo de preparo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "avocado-toast-com-ovo"
+          }
+        ]
+      },
+      {
+        "dia": "terça",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "overnight-de-cacau-chia",
+            "nota": "Montado na noite de segunda."
+          },
+          {
+            "momento": "almoço",
+            "receita": "peixe-grelhado-com-molho-de-abacaxi"
+          },
+          {
+            "momento": "lanche",
+            "receita": "salada-de-frutas-simples"
+          },
+          {
+            "momento": "jantar",
+            "receita": "torta-de-carne-moida-low-carb",
+            "nota": "O pote de terça, feito no domingo."
+          }
+        ]
+      },
+      {
+        "dia": "quarta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "omelete-de-legumes"
+          },
+          {
+            "momento": "almoço",
+            "receita": "salada-de-quinoa-com-vegetais",
+            "nota": "Rende 2 porções: guarde uma para o jantar de quinta."
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-de-coco-fit",
+            "nota": "Uma fatia do bolo do domingo de preparo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "sufle-de-repolho-fit"
+          }
+        ]
+      },
+      {
+        "dia": "quinta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "mingau-de-aveia-com-banana"
+          },
+          {
+            "momento": "almoço",
+            "receita": "torta-de-carne-moida-low-carb",
+            "nota": "O pote do congelador: passe para a geladeira na quarta à noite."
+          },
+          {
+            "momento": "lanche",
+            "receita": "iogurte-com-frutas-crocancia"
+          },
+          {
+            "momento": "jantar",
+            "receita": "salada-de-quinoa-com-vegetais",
+            "nota": "A porção guardada na quarta."
+          }
+        ]
+      },
+      {
+        "dia": "sexta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-fit-de-frigideira"
+          },
+          {
+            "momento": "almoço",
+            "receita": "berinjela-a-parmegiana"
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-de-coco-fit",
+            "nota": "A fatia do congelador: passe para a geladeira na quinta à noite."
+          },
+          {
+            "momento": "jantar",
+            "receita": "berinjela-a-parmegiana",
+            "nota": "O que sobrou da berinjela do almoço."
+          }
+        ]
+      },
+      {
+        "dia": "sábado",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "panqueca-fit-de-banana-e-ovo"
+          },
+          {
+            "momento": "almoço",
+            "receita": "lasanha-rapida-e-pratica"
+          },
+          {
+            "momento": "lanche",
+            "receita": "pudim-de-chia-com-cacau",
+            "nota": "Prepare depois do almoço: ele fica de 45 a 60 minutos na geladeira."
+          },
+          {
+            "momento": "jantar",
+            "receita": "lasanha-rapida-e-pratica",
+            "nota": "O que sobrou da lasanha do almoço."
+          }
+        ]
+      },
+      {
+        "dia": "domingo",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "cuscuz-paulista"
+          },
+          {
+            "momento": "almoço",
+            "receita": "quiche-de-shimeji-fit",
+            "nota": "Use a opção com shimeji."
+          },
+          {
+            "momento": "lanche",
+            "receita": "mousse-de-maracuja-fit",
+            "nota": "Feita de manhã."
+          },
+          {
+            "momento": "jantar",
+            "receita": "nhoque-pratico"
+          }
+        ]
+      }
+    ],
+    "compras": [
+      {
+        "secao": "Carnes, peixes e ovos",
+        "itens": [
+          "Carne moída magra (patinho): 300 g (torta de carne)",
+          "Filés de peixe branco (tilápia, pescada ou robalo): 4 (peixe de terça; compre fresco perto do dia ou congelado)",
+          "Presunto magro fatiado: 200 g (lasanha)",
+          "Sardinha em lata: 1 (cuscuz paulista)",
+          "Ovos: 23 (12 receitas)"
+        ]
+      },
+      {
+        "secao": "Hortifrúti",
+        "itens": [
+          "Berinjelas grandes: 2 (parmegiana)",
+          "Repolho: 3 xícaras fatiado bem fino (suflê)",
+          "Batatas: o suficiente para 500 g cozidas e espremidas (nhoque)",
+          "Cogumelos: ½ xícara fatiados (salada de quinoa) e 150 g de shimeji (quiche)",
+          "Abobrinha: ½ xícara ralada (omelete)",
+          "Cenouras: cerca de 2 (3 receitas)",
+          "Tomates: cerca de 2 (3 receitas)",
+          "Cebolas: cerca de 2 (4 receitas)",
+          "Alho: alguns dentes (torta de carne e peixe)",
+          "Avocado ou abacate: 1 (avocado toast)",
+          "Abacaxi: o suficiente para 1 xícara em cubos e ½ xícara de suco natural (peixe)",
+          "Bananas: 3 (4 receitas)",
+          "Morangos: 1 xícara (salada de frutas e iogurte)",
+          "Kiwi, manga, mamão e uvas sem caroço: ½ xícara de cada (salada de frutas)",
+          "Laranjas para 1 xícara de suco (salada de frutas)",
+          "Limões: cerca de 2 (3 receitas)",
+          "Salsinha e cheiro-verde"
+        ]
+      },
+      {
+        "secao": "Laticínios",
+        "itens": [
+          "Queijo muçarela fatiado: 500 g (parmegiana e lasanha), mais 40 g de coalho ou muçarela ralado (tapioca)",
+          "Queijo parmesão ralado: 130 g (3 receitas)",
+          "Queijo magro ralado: 50 g (suflê)",
+          "Queijo cottage: ½ xícara (quiche)",
+          "Creme de leite leve ou ricota: ½ xícara (torta de carne)",
+          "Iogurte natural desnatado ou sem açúcar: 2 potinhos de 170 g (iogurte e mousse)",
+          "Leite ou bebida vegetal: 2½ xícaras (3 receitas)",
+          "Leite em pó desnatado: 4 colheres de sopa (mousse)",
+          "Manteiga: 1 colher de sopa (quiche)"
+        ]
+      },
+      {
+        "secao": "Mercearia",
+        "itens": [
+          "Farinha de amêndoas: 2 xícaras (torta, bolo e quiche; no bolo pode ser aveia)",
+          "Coco ralado sem açúcar: 1 xícara; leite de coco: 200 ml (bolo)",
+          "Massa de lasanha pré-cozida: 200 g",
+          "Molho de tomate: 1 kg, mais ½ xícara (parmegiana, lasanha, nhoque e cuscuz)",
+          "Farinha de rosca ou panko: 1 xícara (parmegiana)",
+          "Farinha de trigo: 1 xícara (nhoque)",
+          "Farinha de milho flocada: 2 xícaras (cuscuz paulista)",
+          "Ervilha, milho-verde e palmito: ½ xícara de cada (cuscuz paulista)",
+          "Quinoa crua: ½ xícara (salada)",
+          "Goma de tapioca: 3 colheres de sopa (tapioca)",
+          "Aveia em flocos: 1 xícara + 2 colheres de sopa (3 receitas)",
+          "Farinha de aveia: 2 colheres de sopa (pão de frigideira)",
+          "Pão integral de aveia: 1 fatia espessa (avocado toast)",
+          "Chia: 4 colheres de sopa (overnight e pudim)",
+          "Cacau em pó: 2 colheres de sopa (overnight e pudim)",
+          "Suco concentrado de maracujá: ½ xícara (mousse)",
+          "Pasta de amendoim: 1 colher de chá; castanhas: 1 colher de sopa",
+          "Azeitonas: 1 colher de sopa (salada de quinoa)",
+          "Amido de milho: 1 colher de chá (peixe)",
+          "Xilitol: ½ xícara (bolo), mais o adoçante do pudim e da mousse",
+          "Fermento em pó: 1 colher de sopa + 2 colheres de chá (3 receitas)",
+          "Azeite de oliva e óleo de coco"
+        ]
+      },
+      {
+        "secao": "Temperos",
+        "itens": [
+          "Sal, pimenta-do-reino, orégano, canela e noz-moscada"
+        ]
+      }
+    ]
   }
 ]
