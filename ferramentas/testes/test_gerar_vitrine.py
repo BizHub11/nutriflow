@@ -1,6 +1,6 @@
 import unittest
 
-from ferramentas.gerar_vitrine import CAMPOS_CARTAO, montar
+from ferramentas.gerar_vitrine import CAMPOS_CARTAO, montar, montar_exemplo
 
 
 def receita(id_, amostra=None):
@@ -45,3 +45,28 @@ class TestGerarVitrine(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestExemploCardapio(unittest.TestCase):
+    def test_exemplo_so_tem_nomes(self):
+        semana = {
+            "id": "semana-1", "titulo": "T", "resumo": "R", "preparo": ["segredo do preparo"],
+            "fontes": [], "compras": [{"secao": "Hortifrúti", "itens": ["abobrinha"]}],
+            "dias": [
+                {"dia": "segunda", "refeicoes": [
+                    {"momento": "café", "receita": "a", "nota": "nota secreta"},
+                    {"momento": "almoço", "receita": "b"},
+                ]},
+                {"dia": "terça", "refeicoes": [{"momento": "café", "receita": "c"}]},
+            ],
+        }
+        ex = montar_exemplo([semana], [receita("a"), receita("b"), receita("c")])
+        self.assertEqual(set(ex), {"dia", "refeicoes"})
+        self.assertEqual(ex["dia"], "segunda")
+        self.assertEqual(ex["refeicoes"], [
+            {"momento": "café", "receita": "a", "titulo": "Receita a"},
+            {"momento": "almoço", "receita": "b", "titulo": "Receita b"},
+        ])
+
+    def test_exemplo_vazio(self):
+        self.assertIsNone(montar_exemplo([], [receita("a")]))
