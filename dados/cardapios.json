@@ -1,1 +1,248 @@
-[]
+[
+  {
+    "id": "semana-1",
+    "titulo": "Semana do frango desfiado e da batata-doce",
+    "resumo": "Um domingo de panela e forno deixa o frango e a batata-doce prontos para os almoços da semana; no dia a dia, só montar e assar.",
+    "preparo": [
+      "Comece pelo bolo saudável de banana (receita do app): enquanto ele assa, cuide do resto.",
+      "Cozinhe o peito de frango (o suficiente para cerca de 950 g desfiado) em água com sal e temperos, até não ficar nenhuma parte rosada por dentro. Escorra, espere amornar e desfie com dois garfos.",
+      "Ao mesmo tempo, cozinhe a batata-doce descascada em água até ficar macia. Escorra e amasse. Você vai usar 1 xícara (empada de terça), 300 g (escondidinho de quarta) e 200 g (coxinha de quinta).",
+      "Divida o frango em potes com tampa, um por receita, e escreva o dia na tampa: 200 g (salpicão de segunda), 150 g (empada de terça), 100 g (sanduíche de quarta), 100 g (salada no pote de quinta), 150 g (coxinha de quinta), 150 g (pastel de sexta) e 100 g (cone de sábado). Faça o mesmo com a batata-doce.",
+      "Geladeira: os potes de segunda, terça e quarta. Congelador: os de quinta, sexta e sábado. Frango cozido dura de 3 a 4 dias na geladeira e de 2 a 6 meses no congelador.",
+      "Na véspera de usar, passe o pote do congelador para a geladeira: na quarta à noite (para quinta), na quinta à noite (para sexta) e na sexta à noite (para sábado).",
+      "Lave e seque bem a alface e a rúcula e guarde em pote fechado com papel-toalha.",
+      "Quando o bolo esfriar, corte as fatias: as de segunda e quarta vão para a geladeira; a de sexta, para o congelador.",
+      "Lembrete para o fim da semana: no sábado à noite, monte o overnight de cacau e chia do café de domingo."
+    ],
+    "fontes": [
+      {
+        "nome": "FoodSafety.gov, tabela de conservação na geladeira e no congelador (governo dos EUA)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      }
+    ],
+    "dias": [
+      {
+        "dia": "segunda",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "mingau-de-aveia-com-banana"
+          },
+          {
+            "momento": "almoço",
+            "receita": "salpicao-de-frango-simples"
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-saudavel-de-banana",
+            "nota": "Uma fatia do bolo do domingo de preparo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "refogado-de-legumes"
+          }
+        ]
+      },
+      {
+        "dia": "terça",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "tapioca-com-queijo-e-ovo"
+          },
+          {
+            "momento": "almoço",
+            "receita": "empada-fit-com-5-ingredientes"
+          },
+          {
+            "momento": "lanche",
+            "receita": "iogurte-com-frutas-crocancia"
+          },
+          {
+            "momento": "jantar",
+            "receita": "omelete-enrolada-de-cenoura-e-abobrinha"
+          }
+        ]
+      },
+      {
+        "dia": "quarta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "sanduiche-natural-de-frango-com-iogurte"
+          },
+          {
+            "momento": "almoço",
+            "receita": "escondidinho-com-batata-doce"
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-saudavel-de-banana",
+            "nota": "Uma fatia do bolo do domingo de preparo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "escondidinho-com-batata-doce",
+            "nota": "O que sobrou do escondidinho do almoço."
+          }
+        ]
+      },
+      {
+        "dia": "quinta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "panqueca-de-banana-fit-com-aveia"
+          },
+          {
+            "momento": "almoço",
+            "receita": "salada-fitness-no-pote"
+          },
+          {
+            "momento": "lanche",
+            "receita": "salada-de-frutas-simples"
+          },
+          {
+            "momento": "jantar",
+            "receita": "coxinha-de-batata-doce-fit"
+          }
+        ]
+      },
+      {
+        "dia": "sexta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "omelete-de-legumes"
+          },
+          {
+            "momento": "almoço",
+            "receita": "pastel-de-forno-fit"
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-saudavel-de-banana",
+            "nota": "A fatia do congelador: passe para a geladeira na quinta à noite."
+          },
+          {
+            "momento": "jantar",
+            "receita": "abobrinha-de-forno"
+          }
+        ]
+      },
+      {
+        "dia": "sábado",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-queijo-fit-de-tapioca"
+          },
+          {
+            "momento": "almoço",
+            "receita": "cone-de-rap10-na-air-fryer"
+          },
+          {
+            "momento": "lanche",
+            "receita": "iogurte-com-frutas-crocancia"
+          },
+          {
+            "momento": "jantar",
+            "receita": "pizza-de-frigideira-fit-facil"
+          }
+        ]
+      },
+      {
+        "dia": "domingo",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "overnight-de-cacau-chia",
+            "nota": "Montado na noite de sábado."
+          },
+          {
+            "momento": "almoço",
+            "receita": "brocolis-gratinado-fit"
+          },
+          {
+            "momento": "lanche",
+            "receita": "brigadeiro-fit"
+          },
+          {
+            "momento": "jantar",
+            "receita": "refogado-de-legumes"
+          }
+        ]
+      }
+    ],
+    "compras": [
+      {
+        "secao": "Carnes e ovos",
+        "itens": [
+          "Peito de frango: o suficiente para cerca de 950 g cozido e desfiado (7 receitas)",
+          "Carne bovina magra moída (patinho): 250 g (escondidinho)",
+          "Ovos: 18 (11 receitas)"
+        ]
+      },
+      {
+        "secao": "Hortifrúti",
+        "itens": [
+          "Batata-doce: o suficiente para 1 xícara + 500 g cozida e amassada (3 receitas)",
+          "Bananas maduras: cerca de 10 (6 receitas; 4 bem maduras para o bolo)",
+          "Cenouras: cerca de 5 (6 receitas)",
+          "Abobrinhas: cerca de 5 (4 receitas)",
+          "Brócolis: 1 maço + 2 xícaras em floretes (2 receitas)",
+          "Tomates: cerca de 3, mais 8 tomates-cereja (5 receitas)",
+          "Cebolas: 2 (3 receitas)",
+          "Alho: 2 dentes (refogado, 2 vezes)",
+          "Pimentão: ½ (brócolis gratinado)",
+          "Alface crespa e rúcula (2 receitas)",
+          "Morangos: cerca de 1½ xícara (3 receitas)",
+          "Kiwi, manga, mamão e uvas sem caroço: ½ xícara de cada (salada de frutas)",
+          "Laranjas para 1 xícara de suco (salada de frutas)",
+          "Salsinha e cheiro-verde"
+        ]
+      },
+      {
+        "secao": "Laticínios",
+        "itens": [
+          "Iogurte natural desnatado ou sem açúcar: 4 potinhos de 170 g (4 receitas)",
+          "Leite ou bebida vegetal: 1½ xícara (2 receitas)",
+          "Leite em pó desnatado: 4 colheres de sopa (brigadeiro)",
+          "Requeijão light: 5 colheres de sopa (3 receitas)",
+          "Creme de ricota light: 2 colheres de sopa (pastel)",
+          "Queijo muçarela light ou coalho (tapioca, omelete enrolada e pizza)",
+          "Queijo parmesão ralado: 80 g (2 receitas)",
+          "Queijo ralado magro: 50 g (brócolis gratinado)",
+          "Queijo minas e queijo cottage: 1 colher de sopa de cada (pão de queijo)"
+        ]
+      },
+      {
+        "secao": "Mercearia",
+        "itens": [
+          "Aveia em flocos: cerca de 3½ xícaras (4 receitas)",
+          "Farinha de aveia: cerca de 2½ xícaras (5 receitas)",
+          "Goma de tapioca: 6 colheres de sopa (2 receitas)",
+          "Rap10 integral: 2 discos (cone)",
+          "Pão integral multigrão: 2 fatias (sanduíche)",
+          "Uvas-passas: ½ xícara (bolo)",
+          "Chia: 1 colher de sopa (overnight)",
+          "Cacau em pó 100%: 3 colheres de sopa (2 receitas)",
+          "Pasta de amendoim: 1 colher de chá (overnight)",
+          "Castanhas e amêndoas laminadas (iogurte e salpicão)",
+          "Milho-verde e ervilhas (cone e salada no pote)",
+          "Molho de tomate: 2 colheres de sopa (pizza)",
+          "Molho agridoce picante leve: 2 colheres de sopa (salada no pote)",
+          "Whey protein sabor cacau: 1 scoop (calda da panqueca)",
+          "Fermento em pó: 1 colher de sopa (bolo)",
+          "Azeite"
+        ]
+      },
+      {
+        "secao": "Temperos",
+        "itens": [
+          "Canela, curry em pó, orégano, ervas secas, sal e pimenta-do-reino"
+        ]
+      }
+    ]
+  }
+]

@@ -1,1 +1,25 @@
-null
+{
+  "dia": "segunda",
+  "refeicoes": [
+    {
+      "momento": "café",
+      "receita": "mingau-de-aveia-com-banana",
+      "titulo": "Mingau de aveia com banana"
+    },
+    {
+      "momento": "almoço",
+      "receita": "salpicao-de-frango-simples",
+      "titulo": "Salpicão de Frango Simples"
+    },
+    {
+      "momento": "lanche",
+      "receita": "bolo-saudavel-de-banana",
+      "titulo": "Bolo Saudável de Banana"
+    },
+    {
+      "momento": "jantar",
+      "receita": "refogado-de-legumes",
+      "titulo": "Refogado de Legumes"
+    }
+  ]
+}
