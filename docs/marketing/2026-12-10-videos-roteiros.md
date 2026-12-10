@@ -46,3 +46,21 @@ na publicação e nunca apresentar como depoimento de cliente real.
 1. Cenas de pessoa (0–21 s) geradas por IA no Canva, um vídeo por persona.
 2. Edição no Canva: legendas, telas reais do app (capturas do site no celular) e o cartão final.
 3. Publicar com a marcação de conteúdo feito com IA de cada rede.
+
+## Vídeo 1, versão 2 (cena gerada em 10/12/2026)
+Narração mais rápida, sem pausas longas: "Cinco e meia da manhã. Treino às seis." / "E o almoço? Já está pronto.
+O da semana inteira." / "Um domingo com o FitCulinary e a semana fica resolvida." Tênis, roupas e mochila lisos,
+potes sem rótulo.
+
+## Vídeo dark — o app funcionando (pedido do dono, 10/12/2026)
+Sem pessoas: gravação da tela real do app no celular, sobre fundo escuro, com narração contando tudo o que o app
+faz. Vertical, cerca de 40 segundos. Telas reais (nada inventado por IA).
+
+| Tempo | Tela | Narração |
+|---|---|---|
+| 0–4 s | Geladeira vazia em foto escura → o celular entra | "Abre a geladeira e não sabe o que fazer? Olha isso." |
+| 4–10 s | Início do app, rolando as receitas | "Esse é o FitCulinary: receitas saudáveis para o café, o almoço, o lanche e o pós-treino." |
+| 10–16 s | Toque em "Até 10 min" e a lista muda | "Tem só dez minutos? Um toque e aparecem só as receitas rápidas." |
+| 16–23 s | Receita aberta: ingredientes e passos | "Cada receita mostra os ingredientes, o passo a passo e o tempo certinho." |
+| 23–33 s | Cardápio Semanal: abas das semanas, dia, roteiro de domingo, lista de compras | "E com o Cardápio Semanal a semana já vem pronta: café, almoço, lanche e jantar, o roteiro para adiantar tudo no domingo e a lista de compras separada por seção do mercado." |
+| 33–40 s | Cartão final: logo, fitculinary.com.br | "Um ano de acesso por 37 reais. Acesse fitculinary.com.br." |
