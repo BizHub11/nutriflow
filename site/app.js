@@ -1,5 +1,5 @@
 import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana, botoesCardapio } from './js/receitas.js?v=9';
-import { CONFIG } from './config.js?v=10';
+import { CONFIG } from './config.js?v=11';
 
 const TITULO_PADRAO = document.title;
 const estado = { categoria: 'salgadas', tempo: 'todos', momento: 'todos', busca: '' };
