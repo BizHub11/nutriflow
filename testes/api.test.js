@@ -257,3 +257,52 @@ test('email: enviarCodigo devolve false se o Resend recusa ou falha', async () =
   assert.equal(await enviarCodigo({ para: 'a@x.com', codigo: '123456', apiKey: 'k', fetch: async () => ({ ok: false }) }), false);
   assert.equal(await enviarCodigo({ para: 'a@x.com', codigo: '123456', apiKey: 'k', fetch: async () => { throw new Error('x'); } }), false);
 });
+
+test('entrar: responde sem esperar o envio do código (não revela quem é cliente pelo tempo)', async () => {
+  let liberar;
+  const travado = new Promise((r) => { liberar = r; });
+  const chamadas = [];
+  const env = ambiente({ FETCH: async (url, opcoes) => { chamadas.push(url); await travado; return { ok: true }; } });
+  await aprovarPedido(env.DB, { pedidoId: 'P1', email: 'maria@x.com', itens: ['app'] }, AGORA);
+  const pendentes = [];
+  const r = await Promise.race([
+    entrar.onRequestPost({ request: reqEntrar('maria@x.com'), env, waitUntil: (p) => pendentes.push(p) }),
+    new Promise((ok) => setTimeout(() => ok('esperou o envio'), 300)),
+  ]);
+  assert.notEqual(r, 'esperou o envio');
+  assert.equal((await r.json()).mensagem, FRASE);
+  liberar();
+  await Promise.all(pendentes);
+  assert.equal(chamadas.length, 1);
+});
+
+test('entrar: falha do Resend aparece no registro, sem o e-mail nem o código', async () => {
+  const env = ambiente({ FETCH: async () => ({ ok: false, status: 422 }) });
+  await aprovarPedido(env.DB, { pedidoId: 'P1', email: 'maria@x.com', itens: ['app'] }, AGORA);
+  const registros = [];
+  const original = console.error;
+  console.error = (...a) => registros.push(a.join(' '));
+  try {
+    const pendentes = [];
+    await entrar.onRequestPost({ request: reqEntrar('maria@x.com'), env, waitUntil: (p) => pendentes.push(p) });
+    await Promise.all(pendentes);
+  } finally { console.error = original; }
+  assert.equal(registros.length, 1);
+  assert.match(registros[0], /Resend/);
+  assert.match(registros[0], /422/);
+  assert.doesNotMatch(registros[0], /maria|\d{6}/);
+});
+
+test('kiwify: guarda só o necessário do aviso (sem nome, CPF, celular ou IP)', async () => {
+  const env = ambiente();
+  await kiwifyReq(env, pedidoKiwify({
+    webhook_event_type: 'order_approved',
+    Customer: { email: 'maria@x.com', full_name: 'Maria Silva', CPF: '12345678900', mobile: '+5511999999999', ip: '9.9.9.9' },
+    order_bumps: [{ product_id: 'BUMP-1', product_name: 'Extra' }],
+  }));
+  const { corpo } = await env.DB.prepare('SELECT corpo FROM eventos_kiwify').first();
+  assert.deepEqual(JSON.parse(corpo), {
+    order_id: 'P1', order_status: 'paid', webhook_event_type: 'order_approved',
+    Product: { product_id: 'PROD-APP' }, order_bumps: [{ product_id: 'BUMP-1' }], Customer: { email: 'maria@x.com' },
+  });
+});

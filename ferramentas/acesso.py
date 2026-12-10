@@ -71,7 +71,8 @@ def montar_sql(subcomando, args, hoje=None, hora=None):
         marca = hashlib.sha256(email.encode()).hexdigest()[:6]
         pedido_id = f"manual-{hoje.replace('-', '')}-liberar-{hora}-{marca}"
         # Mesma regra do app (inicioDoNovoPedido): renovação soma a partir do que for mais tarde,
-        # hoje ou o vencimento atual. Mesma chave (pedido_id, produto): repetir não duplica.
+        # hoje ou o vencimento atual. Cada chamada cria uma linha nova: repetir por engano SOMA mais
+        # um período (para desfazer, use `cancelar`).
         return (
             "INSERT INTO acessos (pedido_id, produto, email, inicio, vence_em, situacao, criado_em, atualizado_em) "
             f"SELECT '{pedido_id}', '{produto}', '{email}', i, date(i, '+{dias} days'), 'ativo', {AGORA_SQL}, {AGORA_SQL} "

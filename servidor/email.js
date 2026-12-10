@@ -21,8 +21,11 @@ export async function enviarCodigo({ para, codigo, apiKey, fetch: buscar = fetch
         html,
       }),
     });
-    return Boolean(r && r.ok);
-  } catch {
+    if (r && r.ok) return true;
+    console.error(`Resend falhou ao enviar o código: status ${r?.status ?? 'desconhecido'}`);
+    return false;
+  } catch (erro) {
+    console.error(`Resend falhou ao enviar o código: ${erro?.name ?? 'erro de rede'}`);
     return false;
   }
 }

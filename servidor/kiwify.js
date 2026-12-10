@@ -62,3 +62,18 @@ export function lerAviso(corpo, produtos) {
     desconhecidos,
   };
 }
+
+// Versão reduzida do aviso para guardar no banco: só o que serve para conferir pedidos.
+// Nome, CPF, celular, IP e endereço do comprador não são guardados.
+export function resumirAviso(corpo) {
+  const c = corpo && typeof corpo === 'object' ? corpo : {};
+  const resumo = {
+    order_id: c.order_id,
+    order_status: c.order_status,
+    webhook_event_type: c.webhook_event_type,
+    Product: { product_id: c.Product?.product_id },
+    order_bumps: Array.isArray(c.order_bumps) ? c.order_bumps.map((b) => ({ product_id: b?.product_id })) : undefined,
+    Customer: { email: c.Customer?.email },
+  };
+  return JSON.stringify(resumo);
+}

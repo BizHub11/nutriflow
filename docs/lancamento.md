@@ -43,6 +43,13 @@ os com **(Claude)** o Claude faz no Terminal, sempre com o OK do dono antes de p
   - as 6 receitas de amostra abrem sem entrar;
   - a página de privacidade mostra o responsável certo.
 
+- [ ] **(Claude)** Apagar as publicações antigas do site. Cada publicação do Cloudflare Pages continua
+      no ar para sempre num endereço próprio (`https://<código>.nutriflow-c0x.pages.dev`), e as antigas
+      abrem as receitas completas sem login. Manter só a publicação atual da produção e a da prévia:
+      `npx wrangler pages deployment list --project-name nutriflow` para ver a lista e
+      `npx wrangler pages deployment delete <id> --project-name nutriflow` para cada antiga
+      (ou pelo painel: Workers e Pages → nutriflow → Deployments → Delete).
+
 ## 4. Compra de conferência
 
 - [ ] **(dono)** Comprar uma vez no site oficial com um e-mail que ainda não tem acesso.
@@ -55,6 +62,9 @@ os com **(Claude)** o Claude faz no Terminal, sempre com o OK do dono antes de p
 
 1. **(Claude)** No `wrangler.toml` (produção), voltar `VENDA_LIGADA` para `"nao"`.
 2. **(dono)** OK para publicar; **(Claude)** `ferramentas/publicar.sh`.
+
+Quando a venda for religada, apagar a publicação feita com a venda desligada (ela abre tudo sem
+login no próprio endereço), como no passo "Apagar as publicações antigas".
 
 Com a venda desligada, o app volta a abrir todas as receitas para todos, como antes.
 Os acessos já comprados continuam guardados no banco e voltam a valer quando a venda for religada.

@@ -9,26 +9,33 @@ const HORA_MS = 3600000;
 const resposta = () => json({ mensagem: FRASE });
 const antes = (iso, ms) => new Date(Date.parse(iso) - ms).toISOString();
 
-export async function onRequestPost({ request, env }) {
+// Responde sempre na hora e com a mesma frase; o resto (limites, código, e-mail) roda depois,
+// em `waitUntil`, para o tempo de resposta não revelar quem é cliente.
+export async function onRequestPost({ request, env, waitUntil }) {
   const { email: bruto } = await lerJson(request);
   const email = normalizarEmail(bruto);
   if (!email) return resposta();
+  const ip = request.headers.get('CF-Connecting-IP') ?? 'desconhecido';
+  const trabalho = enviarSePuder(env, email, ip).catch((erro) => console.error('Falha ao preparar o código:', erro?.message ?? erro));
+  if (waitUntil) waitUntil(trabalho); else await trabalho;
+  return resposta();
+}
 
+async function enviarSePuder(env, email, ip) {
   const agoraISO = agora(env);
-  const chaveIp = `ip:${request.headers.get('CF-Connecting-IP') ?? 'desconhecido'}`;
-  if ((await contarEnvios(env.DB, chaveIp, antes(agoraISO, HORA_MS))) >= 20) return resposta();
+  const chaveIp = `ip:${ip}`;
+  if ((await contarEnvios(env.DB, chaveIp, antes(agoraISO, HORA_MS))) >= 20) return;
   await registrarEnvio(env.DB, chaveIp, agoraISO);
 
   const resumo = resumirAcessos(await acessosDe(env.DB, email), agoraISO.slice(0, 10));
-  if (!resumo.app?.ativo) return resposta();
+  if (!resumo.app?.ativo) return;
 
   const chaveEmail = `email:${email}`;
-  if ((await contarEnvios(env.DB, chaveEmail, antes(agoraISO, MIN_MS))) >= 1) return resposta();
-  if ((await contarEnvios(env.DB, chaveEmail, antes(agoraISO, HORA_MS))) >= 5) return resposta();
+  if ((await contarEnvios(env.DB, chaveEmail, antes(agoraISO, MIN_MS))) >= 1) return;
+  if ((await contarEnvios(env.DB, chaveEmail, antes(agoraISO, HORA_MS))) >= 5) return;
   await registrarEnvio(env.DB, chaveEmail, agoraISO);
 
   const codigo = gerarCodigo();
   await salvarCodigo(env.DB, email, await hashCodigo(email, codigo, env.SEGREDO_APP), agoraISO);
   await enviarCodigo({ para: email, codigo, apiKey: env.RESEND_API_KEY, fetch: env.FETCH ?? fetch });
-  return resposta();
 }
