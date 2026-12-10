@@ -1,4 +1,4 @@
-import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana } from './js/receitas.js?v=8';
+import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana, botoesCardapio } from './js/receitas.js?v=9';
 import { CONFIG } from './config.js?v=10';
 
 const TITULO_PADRAO = document.title;
@@ -316,18 +316,19 @@ function htmlApresentacao(situacao) {
   const explicacao = `<p>Semanas prontas, com café, almoço, lanche e jantar escolhidos para combinar. Um roteiro para adiantar a semana no domingo e a lista de compras separada por seção do mercado. Comida de verdade, sem precisar pensar no que fazer.</p>`;
   let titulo = 'O que cozinhar em cada dia, já resolvido';
   let texto = explicacao;
-  let acoes = '';
   if (situacao === 'renovar-app') {
     titulo = 'Seu cardápio está ativo, mas o app venceu';
     texto = '<p>Renove o app para usar o Cardápio Semanal: as refeições abrem as receitas completas do app.</p>';
-    acoes = botaoExterno(linkCompra, 'Renovar o app');
-  } else if (situacao === 'sem-app') {
-    texto = `${explicacao}<p>O Cardápio Semanal funciona junto com o app. Libere o app primeiro.</p>`;
-    acoes = botaoExterno(linkCompra, 'Liberar o app');
-  } else {
-    acoes = botaoExterno(linkCardapio, 'Liberar o Cardápio Semanal');
-    if (situacao === 'entrar') acoes += '<a class="botao botao-contorno" href="#entrar">Já comprei, entrar</a>';
+  } else if (situacao === 'entrar' || situacao === 'sem-app') {
+    texto = `${explicacao}<p>O Cardápio Semanal funciona junto com o app. Libere o app primeiro: o cardápio aparece como oferta no pagamento e também fica disponível aqui depois.</p>`;
   }
+  const BOTOES = {
+    app: () => botaoExterno(linkCompra, 'Liberar o app'),
+    renovar: () => botaoExterno(linkCompra, 'Renovar o app'),
+    cardapio: () => botaoExterno(linkCardapio, 'Liberar o Cardápio Semanal'),
+    entrar: () => '<a class="botao botao-contorno" href="#entrar">Já comprei, entrar</a>',
+  };
+  const acoes = botoesCardapio(situacao).map((b) => BOTOES[b]()).join('');
   return `<div class="trancada cardapio-trancado">
       <h2>${situacao === 'renovar-app' ? '' : '<span aria-hidden="true">🔒</span> '}${esc(titulo)}</h2>
       ${texto}

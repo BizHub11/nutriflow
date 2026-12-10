@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana } from '../site/js/receitas.js';
+import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana, botoesCardapio } from '../site/js/receitas.js';
 
 const r = (titulo, extra = {}) => ({
   id: titulo, titulo, categoria: 'salgadas', momento: 'lanche', tempoTotal: 15,
@@ -181,4 +181,12 @@ test('escolherSemana: a pedida, senão a primeira; nada com lista vazia', () => 
   assert.equal(escolherSemana(lista, null).id, 'semana-1');
   assert.equal(escolherSemana([], 'semana-1'), null);
   assert.equal(escolherSemana(null, null), null);
+});
+
+test('botoesCardapio: só quem tem o app ativo vê a compra do cardápio', () => {
+  assert.deepEqual(botoesCardapio('entrar'), ['app', 'entrar']);
+  assert.deepEqual(botoesCardapio('sem-app'), ['app']);
+  assert.deepEqual(botoesCardapio('renovar-app'), ['renovar']);
+  assert.deepEqual(botoesCardapio('comprar'), ['cardapio']);
+  assert.deepEqual(botoesCardapio('aberto'), []);
 });

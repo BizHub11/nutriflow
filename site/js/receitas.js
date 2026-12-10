@@ -113,6 +113,17 @@ export function decidirCardapio(eu) {
 }
 
 // A semana pedida no endereço; se não existir (ou não foi pedida), a primeira.
+// Botões da tela de apresentação do cardápio. A compra do cardápio só aparece para quem já tem
+// o app ativo: sem o app, o cardápio não funciona (quem ainda não comprou vê o app, com o
+// cardápio como order bump no pagamento).
+export function botoesCardapio(situacao) {
+  if (situacao === 'entrar') return ['app', 'entrar'];
+  if (situacao === 'sem-app') return ['app'];
+  if (situacao === 'renovar-app') return ['renovar'];
+  if (situacao === 'comprar') return ['cardapio'];
+  return [];
+}
+
 export function escolherSemana(cardapios, id) {
   if (!Array.isArray(cardapios) || !cardapios.length) return null;
   return cardapios.find((s) => s.id === id) ?? cardapios[0];
