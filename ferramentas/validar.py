@@ -1,4 +1,4 @@
-"""Confere dados/receitas.json e as fotos de site/fotos/.
+"""Confere dados/receitas.json, as fotos de site/fotos/ e o cardápio (dados/cardapios.json).
 
 Uso: python3 -m ferramentas.validar
 """
@@ -133,13 +133,96 @@ def validar(receitas, pasta_site, exigir_amostras=False):
     return erros
 
 
+DIAS = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+REFEICOES = ["café", "almoço", "lanche", "jantar"]
+MOMENTOS_ACEITOS = {
+    "café": {"café"},
+    "almoço": {"almoço/jantar"},
+    "lanche": {"lanche", "pré/pós-treino"},
+    "jantar": {"almoço/jantar"},
+}
+
+
+def _texto_cheio(v):
+    return isinstance(v, str) and v.strip() != ""
+
+
+def validar_cardapio(cardapios, receitas):
+    """Confere as semanas do Cardápio Semanal. Devolve a lista de erros (vazia = tudo certo)."""
+    if not isinstance(cardapios, list):
+        return ["cardápio: o arquivo deve ser uma lista de semanas"]
+    momento_de = {r.get("id"): r.get("momento") for r in receitas}
+    erros = []
+    vistos = set()
+    for i, s in enumerate(cardapios):
+        if not isinstance(s, dict):
+            erros.append(f"cardápio: item {i + 1} não é uma semana")
+            continue
+        nome = s.get("id") or f"semana {i + 1}"
+
+        def erro(msg):
+            erros.append(f"cardápio {nome}: {msg}")
+
+        if not _texto_cheio(s.get("id")) or not ID_VALIDO.match(s.get("id", "")):
+            erro("id inválido")
+        elif s["id"] in vistos:
+            erro("id repetido")
+        vistos.add(s.get("id"))
+        for campo in ("titulo", "resumo"):
+            if not _texto_cheio(s.get(campo)):
+                erro(f"{campo} vazio")
+        preparo = s.get("preparo")
+        if not isinstance(preparo, list) or not preparo or not all(_texto_cheio(p) for p in preparo):
+            erro("preparo vazio ou com passo vazio")
+        fontes = s.get("fontes", [])
+        if not isinstance(fontes, list):
+            erro("fontes deve ser uma lista")
+            fontes = []
+        for f in fontes:
+            if not isinstance(f, dict) or not _texto_cheio(f.get("nome")) \
+                    or not str(f.get("url", "")).startswith("https://"):
+                erro("fonte sem nome ou sem link https://")
+        dias = s.get("dias")
+        if not isinstance(dias, list) or [d.get("dia") if isinstance(d, dict) else None for d in dias] != DIAS:
+            erro("dias devem ser " + ", ".join(DIAS) + ", nessa ordem")
+            dias = [d for d in dias if isinstance(d, dict)] if isinstance(dias, list) else []
+        for d in dias:
+            dia = d.get("dia")
+            refeicoes = d.get("refeicoes")
+            if not isinstance(refeicoes, list) or \
+                    [r.get("momento") if isinstance(r, dict) else None for r in refeicoes] != REFEICOES:
+                erro(f"{dia}: refeições devem ser " + ", ".join(REFEICOES) + ", nessa ordem")
+                refeicoes = [r for r in refeicoes if isinstance(r, dict)] if isinstance(refeicoes, list) else []
+            for r in refeicoes:
+                momento, receita = r.get("momento"), r.get("receita")
+                if receita not in momento_de:
+                    erro(f"{dia}, {momento}: receita não existe: {receita}")
+                elif momento in MOMENTOS_ACEITOS and momento_de[receita] not in MOMENTOS_ACEITOS[momento]:
+                    erro(f"{dia}, {momento}: a receita {receita} é de {momento_de[receita]}")
+                if "nota" in r and not isinstance(r["nota"], str):
+                    erro(f"{dia}, {momento}: nota deve ser texto")
+        compras = s.get("compras")
+        if not isinstance(compras, list) or not compras:
+            erro("compras vazio")
+            compras = []
+        for c in compras:
+            if not isinstance(c, dict) or not _texto_cheio(c.get("secao")):
+                erro("compras: seção sem nome")
+                continue
+            itens = c.get("itens")
+            if not isinstance(itens, list) or not itens or not all(_texto_cheio(t) for t in itens):
+                erro(f"compras: a seção {c['secao']} está vazia ou tem item vazio")
+    return erros
+
+
 def main():
     pasta_site = RAIZ / "site"
     receitas = json.loads((RAIZ / "dados" / "receitas.json").read_text(encoding="utf-8"))
-    erros = validar(receitas, pasta_site, exigir_amostras=True)
+    cardapios = json.loads((RAIZ / "dados" / "cardapios.json").read_text(encoding="utf-8"))
+    erros = validar(receitas, pasta_site, exigir_amostras=True) + validar_cardapio(cardapios, receitas)
     for e in erros:
         print(e)
-    print(f"{len(receitas)} receitas, {len(erros)} erros")
+    print(f"{len(receitas)} receitas, {len(cardapios)} semanas no cardápio, {len(erros)} erros")
     sys.exit(1 if erros else 0)
 
 

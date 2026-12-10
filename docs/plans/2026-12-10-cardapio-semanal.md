@@ -55,7 +55,7 @@
 
 ---
 
-### Tarefa 1: Validação do cardápio
+### Task 1: Validação do cardápio
 
 **Files:**
 - Modify: `ferramentas/validar.py`
@@ -81,7 +81,7 @@
 - [ ] **Step 4:** `python3 -m unittest discover -s ferramentas/testes -t .` e `python3 -m ferramentas.validar` → OK, `0 erros`.
 - [ ] **Step 5:** Commit `Cardápio: validação das semanas`.
 
-### Tarefa 2: Dia de exemplo público
+### Task 2: Dia de exemplo público
 
 **Files:**
 - Modify: `ferramentas/gerar_vitrine.py`
@@ -98,7 +98,7 @@
 - [ ] **Step 4:** testes Python passam; `python3 -m ferramentas.gerar_vitrine` cria `site/dados/cardapio-exemplo.json` com `null`.
 - [ ] **Step 5:** Commit `Cardápio: dia de exemplo público`.
 
-### Tarefa 3: Rota `GET /api/cardapio`
+### Task 3: Rota `GET /api/cardapio`
 
 **Files:**
 - Create: `functions/api/cardapio.js`
@@ -120,7 +120,7 @@
 - [ ] **Step 4:** `npm test` → tudo passa.
 - [ ] **Step 5:** Commit `Cardápio: rota da API com checagem de app e cardápio`.
 
-### Tarefa 4: Lógica das telas do cardápio
+### Task 4: Lógica das telas do cardápio
 
 **Files:**
 - Modify: `site/js/receitas.js`
@@ -138,7 +138,7 @@
 - [ ] **Step 4:** `npm test` → passa.
 - [ ] **Step 5:** Commit `Cardápio: rotas e decisão de tela`.
 
-### Tarefa 5: Telas no app
+### Task 5: Telas no app
 
 **Files:**
 - Modify: `site/index.html` (seção `#tela-cardapio`, entrada no topo, `?v=10`), `site/app.js` (`?v=10`, desenho das telas), CSS do app, `site/config.js` (`checkoutCardapio: ''`), `site/privacidade.html` (`?v=10`), `DESIGN.md`, `CLAUDE.md`
@@ -159,7 +159,7 @@
 - [ ] **Step 4:** Registrar a área nova em `DESIGN.md` e `CLAUDE.md`.
 - [ ] **Step 5:** Commit `Cardápio: telas no app`.
 
-### Tarefa 6: Semana 1 (conteúdo) e prévia
+### Task 6: Semana 1 (conteúdo) e prévia
 
 **Files:**
 - Modify: `dados/cardapios.json`, `site/dados/cardapio-exemplo.json` (gerado), `CLAUDE.md`
@@ -170,7 +170,7 @@
 - [ ] **Step 4:** Com o OK do dono para publicar: `ferramentas/publicar.sh previa`; conferir na prévia (o acesso de teste `contato@fitculinary.com.br` precisa do produto `cardapio` liberado à mão: `python3 -m ferramentas.acesso --previa liberar contato@fitculinary.com.br cardapio`).
 - [ ] **Step 5:** Commit `Cardápio: Semana 1`.
 
-### Tarefa 7: Semanas 2 a 4
+### Task 7: Semanas 2 a 4
 
 **Files:**
 - Modify: `dados/cardapios.json`, `site/dados/cardapio-exemplo.json` (gerado), `CLAUDE.md`
@@ -181,7 +181,7 @@
 - [ ] **Step 4:** Com o OK, publicar na prévia e conferir.
 - [ ] **Step 5:** Um commit por semana: `Cardápio: Semana N`.
 
-### Tarefa 8: Lançamento (com o dono)
+### Task 8: Lançamento (com o dono)
 
 **Files:**
 - Modify: `servidor/produtos.js`, `site/config.js`, `testes/kiwify.test.js`, `docs/lancamento.md` (seção nova do cardápio), `CLAUDE.md`

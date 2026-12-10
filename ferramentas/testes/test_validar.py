@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from ferramentas.validar import validar
+from ferramentas.validar import validar, validar_cardapio
 
 RECEITA_OK = {
     "id": "a",
@@ -160,3 +160,88 @@ class TestValidar(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+DIAS_SEMANA = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
+RECEITAS_CARDAPIO = [
+    {"id": "cafe-x", "momento": "café"},
+    {"id": "prato-x", "momento": "almoço/jantar"},
+    {"id": "lanche-x", "momento": "lanche"},
+    {"id": "treino-x", "momento": "pré/pós-treino"},
+]
+
+
+def semana_ok(id_="semana-1"):
+    return {
+        "id": id_,
+        "titulo": "Semana do frango",
+        "resumo": "Uma semana prática.",
+        "preparo": ["Asse o frango."],
+        "fontes": [{"nome": "Guia", "url": "https://exemplo.gov.br/guia"}],
+        "dias": [
+            {"dia": d, "refeicoes": [
+                {"momento": "café", "receita": "cafe-x", "nota": ""},
+                {"momento": "almoço", "receita": "prato-x"},
+                {"momento": "lanche", "receita": "lanche-x"},
+                {"momento": "jantar", "receita": "prato-x", "nota": "Use a sobra do almoço."},
+            ]}
+            for d in DIAS_SEMANA
+        ],
+        "compras": [{"secao": "Hortifrúti", "itens": ["Abobrinha (2 receitas)"]}],
+    }
+
+
+class TestCardapio(unittest.TestCase):
+    def assertErro(self, erros, *trechos):
+        self.assertTrue(any(all(t in e for t in trechos) for e in erros), f"{trechos!r} não está em {erros}")
+
+    def test_semana_valida_sem_erros(self):
+        self.assertEqual(validar_cardapio([semana_ok()], RECEITAS_CARDAPIO), [])
+
+    def test_lista_vazia_valida(self):
+        self.assertEqual(validar_cardapio([], RECEITAS_CARDAPIO), [])
+
+    def test_receita_inexistente(self):
+        s = semana_ok()
+        s["dias"][0]["refeicoes"][1]["receita"] = "nao-existe"
+        self.assertErro(validar_cardapio([s], RECEITAS_CARDAPIO), "semana-1", "segunda", "nao-existe")
+
+    def test_momento_errado(self):
+        s = semana_ok()
+        s["dias"][0]["refeicoes"][0]["receita"] = "prato-x"
+        self.assertErro(validar_cardapio([s], RECEITAS_CARDAPIO), "café")
+
+    def test_lanche_aceita_pre_pos_treino(self):
+        s = semana_ok()
+        s["dias"][0]["refeicoes"][2]["receita"] = "treino-x"
+        self.assertEqual(validar_cardapio([s], RECEITAS_CARDAPIO), [])
+
+    def test_dias_incompletos_ou_fora_de_ordem(self):
+        s = semana_ok()
+        s["dias"].pop()
+        self.assertTrue(validar_cardapio([s], RECEITAS_CARDAPIO))
+        s = semana_ok()
+        s["dias"][0], s["dias"][1] = s["dias"][1], s["dias"][0]
+        self.assertTrue(validar_cardapio([s], RECEITAS_CARDAPIO))
+
+    def test_refeicoes_incompletas(self):
+        s = semana_ok()
+        s["dias"][2]["refeicoes"].pop()
+        self.assertErro(validar_cardapio([s], RECEITAS_CARDAPIO), "quarta")
+
+    def test_id_repetido(self):
+        self.assertErro(validar_cardapio([semana_ok(), semana_ok()], RECEITAS_CARDAPIO), "repetid")
+
+    def test_campos_vazios(self):
+        for campo in ("titulo", "resumo", "preparo", "compras"):
+            s = semana_ok()
+            s[campo] = "" if campo in ("titulo", "resumo") else []
+            self.assertErro(validar_cardapio([s], RECEITAS_CARDAPIO), campo)
+        s = semana_ok()
+        s["compras"][0]["itens"] = []
+        self.assertErro(validar_cardapio([s], RECEITAS_CARDAPIO), "Hortifrúti")
+
+    def test_fonte_sem_link(self):
+        s = semana_ok()
+        s["fontes"][0]["url"] = "exemplo.gov.br"
+        self.assertErro(validar_cardapio([s], RECEITAS_CARDAPIO), "fonte")
