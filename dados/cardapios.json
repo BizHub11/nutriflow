@@ -244,5 +244,266 @@
         ]
       }
     ]
+  },
+  {
+    "id": "semana-2",
+    "titulo": "Semana da carne de panela e do grão-de-bico",
+    "resumo": "Uma panela de pressão no domingo garante a carne de três refeições; o grão-de-bico e a quinoa aparecem em caldo, bowl, bolinho e quibe ao longo da semana.",
+    "preparo": [
+      "Comece pelo bolo de limão fit (receita do app): enquanto ele assa, cuide do resto.",
+      "Faça a carne de panela de pressão (receita do app, com 800 g de carne). Depois que esfriar, divida em 3 potes com tampa e escreva o dia: segunda (almoço), terça (jantar) e quinta (almoço).",
+      "Geladeira: os potes de segunda e terça. Congelador: o de quinta. Carne cozida dura de 3 a 4 dias na geladeira e de 2 a 6 meses no congelador. Na quarta à noite, passe o pote de quinta para a geladeira.",
+      "Cozinhe a quinoa como na salada de quinoa (lave bem e cozinhe até os grãos abrirem), o suficiente para 1,5 xícara cozida. Espere esfriar e guarde na geladeira para o bolinho de quarta.",
+      "Descasque 1 banana madura, corte em rodelas e leve ao congelador: ela vai na mousse de abacate de terça.",
+      "Lave e seque bem as folhas verdes do bowl de quarta e guarde em pote fechado com papel-toalha.",
+      "Quando o bolo esfriar, corte as fatias: as de segunda e quarta vão para a geladeira; a de sexta, para o congelador.",
+      "Lembrete para o fim da semana: na sexta, ao fazer a salada de quinoa do almoço, separe 3 colheres (sopa) da quinoa cozida para o quibe de sábado."
+    ],
+    "fontes": [
+      {
+        "nome": "FoodSafety.gov, tabela de conservação na geladeira e no congelador (governo dos EUA)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      }
+    ],
+    "dias": [
+      {
+        "dia": "segunda",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "omelete-rapido"
+          },
+          {
+            "momento": "almoço",
+            "receita": "carne-de-panela-de-pressao",
+            "nota": "O pote de segunda, feito no domingo."
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-de-limao-fit",
+            "nota": "Uma fatia do bolo do domingo de preparo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "caldo-de-grao-de-bico-com-ovos"
+          }
+        ]
+      },
+      {
+        "dia": "terça",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "cuscuz-com-ovo-facil"
+          },
+          {
+            "momento": "almoço",
+            "receita": "salada-de-atum-com-feijao-fradinho"
+          },
+          {
+            "momento": "lanche",
+            "receita": "mousse-rapida-de-abacate",
+            "nota": "Use a banana que foi para o congelador no domingo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "carne-de-panela-de-pressao",
+            "nota": "O pote de terça, feito no domingo."
+          }
+        ]
+      },
+      {
+        "dia": "quarta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "tosta-verde-de-abacate",
+            "nota": "Use a outra metade do abacate da mousse de terça."
+          },
+          {
+            "momento": "almoço",
+            "receita": "bowl-crocante-de-grao-de-bico"
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-de-limao-fit",
+            "nota": "Uma fatia do bolo do domingo de preparo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "bolinho-de-quinoa",
+            "nota": "Com a quinoa cozida no domingo."
+          }
+        ]
+      },
+      {
+        "dia": "quinta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "panqueca-fit-de-banana-e-ovo"
+          },
+          {
+            "momento": "almoço",
+            "receita": "carne-de-panela-de-pressao",
+            "nota": "O pote do congelador: passe para a geladeira na quarta à noite."
+          },
+          {
+            "momento": "lanche",
+            "receita": "iogurte-com-frutas-crocancia"
+          },
+          {
+            "momento": "jantar",
+            "receita": "espaguete-de-abobrinha"
+          }
+        ]
+      },
+      {
+        "dia": "sexta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-fit-de-frigideira"
+          },
+          {
+            "momento": "almoço",
+            "receita": "salada-de-quinoa",
+            "nota": "Separe 3 colheres (sopa) da quinoa cozida para o quibe de sábado."
+          },
+          {
+            "momento": "lanche",
+            "receita": "bolo-de-limao-fit",
+            "nota": "A fatia do congelador: passe para a geladeira na quinta à noite."
+          },
+          {
+            "momento": "jantar",
+            "receita": "peixe-na-airfryer-com-limao"
+          }
+        ]
+      },
+      {
+        "dia": "sábado",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "crepioca-fit"
+          },
+          {
+            "momento": "almoço",
+            "receita": "quibe-assado-vegetariano"
+          },
+          {
+            "momento": "lanche",
+            "receita": "snack-de-grao-de-bico",
+            "nota": "A receita pede para comer no mesmo dia."
+          },
+          {
+            "momento": "jantar",
+            "receita": "quibe-assado-vegetariano",
+            "nota": "O que sobrou do quibe do almoço."
+          }
+        ]
+      },
+      {
+        "dia": "domingo",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "massa-de-chia-com-queijo-e-tomate"
+          },
+          {
+            "momento": "almoço",
+            "receita": "cozido-de-lentilha"
+          },
+          {
+            "momento": "lanche",
+            "receita": "docinho-funcional-de-damasco"
+          },
+          {
+            "momento": "jantar",
+            "receita": "misto-quente-fit"
+          }
+        ]
+      }
+    ],
+    "compras": [
+      {
+        "secao": "Carnes, peixes e ovos",
+        "itens": [
+          "Carne bovina magra em cubos (acém, patinho ou coxão duro): 800 g (carne de panela)",
+          "Filé de peixe branco: 1, de 150 a 180 g (peixe de sexta; compre fresco perto do dia ou congelado)",
+          "Atum em água: 1 lata de 120 g (salada de terça)",
+          "Peito de peru: 1 fatia (misto quente)",
+          "Ovos: 15 (10 receitas)"
+        ]
+      },
+      {
+        "secao": "Hortifrúti",
+        "itens": [
+          "Cebolas: cerca de 5, mais ¼ de cebola roxa para a salada de atum e ¼ para a salada de quinoa (8 receitas)",
+          "Alho: cerca de 11 dentes (5 receitas)",
+          "Tomates: cerca de 3, mais 8 tomates-cereja (6 receitas)",
+          "Cenouras: 2 (3 receitas)",
+          "Abobrinhas italianas médias: 2 (espaguete)",
+          "Brócolis: ½ xícara picado (caldo)",
+          "Pepinos: ½ comum e ½ japonês (2 receitas)",
+          "Folhas verdes: 2 xícaras (bowl)",
+          "Alho-poró: ½ xícara picado (bolinho)",
+          "Cogumelo shimeji: 100 g (crepioca)",
+          "Abacate: 1 (mousse e tosta)",
+          "Bananas maduras: 3 (mousse, panqueca e iogurte)",
+          "Morangos ou fruta da estação: ½ xícara (iogurte)",
+          "Limões: cerca de 5 (7 receitas; 2 para o bolo)",
+          "Salsinha, cebolinha, cheiro-verde, hortelã e manjericão"
+        ]
+      },
+      {
+        "secao": "Laticínios",
+        "itens": [
+          "Iogurte natural sem açúcar: 170 g (iogurte com frutas)",
+          "Leite ou bebida vegetal: 2 colheres de sopa (mousse)",
+          "Creme de ricota ou cottage: 1,5 xícara para o quibe, mais 1 colher de sopa de creme de ricota para o misto quente",
+          "Queijo parmesão ralado: 40 g (bolinho)",
+          "Queijo branco ou muçarela: 40 g (massa de chia)",
+          "Queijo muçarela magro ou prato light: 1 fatia (misto quente)",
+          "Manteiga: para o cuscuz, o espaguete e a crepioca"
+        ]
+      },
+      {
+        "secao": "Mercearia",
+        "itens": [
+          "Grão-de-bico cozido (lata ou pote): 3,5 xícaras + 120 g (caldo, bowl, quibe e snack)",
+          "Feijão-fradinho cozido: 1 xícara (salada de atum)",
+          "Quinoa em grãos: 1 xícara para a salada de sexta, mais o suficiente para 1,5 xícara cozida (bolinho)",
+          "Lentilha seca: 1,5 xícara (cozido)",
+          "Trigo para quibe: 1 xícara (quibe)",
+          "Farinha de milho flocada (flocão): 1 xícara (cuscuz)",
+          "Farinha de aveia: 1,5 xícara + 2 colheres de sopa (bolo e pão de frigideira)",
+          "Goma de tapioca: 4 colheres de sopa (crepioca e misto quente)",
+          "Pão integral: 1 fatia grande (tosta)",
+          "Aveia em flocos: 2 colheres de sopa (iogurte)",
+          "Chia: 2 colheres de sopa (massa de chia)",
+          "Tomate pelado: 1 lata (espaguete)",
+          "Extrato ou molho de tomate: ½ xícara (carne de panela)",
+          "Damascos secos macios: 1 xícara (docinho)",
+          "Coco ralado sem açúcar: ½ xícara + 1 colher de chá (docinho e mousse)",
+          "Nozes ou amêndoas: ¼ xícara; castanhas: 1 colher de sopa (docinho e iogurte)",
+          "Tahine: 1 colher de sopa (bowl)",
+          "Sementes de abóbora: 1 colher de sopa + 1 colher de chá (bowl e tosta)",
+          "Cacau em pó: 1 colher de sopa (mousse)",
+          "Xilitol: ½ xícara (bolo)",
+          "Fermento em pó: 1 colher de sopa + 1 colher de chá (bolo e pão)",
+          "Azeite de oliva e óleo de coco",
+          "Molho shoyu light: 1 colher de sopa (crepioca)",
+          "Caldo de legumes (ou água): 4 xícaras (cozido de lentilha)"
+        ]
+      },
+      {
+        "secao": "Temperos",
+        "itens": [
+          "Sal, pimenta-do-reino, páprica (comum e defumada), alho em pó, cúrcuma, orégano, canela e 1 folha de louro"
+        ]
+      }
+    ]
   }
 ]
