@@ -270,3 +270,50 @@ main { max-width: 1180px; margin: 0 auto; padding: 0 20px 64px; }
   .receita-resumo { grid-column: 1 / -1; }
   .receita-lado { position: sticky; top: 90px; }
 }
+
+/* Cardápio Semanal: link no topo, apresentação (trancada) e as semanas. */
+.topo-acoes { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.link-cardapio {
+  display: inline-block; padding: 8px 16px; border-radius: var(--pilula);
+  background: var(--manga-claro); font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.link-cardapio:hover, .link-cardapio[aria-current] { background: var(--manga); }
+.so-largo { display: none; }
+.cardapio { padding-top: 20px; }
+.cardapio-topo h1 { font: 800 clamp(38px, 7vw, 62px)/1.02 var(--titulo); letter-spacing: -0.04em; }
+.cardapio-trancado { margin-top: 20px; }
+.cardapio-trancado p + p { margin-top: 10px; }
+.cardapio-exemplo { margin-top: 20px; border: 1.5px solid var(--linha); border-radius: var(--raio-bloco); padding: 24px; }
+.cardapio-exemplo h2 { font: 800 22px/1.2 var(--titulo); letter-spacing: -0.03em; margin-bottom: 12px; }
+.refeicoes { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.refeicoes li { display: grid; grid-template-columns: 72px 1fr; column-gap: 12px; align-items: baseline; }
+.refeicao-momento { font-size: 14px; font-weight: 700; color: var(--apoio); }
+.refeicao-nome { font-weight: 700; }
+a.refeicao-nome { color: var(--tinta); text-underline-offset: 3px; text-decoration-color: var(--tomate); }
+a.refeicao-nome:hover { color: var(--tomate); }
+.refeicao-nota { grid-column: 2; font-size: 14px; font-style: italic; color: var(--apoio); }
+.abas-semanas { flex-wrap: wrap; margin: 20px 0; }
+.abas-semanas .aba { text-decoration: none; color: var(--tinta); font-size: 16px; padding: 7px 18px; }
+.abas-semanas .aba[aria-current] { background: var(--tomate); border-color: var(--tomate); color: var(--branco); }
+.semana-cabecalho h2 { font: 800 clamp(26px, 4.5vw, 36px)/1.1 var(--titulo); letter-spacing: -0.03em; }
+.semana-cabecalho p { margin-top: 6px; color: var(--apoio); max-width: 60ch; }
+.cardapio-bloco { margin-top: 16px; }
+.cardapio-bloco summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.cardapio-bloco summary::-webkit-details-marker { display: none; }
+.cardapio-bloco summary::after { content: '+'; font: 800 28px/1 var(--titulo); color: var(--tomate); }
+.cardapio-bloco[open] summary::after { content: '–'; }
+.cardapio-bloco summary h2 { margin: 0; }
+.cardapio-bloco[open] summary { margin-bottom: 14px; }
+.cardapio-bloco .passos { margin: 0; padding-left: 22px; display: grid; gap: 10px; }
+.cardapio-bloco .nota-secao a { color: var(--couve); font-weight: 700; }
+.compras { display: grid; gap: 18px; }
+.compras-secao h3 { font: 800 18px/1.2 var(--titulo); margin-bottom: 6px; }
+.cardapio-dias { display: grid; gap: 14px; margin-top: 24px; }
+.cardapio-dia { border: 1.5px solid var(--linha); border-radius: var(--raio-bloco); padding: 20px 24px; }
+.cardapio-dia h3 { font: 800 22px/1.2 var(--titulo); letter-spacing: -0.02em; margin-bottom: 12px; color: var(--couve); }
+@media (min-width: 560px) { .so-largo { display: inline; } }
+@media (min-width: 768px) {
+  .cardapio-dias { grid-template-columns: repeat(2, 1fr); }
+  .compras { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1100px) { .cardapio-dias { grid-template-columns: repeat(3, 1fr); } }

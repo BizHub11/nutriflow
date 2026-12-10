@@ -76,4 +76,6 @@ _Última atualização: 10/12/2026 (venda ligada em fitculinary.com.br)._
 
 **Cardápio Semanal (desenho em 10/12/2026):** `docs/specs/2026-12-10-cardapio-semanal-design.md`, esperando aprovação do dono. Decisões do dono: semanas prontas montadas com cuidado (troca de refeição vira atualização depois); rotina mista (preparo no domingo + coisas rápidas no dia a dia); vendido como order bump e também separado por botão dentro do app; vale 1 ano a partir da própria compra, mas só funciona com o app ativo; prazos de geladeira no roteiro podem vir de orientação geral com fonte citada.
 
+**Cardápio Semanal — construção (ramo `cardapio-semanal`, plano `docs/plans/2026-12-10-cardapio-semanal.md`):** semanas em `dados/cardapios.json` (fora do site; conferidas por `validar`), entregues por `/api/cardapio` só com app **e** cardápio ativos; dia de exemplo público em `site/dados/cardapio-exemplo.json` (gerado por `gerar_vitrine`); tela `#cardapio` com link no topo; `CONFIG.checkoutCardapio` vazio esconde o botão de compra do cardápio. Produção só no lançamento do cardápio (Tarefa 8 do plano).
+
 **Pendências do dono:** CNPJ (troca depois do lançamento); conferir a marca no INPI; verificação de identidade na Kiwify para os saques.

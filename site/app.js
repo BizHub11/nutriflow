@@ -1,11 +1,12 @@
-import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada } from './js/receitas.js?v=7';
-import { CONFIG } from './config.js?v=9';
+import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana } from './js/receitas.js?v=8';
+import { CONFIG } from './config.js?v=10';
 
 const TITULO_PADRAO = document.title;
 const estado = { categoria: 'salgadas', tempo: 'todos', momento: 'todos', busca: '' };
 let receitas = [];
 let eu = null; // resposta de /api/eu (ou null se a API não respondeu)
 const linkCompra = /^https?:\/\//.test(CONFIG.checkoutApp) ? CONFIG.checkoutApp : '';
+const linkCardapio = /^https?:\/\//.test(CONFIG.checkoutCardapio || '') ? CONFIG.checkoutCardapio : '';
 let rolagemDaLista = 0;
 
 const $ = (seletor) => document.querySelector(seletor);
@@ -52,7 +53,7 @@ function renderizarTrancada(r) {
     ? `<a class="botao botao-link-azul" href="${esc(linkCompra)}" target="_blank" rel="noopener noreferrer">Liberar acesso</a>`
     : '';
   $('#tela-receita').innerHTML = `
-    <a class="voltar" href="#">← Voltar às receitas</a>
+    <a class="voltar" href="#">${textoVoltar()}</a>
     <div class="receita-topo">
       ${imagem(r, 'receita-foto', 'eager')}
       <div class="receita-cabecalho">
@@ -86,7 +87,7 @@ function renderizarReceita(r) {
     return html ? `<div class="${classe}">${html}</div>` : '';
   };
   $('#tela-receita').innerHTML = `
-    <a class="voltar" href="#">← Voltar às receitas</a>
+    <a class="voltar" href="#">${textoVoltar()}</a>
     <div class="receita-topo">
       ${imagem(r, 'receita-foto', 'eager')}
       <div class="receita-cabecalho">
@@ -104,28 +105,41 @@ function renderizarReceita(r) {
     </div>`;
 }
 
-// true quando a receita aberta veio da lista: aí "Voltar" usa o histórico e o botão voltar do celular sai do app.
-let veioDaLista = false;
+// De onde a receita aberta veio ('lista', 'cardapio' ou null): aí "Voltar" usa o histórico
+// e o botão voltar do celular faz o mesmo caminho.
+let veioDe = null;
 let idAberto = null;
+let rolagemDoCardapio = 0;
+const textoVoltar = () => (veioDe === 'cardapio' ? '← Voltar ao cardápio' : '← Voltar às receitas');
 
 function mostrar(rota) {
   const receita = rota.tela === 'receita' ? receitas.find((r) => r.id === rota.id) : null;
   const naReceita = Boolean(receita);
   const naEntrada = rota.tela === 'entrar';
+  const noCardapio = rota.tela === 'cardapio';
   const listaVisivel = !$('#tela-lista').hidden;
-  if ((naReceita || naEntrada) && listaVisivel) rolagemDaLista = window.scrollY;
+  const cardapioVisivel = !$('#tela-cardapio').hidden;
+  const receitaVisivel = !$('#tela-receita').hidden;
+  if ((naReceita || naEntrada || noCardapio) && listaVisivel) rolagemDaLista = window.scrollY;
+  if (naReceita && cardapioVisivel) rolagemDoCardapio = window.scrollY;
   $('#aviso').hidden = !(rota.tela === 'receita' && !receita);
   $('#aviso').textContent = 'Receita não encontrada. Veja as outras receitas abaixo.';
-  $('#tela-lista').hidden = naReceita || naEntrada;
+  $('#tela-lista').hidden = naReceita || naEntrada || noCardapio;
   $('#tela-receita').hidden = !naReceita;
   $('#tela-entrar').hidden = !naEntrada;
+  $('#tela-cardapio').hidden = !noCardapio;
+  $('#link-cardapio').toggleAttribute('aria-current', noCardapio);
   if (naReceita) {
-    veioDaLista = listaVisivel;
+    veioDe = listaVisivel ? 'lista' : cardapioVisivel ? 'cardapio' : null;
     idAberto = receita.id;
     renderizarReceita(receita);
     document.title = `${receita.titulo} — FitCulinary`;
     window.scrollTo(0, 0);
     $('#tela-receita h1').focus({ preventScroll: true });
+  } else if (noCardapio) {
+    document.title = 'Cardápio Semanal — FitCulinary';
+    mostrarCardapio(rota, receitaVisivel && veioDe === 'cardapio' ? rolagemDoCardapio : 0);
+    idAberto = null;
   } else if (naEntrada) {
     document.title = 'Entrar — FitCulinary';
     window.scrollTo(0, 0);
@@ -189,7 +203,7 @@ function ligarEventos() {
   $('#tela-receita').addEventListener('click', (e) => {
     if (!e.target.closest('.voltar')) return;
     e.preventDefault();
-    if (veioDaLista) history.back();
+    if (veioDe) history.back();
     else location.hash = '';
   });
   // Foto que não carrega: troca pela foto padrão da categoria.
@@ -279,6 +293,105 @@ async function confirmarCodigo(e) {
   location.hash = '';
 }
 
+// ---- Cardápio Semanal ----
+const NOMES_DIAS = { segunda: 'Segunda', 'terça': 'Terça', quarta: 'Quarta', quinta: 'Quinta', sexta: 'Sexta', 'sábado': 'Sábado', domingo: 'Domingo' };
+const NOMES_REFEICOES = { 'café': 'Café', 'almoço': 'Almoço', lanche: 'Lanche', jantar: 'Jantar' };
+let cardapios = null; // semanas (só chegam para quem tem acesso)
+let exemplo; // dia de exemplo público (undefined = ainda não buscado)
+
+const tituloDaReceita = (id) => receitas.find((r) => r.id === id)?.titulo || id;
+
+function botaoExterno(link, texto, classe = 'botao') {
+  return link ? `<a class="${classe}" href="${esc(link)}" target="_blank" rel="noopener noreferrer">${esc(texto)}</a>` : '';
+}
+
+function htmlExemplo() {
+  if (!exemplo) return '';
+  const itens = exemplo.refeicoes.map((r) =>
+    `<li><span class="refeicao-momento">${esc(NOMES_REFEICOES[r.momento] || r.momento)}</span><span class="refeicao-nome">${esc(r.titulo || r.receita)}</span></li>`).join('');
+  return `<div class="cardapio-exemplo"><h2>Um dia do cardápio: ${esc(NOMES_DIAS[exemplo.dia] || exemplo.dia)}</h2><ul class="refeicoes">${itens}</ul></div>`;
+}
+
+function htmlApresentacao(situacao) {
+  const explicacao = `<p>Semanas prontas, com café, almoço, lanche e jantar escolhidos para combinar. Um roteiro para adiantar a semana no domingo e a lista de compras separada por seção do mercado. Comida de verdade, sem precisar pensar no que fazer.</p>`;
+  let titulo = 'O que cozinhar em cada dia, já resolvido';
+  let texto = explicacao;
+  let acoes = '';
+  if (situacao === 'renovar-app') {
+    titulo = 'Seu cardápio está ativo, mas o app venceu';
+    texto = '<p>Renove o app para usar o Cardápio Semanal: as refeições abrem as receitas completas do app.</p>';
+    acoes = botaoExterno(linkCompra, 'Renovar o app');
+  } else if (situacao === 'sem-app') {
+    texto = `${explicacao}<p>O Cardápio Semanal funciona junto com o app. Libere o app primeiro.</p>`;
+    acoes = botaoExterno(linkCompra, 'Liberar o app');
+  } else {
+    acoes = botaoExterno(linkCardapio, 'Liberar o Cardápio Semanal');
+    if (situacao === 'entrar') acoes += '<a class="botao botao-contorno" href="#entrar">Já comprei, entrar</a>';
+  }
+  return `<div class="trancada cardapio-trancado">
+      <h2>${situacao === 'renovar-app' ? '' : '<span aria-hidden="true">🔒</span> '}${esc(titulo)}</h2>
+      ${texto}
+      ${acoes ? `<div class="trancada-acoes">${acoes}</div>` : ''}
+    </div>
+    ${situacao === 'renovar-app' ? '' : htmlExemplo()}`;
+}
+
+function htmlSemana(semana) {
+  const abas = cardapios.map((s, i) =>
+    `<a class="aba" href="#cardapio/${encodeURIComponent(s.id)}"${s === semana ? ' aria-current="page"' : ''}>Semana ${i + 1}</a>`).join('');
+  const passos = semana.preparo.map((p) => `<li>${esc(p)}</li>`).join('');
+  const fontes = (semana.fontes || []).filter((f) => /^https:\/\//.test(f.url))
+    .map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${esc(f.nome)} ↗</a>`).join(', ');
+  const dias = semana.dias.map((d) => {
+    const refeicoes = d.refeicoes.map((r) => `<li>
+        <span class="refeicao-momento">${esc(NOMES_REFEICOES[r.momento] || r.momento)}</span>
+        <a class="refeicao-nome" href="#receita/${encodeURIComponent(r.receita)}">${esc(tituloDaReceita(r.receita))}</a>
+        ${r.nota ? `<span class="refeicao-nota">${esc(r.nota)}</span>` : ''}
+      </li>`).join('');
+    return `<section class="cardapio-dia"><h3>${esc(NOMES_DIAS[d.dia] || d.dia)}</h3><ul class="refeicoes">${refeicoes}</ul></section>`;
+  }).join('');
+  const compras = semana.compras.map((c) =>
+    `<div class="compras-secao"><h3>${esc(c.secao)}</h3><ul>${c.itens.map((i) => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('');
+  return `<nav class="abas abas-semanas" aria-label="Semanas do cardápio">${abas}</nav>
+    <div class="semana-cabecalho"><h2>${esc(semana.titulo)}</h2><p>${esc(semana.resumo)}</p></div>
+    <details class="secao cardapio-bloco secao-em-resumo">
+      <summary><h2>Domingo de preparo</h2></summary>
+      <ol class="passos">${passos}</ol>
+      <p class="nota-secao">Roteiro organizado pelo FitCulinary a partir das receitas desta semana.${fontes ? ` Prazos de conservação: ${fontes}.` : ''}</p>
+    </details>
+    <details class="secao cardapio-bloco">
+      <summary><h2>Lista de compras</h2></summary>
+      <div class="compras">${compras}</div>
+    </details>
+    <div class="cardapio-dias">${dias}</div>`;
+}
+
+async function carregarPublico(url) {
+  try { return await lerJson(url); } catch { return null; }
+}
+
+async function mostrarCardapio(rota, rolagem) {
+  const tela = $('#tela-cardapio');
+  const situacao = decidirCardapio(eu);
+  const cabeca = `<a class="voltar" href="#">← Voltar às receitas</a>
+    <div class="cardapio-topo"><h1 tabindex="-1">Cardápio Semanal</h1></div>`;
+  if (situacao !== 'aberto') {
+    if (exemplo === undefined) exemplo = await carregarPublico('dados/cardapio-exemplo.json');
+    tela.innerHTML = cabeca + htmlApresentacao(situacao);
+  } else {
+    if (cardapios === null) {
+      try { cardapios = await lerJson('/api/cardapio'); } catch { cardapios = null; }
+    }
+    const semana = escolherSemana(cardapios, rota.semana);
+    if (cardapios === null) tela.innerHTML = `${cabeca}<p class="aviso">Não foi possível carregar o cardápio. Recarregue a página.</p>`;
+    else if (!semana) tela.innerHTML = `${cabeca}<p class="aviso">As semanas chegam em breve.</p>`;
+    else tela.innerHTML = cabeca + htmlSemana(semana);
+  }
+  if ($('#tela-cardapio').hidden) return; // a pessoa saiu enquanto carregava
+  window.scrollTo(0, rolagem);
+  if (!rolagem) tela.querySelector('h1').focus({ preventScroll: true });
+}
+
 // ---- Topo: "Entrar" ou menu da conta; faixa de renovação ----
 function desenharConta(tela) {
   const nav = $('#conta');
@@ -334,6 +447,7 @@ function ligarEntrada() {
   $('#conta').addEventListener('click', async (e) => {
     if (!e.target.closest('#sair')) return;
     try { await chamar('/api/sair'); } catch { /* o cookie vence sozinho */ }
+    cardapios = null;
     await carregar().catch(() => {});
     location.hash = '';
     mostrar(lerRota(location.hash));

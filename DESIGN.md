@@ -45,3 +45,10 @@ Branco sobre tomate tem contraste ≥ 5:1 (ok para texto). Não usar texto branc
 
 ## Ao mudar o visual
 Atualize este arquivo e o `CLAUDE.md`. Ao trocar CSS/JS, suba o `?v=N` em `site/index.html` (e no import de `app.js`) para o navegador não usar versão antiga.
+
+## Cardápio Semanal (10/12/2026)
+- Link "Cardápio Semanal" no topo, em pílula manga-claro (manga cheio quando aberto ou ao passar o mouse); no celular estreito vira só "Cardápio".
+- Tela própria (`#cardapio`): título grande como o da receita; abas das semanas no estilo das abas Salgadas/Doces (tomate na ativa).
+- "Domingo de preparo" (bloco manga-claro) e "Lista de compras" (bloco com borda) abrem e fecham, com "+"/"–" em tomate.
+- Cada dia é um bloco com borda e o nome do dia em verde-couve; refeições em duas colunas (momento em tom de apoio, nome da receita sublinhado em tomate, nota em itálico). 1 coluna no celular, 2 no tablet, 3 no computador.
+- Quem não tem acesso vê o bloco creme da tela trancada (mesmo da receita trancada) e o dia de exemplo num bloco com borda.
