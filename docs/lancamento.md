@@ -43,6 +43,10 @@ os com **(Claude)** o Claude faz no Terminal, sempre com o OK do dono antes de p
   - as 6 receitas de amostra abrem sem entrar;
   - a página de privacidade mostra o responsável certo.
 
+- [ ] **(dono)** Limpar o cache do domínio: painel da Cloudflare → fitculinary.com.br → Caching →
+      Configuration → **Purge Everything**. Sem isso, o endereço oficial continua entregando por até 7 dias
+      a cópia antiga de `/dados/receitas.json` (todas as receitas). Conferir depois:
+      `https://fitculinary.com.br/dados/receitas.json` não pode mais mostrar receitas.
 - [ ] **(Claude)** Apagar as publicações antigas do site. Cada publicação do Cloudflare Pages continua
       no ar para sempre num endereço próprio (`https://<código>.nutriflow-c0x.pages.dev`), e as antigas
       abrem as receitas completas sem login. Manter só a publicação atual da produção e a da prévia:
