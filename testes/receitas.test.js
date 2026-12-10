@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana, botoesCardapio } from '../site/js/receitas.js';
+import { normalizar, filtrar, lerRota, escaparHtml, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana, botoesCardapio, acessoMudou } from '../site/js/receitas.js';
 
 const r = (titulo, extra = {}) => ({
   id: titulo, titulo, categoria: 'salgadas', momento: 'lanche', tempoTotal: 15,
@@ -189,4 +189,21 @@ test('botoesCardapio: só quem tem o app ativo vê a compra do cardápio', () =>
   assert.deepEqual(botoesCardapio('renovar-app'), ['renovar']);
   assert.deepEqual(botoesCardapio('comprar'), ['cardapio']);
   assert.deepEqual(botoesCardapio('aberto'), []);
+});
+
+test('acessoMudou: só quando entrar, sair ou um acesso muda de situação ou de prazo', () => {
+  const base = { vendaLigada: true, conectado: true, email: 'a@b.com',
+    acessos: { app: { ativo: true, vence_em: '2027-12-10', diasRestantes: 365 } } };
+  const igual = JSON.parse(JSON.stringify(base));
+  igual.acessos.app.diasRestantes = 364; // o dia virou: não precisa redesenhar
+  assert.equal(acessoMudou(base, igual), false);
+  const comCardapio = { ...base, acessos: { ...base.acessos, cardapio: { ativo: true, vence_em: '2027-12-10' } } };
+  assert.equal(acessoMudou(base, comCardapio), true);
+  const vencido = { ...base, acessos: { app: { ativo: false, vence_em: '2027-12-10' } } };
+  assert.equal(acessoMudou(base, vencido), true);
+  const renovado = { ...base, acessos: { app: { ativo: true, vence_em: '2028-12-10' } } };
+  assert.equal(acessoMudou(base, renovado), true);
+  assert.equal(acessoMudou(base, { ...base, conectado: false, email: null, acessos: {} }), true);
+  assert.equal(acessoMudou(null, base), true);
+  assert.equal(acessoMudou(base, null), false); // falha de rede: mantém a tela como está
 });

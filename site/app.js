@@ -1,4 +1,4 @@
-import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana, botoesCardapio } from './js/receitas.js?v=9';
+import { filtrar, lerRota, escaparHtml as esc, montarSecoes, decidirTela, receitaTrancada, decidirCardapio, escolherSemana, botoesCardapio, acessoMudou } from './js/receitas.js?v=10';
 import { CONFIG } from './config.js?v=11';
 
 const TITULO_PADRAO = document.title;
@@ -451,6 +451,18 @@ function ligarEntrada() {
     cardapios = null;
     await carregar().catch(() => {});
     location.hash = '';
+    mostrar(lerRota(location.hash));
+  });
+  // Quem volta para a aba (por exemplo, depois de pagar na Kiwify) vê o acesso novo sem recarregar.
+  let ultimaConferencia = 0;
+  document.addEventListener('visibilitychange', async () => {
+    if (document.visibilityState !== 'visible' || Date.now() - ultimaConferencia < 5000) return;
+    ultimaConferencia = Date.now();
+    let novo = null;
+    try { novo = await lerJson('/api/eu'); } catch { return; }
+    if (!acessoMudou(eu, novo)) return;
+    cardapios = null;
+    await carregar().catch(() => {});
     mostrar(lerRota(location.hash));
   });
   document.addEventListener('click', (e) => {

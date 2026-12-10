@@ -128,3 +128,15 @@ export function escolherSemana(cardapios, id) {
   if (!Array.isArray(cardapios) || !cardapios.length) return null;
   return cardapios.find((s) => s.id === id) ?? cardapios[0];
 }
+
+// Compara duas respostas de /api/eu: diz se a tela precisa ser refeita (entrou, saiu, ou algum
+// acesso mudou de situação ou de prazo). Resposta nova nula (falha de rede) não muda nada.
+export function acessoMudou(antes, depois) {
+  if (!depois) return false;
+  if (!antes) return true;
+  const resumo = (eu) => JSON.stringify([
+    eu.vendaLigada, eu.conectado, eu.email ?? null,
+    Object.keys(eu.acessos ?? {}).sort().map((p) => [p, Boolean(eu.acessos[p]?.ativo), eu.acessos[p]?.vence_em ?? null]),
+  ]);
+  return resumo(antes) !== resumo(depois);
+}
