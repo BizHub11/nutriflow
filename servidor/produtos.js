@@ -6,4 +6,5 @@
 // Produto que não estiver aqui é registrado como "desconhecido" e não libera nada.
 export const PRODUTOS_KIWIFY = {
   'ca9750b0-f419-11f1-8713-53773e5e5868': 'app', // FitCulinary: 1 ano de acesso (conferido no aviso real de 10/12/2026)
+  '8ec37440-f4e8-11f1-b46e-69bbf133d15a': 'cardapio', // Cardápio Semanal (id do painel da Kiwify, 10/12/2026; conferir no 1º aviso real)
 };

@@ -84,3 +84,19 @@ test('produto real da Kiwify (FitCulinary: 1 ano de acesso) libera o app', async
   assert.deepEqual(aviso.itens, ['app']);
   assert.deepEqual(aviso.desconhecidos, []);
 });
+
+test('produto real Cardápio Semanal libera o cardápio, sozinho ou como order bump do app', async () => {
+  const { PRODUTOS_KIWIFY } = await import('../servidor/produtos.js');
+  const CARDAPIO = '8ec37440-f4e8-11f1-b46e-69bbf133d15a';
+  const APP = 'ca9750b0-f419-11f1-8713-53773e5e5868';
+  const separado = lerAviso({
+    order_id: 'p1', order_status: 'paid', Product: { product_id: CARDAPIO }, Customer: { email: 'a@b.com' },
+  }, PRODUTOS_KIWIFY);
+  assert.deepEqual(separado.itens, ['cardapio']);
+  const comBump = lerAviso({
+    order_id: 'p2', order_status: 'paid', Product: { product_id: APP },
+    order_bumps: [{ product_id: CARDAPIO }], Customer: { email: 'a@b.com' },
+  }, PRODUTOS_KIWIFY);
+  assert.deepEqual(comBump.itens, ['app', 'cardapio']);
+  assert.deepEqual(comBump.desconhecidos, []);
+});
