@@ -23,8 +23,8 @@ os com **(Claude)** o Claude faz no Terminal, sempre com o OK do dono antes de p
       `https://fitculinary.com.br/api/kiwify`.
       **Editar, não criar outro**: o token continua o mesmo, e ele já está gravado na produção.
       Se for criado um webhook novo, o token muda e precisa ir para o `.env` de novo.
-- [ ] **(dono)** No produto "FitCulinary: 1 ano de acesso", trocar o endereço da área de membros externa
-      para `https://fitculinary.com.br/#entrar`.
+- (Conferido em 10/12/2026: o produto na Kiwify não tem campo de endereço da área de membros; não há link da prévia para trocar.
+  Opcional: se a aba Configurações tiver "Página de obrigado", usar `https://fitculinary.com.br/#entrar`.)
 
 ## 3. No site, no dia
 
