@@ -207,6 +207,26 @@
     "amostra": false
   },
   {
+    "id": "beijinho-de-coco-e-chocolate-fit",
+    "titulo": "Beijinho de Coco e Chocolate Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Cálcio do leite em pó",
+      "Fibras do coco",
+      "Antioxidantes do chocolate 70%"
+    ],
+    "resumo": [
+      "Cozinhe leite em pó, adoçante, água e coco até o ponto.",
+      "Misture chocolate em metade da massa.",
+      "Gele, enrole e passe no leite em pó."
+    ],
+    "foto": "fotos/beijinho-de-coco-e-chocolate-fit.jpg",
+    "amostra": false
+  },
+  {
     "id": "beijinho-saudavel",
     "titulo": "Beijinho Saudável",
     "categoria": "doces",
@@ -324,6 +344,66 @@
       "Enrole as bolinhas e gele."
     ],
     "foto": "fotos/bolinhas-de-leite-em-po-saudavel.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolinho-de-arroz-com-frango-e-aveia",
+    "titulo": "Bolinho de Arroz com Frango e Aveia",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras do arroz integral e da aveia",
+      "Proteína do frango",
+      "Cálcio do parmesão"
+    ],
+    "resumo": [
+      "Amasse a batata e misture com arroz integral e frango.",
+      "Junte aveia, ovo, cheiro-verde e parmesão.",
+      "Modele e asse a 200 °C."
+    ],
+    "foto": "fotos/bolinho-de-arroz-com-frango-e-aveia.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolinho-de-brocolis-assado",
+    "titulo": "Bolinho de Brócolis Assado",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 15,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras do brócolis",
+      "Vitamina C do brócolis",
+      "Proteína do ovo e do queijo"
+    ],
+    "resumo": [
+      "Cozinhe o brócolis por 2 minutos e pique bem.",
+      "Misture com alho, farinha de rosca, ovo e queijo.",
+      "Modele bolinhas e asse a 180 °C."
+    ],
+    "foto": "fotos/bolinho-de-brocolis-assado.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolinho-de-cenoura-com-curry-e-chia",
+    "titulo": "Bolinho de Cenoura com Curry e Chia",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 45,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Vitamina A da cenoura",
+      "Fibras da chia",
+      "Proteína do ovo"
+    ],
+    "resumo": [
+      "Misture cenoura ralada com ovo, temperos e chia.",
+      "Dê liga com farinha de arroz.",
+      "Modele com colheres e asse por 35 minutos."
+    ],
+    "foto": "fotos/bolinho-de-cenoura-com-curry-e-chia.jpg",
     "amostra": false
   },
   {
@@ -524,6 +604,45 @@
       "Gele e enrole."
     ],
     "foto": "fotos/brigadeiro-fit.jpg",
+    "amostra": false
+  },
+  {
+    "id": "brigadeiro-fit-de-batata-doce",
+    "titulo": "Brigadeiro Fit de Batata-Doce",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 60,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Energia da batata-doce",
+      "Antioxidantes do cacau"
+    ],
+    "resumo": [
+      "Cozinhe e amasse a batata-doce.",
+      "Cozinhe com cacau, café, açúcar mascavo e leite.",
+      "Esfrie, enrole e passe no granulado."
+    ],
+    "foto": "fotos/brigadeiro-fit-de-batata-doce.jpg",
+    "amostra": false
+  },
+  {
+    "id": "brigadeiro-fit-de-pasta-de-amendoim",
+    "titulo": "Brigadeiro Fit de Pasta de Amendoim",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína do whey e do amendoim",
+      "Gorduras boas do amendoim",
+      "Antioxidantes do cacau"
+    ],
+    "resumo": [
+      "Aqueça a pasta de amendoim com água.",
+      "Misture whey e cacau e dê o ponto com água.",
+      "Enrole e passe no amendoim."
+    ],
+    "foto": "fotos/brigadeiro-fit-de-pasta-de-amendoim.jpg",
     "amostra": false
   },
   {
@@ -900,6 +1019,26 @@
       "Junte cacau, xilitol e óleo de coco."
     ],
     "foto": "fotos/creme-de-avela-sem-acucar.jpg",
+    "amostra": false
+  },
+  {
+    "id": "creme-de-pacoca-fit",
+    "titulo": "Creme de Paçoca Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 20,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Energia da batata-doce",
+      "Proteína e gorduras boas do amendoim",
+      "Cálcio do iogurte"
+    ],
+    "resumo": [
+      "Bata batata-doce, amendoim e mel.",
+      "Cubra com iogurte e gele.",
+      "Finalize com amendoim torrado."
+    ],
+    "foto": "fotos/creme-de-pacoca-fit.jpg",
     "amostra": false
   },
   {
@@ -1284,6 +1423,25 @@
     "amostra": false
   },
   {
+    "id": "gelatina-com-iogurte-fit",
+    "titulo": "Gelatina com Iogurte Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 240,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do iogurte",
+      "Cálcio do iogurte"
+    ],
+    "resumo": [
+      "Dissolva a gelatina na água fervente.",
+      "Bata com iogurte gelado.",
+      "Gele por 4 horas."
+    ],
+    "foto": "fotos/gelatina-com-iogurte-fit.jpg",
+    "amostra": false
+  },
+  {
     "id": "gelatina-unicornio",
     "titulo": "Gelatina Unicórnio",
     "categoria": "doces",
@@ -1444,6 +1602,26 @@
     "amostra": false
   },
   {
+    "id": "macarrao-fitness",
+    "titulo": "Macarrão Fitness",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 35,
+    "tempoAtivo": 10,
+    "nutrientes": [
+      "Fibras do macarrão integral",
+      "Proteína do atum",
+      "Vitamina A da cenoura"
+    ],
+    "resumo": [
+      "Cozinhe o macarrão integral e deixe esfriar.",
+      "Misture com atum, alface, cenoura e milho.",
+      "Una tudo com requeijão e maionese light."
+    ],
+    "foto": "fotos/macarrao-fitness.jpg",
+    "amostra": false
+  },
+  {
     "id": "maria-mole-funcional",
     "titulo": "Maria-Mole Funcional",
     "categoria": "doces",
@@ -1513,6 +1691,26 @@
     "descricaoFoto": "",
     "adicionadaEm": null,
     "amostra": true
+  },
+  {
+    "id": "massa-de-pizza-fit",
+    "titulo": "Massa de Pizza Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Energia e fibras da batata-doce",
+      "Proteína da quinoa",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Faça um purê de batata-doce.",
+      "Misture com farinha de quinoa, ervas, sal e azeite.",
+      "Asse a massa e depois recheie."
+    ],
+    "foto": "fotos/massa-de-pizza-fit.jpg",
+    "amostra": false
   },
   {
     "id": "milk-shake-de-acai-com-banana",
@@ -1766,6 +1964,26 @@
     "amostra": false
   },
   {
+    "id": "muffin-de-frango-fit",
+    "titulo": "Muffin de Frango Fit",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 65,
+    "tempoAtivo": 25,
+    "nutrientes": [
+      "Proteína do frango e dos ovos",
+      "Fibras da farinha integral e da aveia",
+      "Vitamina A da cenoura"
+    ],
+    "resumo": [
+      "Misture ovos, óleo, água, cenoura e cebola.",
+      "Junte frango, aveia, farinha integral e fermento.",
+      "Asse em forminhas a 180 °C por 40 minutos."
+    ],
+    "foto": "fotos/muffin-de-frango-fit.jpg",
+    "amostra": false
+  },
+  {
     "id": "nhoque-pratico",
     "titulo": "Nhoque Prático",
     "categoria": "salgadas",
@@ -1783,6 +2001,26 @@
       "Cozinhe até flutuarem e cubra com molho."
     ],
     "foto": "fotos/nhoque-pratico.jpg",
+    "amostra": false
+  },
+  {
+    "id": "omelete-de-flocao-de-milho-na-airfryer",
+    "titulo": "Omelete de Flocão de Milho na Airfryer",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 15,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína dos ovos e do frango",
+      "Energia do milho",
+      "Cálcio da mussarela"
+    ],
+    "resumo": [
+      "Misture ovos, flocão e tapioca.",
+      "Cubra com frango desfiado e mussarela.",
+      "Asse na airfryer a 200 °C por 10 minutos."
+    ],
+    "foto": "fotos/omelete-de-flocao-de-milho-na-airfryer.jpg",
     "amostra": false
   },
   {
@@ -2114,6 +2352,24 @@
     "amostra": false
   },
   {
+    "id": "pao-de-aveia-fit-na-sanduicheira",
+    "titulo": "Pão de Aveia Fit na Sanduicheira",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 10,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Fibras da aveia e da chia"
+    ],
+    "resumo": [
+      "Misture ovos, aveia, chia, sal e fermento.",
+      "Asse na sanduicheira untada até dourar."
+    ],
+    "foto": "fotos/pao-de-aveia-fit-na-sanduicheira.jpg",
+    "amostra": false
+  },
+  {
     "id": "pao-de-aveia-na-airfryer",
     "titulo": "Pão de Aveia na Airfryer",
     "categoria": "salgadas",
@@ -2151,6 +2407,44 @@
       "Cubra com o chocolate derretido."
     ],
     "foto": "fotos/pao-de-mel-saudavel-de-caneca.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pao-de-micro-ondas",
+    "titulo": "Pão de Micro-ondas",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 3,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína do ovo",
+      "Fibras do farelo de aveia"
+    ],
+    "resumo": [
+      "Misture ovo, farelo de aveia, iogurte e fermento.",
+      "Micro-ondas por 2 minutos e 20 segundos.",
+      "Recheie como quiser."
+    ],
+    "foto": "fotos/pao-de-micro-ondas.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pao-de-queijo-de-frigideira-fitness",
+    "titulo": "Pão de Queijo de Frigideira Fitness",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 15,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína do ovo e da clara",
+      "Cálcio do queijo"
+    ],
+    "resumo": [
+      "Bata tudo no liquidificador.",
+      "Cozinhe na frigideira em fogo baixo.",
+      "Vire e doure o outro lado."
+    ],
+    "foto": "fotos/pao-de-queijo-de-frigideira-fitness.jpg",
     "amostra": false
   },
   {
@@ -2211,6 +2505,45 @@
       "Vire e doure o outro lado."
     ],
     "foto": "fotos/pao-fit-de-frigideira.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pao-fit-low-carb",
+    "titulo": "Pão Fit Low Carb",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 5,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína do ovo",
+      "Cálcio do parmesão e do requeijão"
+    ],
+    "resumo": [
+      "Bata ovo, requeijão, parmesão e fermento.",
+      "Micro-ondas por 3 minutos.",
+      "Recheie e doure no grill."
+    ],
+    "foto": "fotos/pao-fit-low-carb.jpg",
+    "amostra": false
+  },
+  {
+    "id": "pasta-de-grao-de-bico",
+    "titulo": "Pasta de Grão-de-Bico (Homus)",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 50,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína vegetal do grão-de-bico",
+      "Fibras do grão-de-bico",
+      "Vitamina C do limão"
+    ],
+    "resumo": [
+      "Cozinhe o grão-de-bico até amaciar.",
+      "Bata com a água do cozimento.",
+      "Tempere com cebola, limão, sal e pimenta."
+    ],
+    "foto": "fotos/pasta-de-grao-de-bico.jpg",
     "amostra": false
   },
   {
@@ -2332,6 +2665,25 @@
       "Finalize com limão ao servir."
     ],
     "foto": "fotos/peixe-na-airfryer-com-limao.webp",
+    "amostra": false
+  },
+  {
+    "id": "picole-de-frutas-vermelhas",
+    "titulo": "Picolé de Frutas Vermelhas",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 10,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Vitamina C das frutas vermelhas",
+      "Antioxidantes das frutas vermelhas"
+    ],
+    "resumo": [
+      "Bata framboesas, morangos, suco de uva e água.",
+      "Coloque nas forminhas.",
+      "Congele até firmar."
+    ],
+    "foto": "fotos/picole-de-frutas-vermelhas.jpg",
     "amostra": false
   },
   {
@@ -2493,6 +2845,26 @@
       "Asse a 190 °C por 30 minutos."
     ],
     "foto": "fotos/quibe-de-abobora.jpg",
+    "amostra": false
+  },
+  {
+    "id": "quiche-de-palmito-fit",
+    "titulo": "Quiche de Palmito Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Gorduras boas das castanhas",
+      "Fibras do palmito"
+    ],
+    "resumo": [
+      "Asse a massa de farinha de castanha e amêndoas.",
+      "Refogue o palmito com tomate e misture com ovos e cottage.",
+      "Recheie e volte ao forno até dourar."
+    ],
+    "foto": "fotos/quiche-de-palmito-fit.jpg",
     "amostra": false
   },
   {
@@ -3058,6 +3430,26 @@
     "amostra": false
   },
   {
+    "id": "sufle-de-chuchu-com-farinha-de-aveia",
+    "titulo": "Suflê de Chuchu com Farinha de Aveia",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras do chuchu e da aveia",
+      "Proteína dos ovos",
+      "Cálcio do leite e do parmesão"
+    ],
+    "resumo": [
+      "Cozinhe o chuchu.",
+      "Bata com ovos, leite, aveia e parmesão.",
+      "Asse em refratário a 180 °C."
+    ],
+    "foto": "fotos/sufle-de-chuchu-com-farinha-de-aveia.jpg",
+    "amostra": false
+  },
+  {
     "id": "sufle-de-legumes-fit",
     "titulo": "Suflê de Legumes Fit",
     "categoria": "salgadas",
@@ -3175,6 +3567,26 @@
       "Misture com a carne e asse a 180 °C."
     ],
     "foto": "fotos/torta-de-carne-moida-low-carb.jpg",
+    "amostra": false
+  },
+  {
+    "id": "torta-de-frango-fit-de-liquidificador",
+    "titulo": "Torta de Frango Fit de Liquidificador",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 50,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína do frango e dos ovos",
+      "Fibras da aveia",
+      "Cálcio do iogurte e da ricota"
+    ],
+    "resumo": [
+      "Bata a massa de ovos, iogurte e aveia no liquidificador.",
+      "Intercale massa, frango e creme de ricota na assadeira.",
+      "Salpique parmesão e asse a 180 °C."
+    ],
+    "foto": "fotos/torta-de-frango-fit-de-liquidificador.jpg",
     "amostra": false
   },
   {

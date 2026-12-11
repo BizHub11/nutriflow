@@ -433,6 +433,57 @@
     "origemPreparo": "nutriflow"
   },
   {
+    "id": "beijinho-de-coco-e-chocolate-fit",
+    "titulo": "Beijinho de Coco e Chocolate Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "rendimento": "15 a 20 unidades",
+    "nutrientes": [
+      "Cálcio do leite em pó",
+      "Fibras do coco",
+      "Antioxidantes do chocolate 70%"
+    ],
+    "ingredientes": [
+      "1 xícara (chá) de leite em pó",
+      "2/3 de xícara (chá) de água",
+      "3 colheres (sopa) de coco ralado",
+      "3 colheres (sopa) de eritritol",
+      "Cerca de 25 g de chocolate 70% cacau",
+      "Leite em pó para enrolar"
+    ],
+    "utensilios": [
+      "Panela",
+      "2 recipientes com filme"
+    ],
+    "antesDeComecar": "",
+    "calor": "Fogo baixo, mexendo até soltar do fundo; depois, geladeira até firmar",
+    "passos": [
+      "Na panela, misture o leite em pó, o adoçante e a água.",
+      "Junte o coco ralado.",
+      "Leve ao fogo baixo, mexendo sem parar, até soltar do fundo.",
+      "Separe metade da massa e misture o chocolate nela até derreter.",
+      "Coloque as duas massas em recipientes, cubra com filme e leve à geladeira até firmar.",
+      "Modele bolinhas e passe no leite em pó."
+    ],
+    "resumo": [
+      "Cozinhe leite em pó, adoçante, água e coco até o ponto.",
+      "Misture chocolate em metade da massa.",
+      "Gele, enrole e passe no leite em pó."
+    ],
+    "substituicoes": "O eritritol pode ser trocado por outro adoçante.",
+    "dica": "Também dá para passar no cacau em pó.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/beijinho-de-coco-e-chocolate-fit/"
+    },
+    "foto": "fotos/beijinho-de-coco-e-chocolate-fit.jpg",
+    "descricaoFoto": "Two kinds of small round sweets side by side on a plate: white coconut kisses rolled in milk powder and chocolate coconut truffles, with shredded coconut and a piece of dark chocolate nearby.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "beijinho-saudavel",
     "titulo": "Beijinho Saudável",
     "categoria": "doces",
@@ -700,6 +751,167 @@
     "descricaoFoto": "Small round milk powder candies dusted with milk powder, arranged in a small bowl.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "bolinho-de-arroz-com-frango-e-aveia",
+    "titulo": "Bolinho de Arroz com Frango e Aveia",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": null,
+    "rendimento": "10 porções",
+    "nutrientes": [
+      "Fibras do arroz integral e da aveia",
+      "Proteína do frango",
+      "Cálcio do parmesão"
+    ],
+    "ingredientes": [
+      "1 batata asterix cozida",
+      "1 e 1/2 xícara de arroz integral cozido",
+      "1 xícara de frango desfiado",
+      "3 colheres (sopa) de farelo de aveia",
+      "1 ovo",
+      "3 colheres (sopa) de cheiro-verde",
+      "Pimenta-do-reino a gosto",
+      "1 colher (chá) de orégano",
+      "1/2 xícara de parmesão ralado",
+      "Azeite para untar a forma"
+    ],
+    "utensilios": [
+      "Tigela",
+      "Forma untada com azeite"
+    ],
+    "antesDeComecar": "Cozinhe a batata antes de começar. Preaqueça o forno a 200 °C.",
+    "calor": "Forno preaquecido a 200 °C por cerca de 20 minutos",
+    "passos": [
+      "Amasse a batata cozida numa tigela.",
+      "Junte o arroz integral, o frango, o farelo de aveia, o ovo, o cheiro-verde, a pimenta, o orégano e o parmesão.",
+      "Misture até formar uma massa uniforme.",
+      "Modele os bolinhos e coloque numa forma untada com azeite.",
+      "Asse a 200 °C por cerca de 20 minutos."
+    ],
+    "resumo": [
+      "Amasse a batata e misture com arroz integral e frango.",
+      "Junte aveia, ovo, cheiro-verde e parmesão.",
+      "Modele e asse a 200 °C."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/301449-bolinho-de-arroz-com-frango-e-aveia.html"
+    },
+    "foto": "fotos/bolinho-de-arroz-com-frango-e-aveia.jpg",
+    "descricaoFoto": "Golden baked brown rice and chicken patties on a baking tray lined with parchment, flecked with green herbs and parmesan, one cut in half.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
+    "id": "bolinho-de-brocolis-assado",
+    "titulo": "Bolinho de Brócolis Assado",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 15,
+    "tempoAtivo": null,
+    "rendimento": "2 porções",
+    "nutrientes": [
+      "Fibras do brócolis",
+      "Vitamina C do brócolis",
+      "Proteína do ovo e do queijo"
+    ],
+    "ingredientes": [
+      "1 cabeça de brócolis",
+      "2 dentes de alho",
+      "1/4 de copo de farinha de rosca",
+      "1 ovo",
+      "1/4 de copo de queijo de sua preferência (a fonte usa prato)",
+      "Sal e pimenta a gosto"
+    ],
+    "utensilios": [
+      "Panela",
+      "Faca",
+      "Bacia",
+      "Forma antiaderente"
+    ],
+    "antesDeComecar": "Preaqueça o forno a 180 °C.",
+    "calor": "Forno a 180 °C por 10 a 15 minutos",
+    "passos": [
+      "Cozinhe o brócolis em água com uma pitada de sal por 2 minutos.",
+      "Pique o brócolis bem miudinho, até ficar com aspecto de farinha.",
+      "Numa bacia, misture todos os ingredientes.",
+      "Faça bolinhas pequenas e coloque numa forma antiaderente.",
+      "Asse a 180 °C por 10 a 15 minutos.",
+      "Sirva."
+    ],
+    "resumo": [
+      "Cozinhe o brócolis por 2 minutos e pique bem.",
+      "Misture com alho, farinha de rosca, ovo e queijo.",
+      "Modele bolinhas e asse a 180 °C."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/185009-bolinho-de-brocolis-assado.html"
+    },
+    "foto": "fotos/bolinho-de-brocolis-assado.jpg",
+    "descricaoFoto": "Small round baked broccoli bites, golden on the outside with green flecks, on a parchment-lined tray, a few florets of fresh broccoli and a garlic clove beside them.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
+    "id": "bolinho-de-cenoura-com-curry-e-chia",
+    "titulo": "Bolinho de Cenoura com Curry e Chia",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 45,
+    "tempoAtivo": null,
+    "rendimento": "8 porções",
+    "nutrientes": [
+      "Vitamina A da cenoura",
+      "Fibras da chia",
+      "Proteína do ovo"
+    ],
+    "ingredientes": [
+      "2 cenouras descascadas e raladas",
+      "1 cebola pequena picada",
+      "1 ovo batido",
+      "1/2 xícara (chá) de farinha de arroz",
+      "1 colher (chá) de gengibre em pó",
+      "1 colher (sobremesa) de curry",
+      "1 colher (chá) de semente de chia",
+      "1 colher (chá) de salsinha picada",
+      "1/2 colher (sopa) de azeite",
+      "Sal e pimenta a gosto"
+    ],
+    "utensilios": [
+      "Tigela",
+      "Forma forrada com papel-alumínio",
+      "2 colheres para modelar"
+    ],
+    "antesDeComecar": "Forre a forma com papel-alumínio.",
+    "calor": "Forno em fogo médio para alto por cerca de 35 minutos (no forninho elétrico, função grelhar)",
+    "passos": [
+      "Bata o ovo numa tigela e junte as cenouras, a cebola, o gengibre, o curry, a chia, a salsinha, o azeite, o sal e a pimenta.",
+      "Acrescente a farinha de arroz e misture até dar liga; se precisar, ponha mais farinha.",
+      "Modele os bolinhos com duas colheres e arrume na forma forrada.",
+      "Asse por cerca de 35 minutos em forno médio para alto."
+    ],
+    "resumo": [
+      "Misture cenoura ralada com ovo, temperos e chia.",
+      "Dê liga com farinha de arroz.",
+      "Modele com colheres e asse por 35 minutos."
+    ],
+    "substituicoes": "",
+    "dica": "Receita sem glúten: usa farinha de arroz.",
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/172883-bolinho-de-cenoura-com-curry-e-chia-sem-gluten.html"
+    },
+    "foto": "fotos/bolinho-de-cenoura-com-curry-e-chia.jpg",
+    "descricaoFoto": "Golden orange baked carrot fritters with visible grated carrot and tiny chia seeds, arranged on a foil-lined tray, a small bowl of curry powder and a fresh carrot nearby.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "bolinho-de-quinoa",
@@ -1168,6 +1380,106 @@
     "descricaoFoto": "Round chocolate truffles made with banana and cocoa, rolled in cocoa powder, in small paper cups.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "brigadeiro-fit-de-batata-doce",
+    "titulo": "Brigadeiro Fit de Batata-Doce",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 60,
+    "tempoAtivo": null,
+    "rendimento": "40 unidades",
+    "nutrientes": [
+      "Energia da batata-doce",
+      "Antioxidantes do cacau"
+    ],
+    "ingredientes": [
+      "500 g de batata-doce",
+      "2 colheres (sopa) de óleo de coco",
+      "4 colheres (sopa) de cacau em pó",
+      "2 colheres (sopa) de açúcar mascavo",
+      "50 ml de leite desnatado",
+      "1 colher (café) de café solúvel",
+      "Chocolate meio amargo granulado para decorar"
+    ],
+    "utensilios": [
+      "Panela de pressão",
+      "Panela",
+      "Garfo ou amassador"
+    ],
+    "antesDeComecar": "",
+    "calor": "Pressão por cerca de 20 minutos; depois, panela mexendo até ficar homogêneo",
+    "passos": [
+      "Cozinhe as batatas na panela de pressão por cerca de 20 minutos.",
+      "Amasse bem.",
+      "Leve o purê a uma panela com o cacau, o açúcar mascavo, o café e o óleo de coco.",
+      "Cozinhe mexendo e acrescente o leite aos poucos até ficar homogêneo.",
+      "Deixe esfriar.",
+      "Enrole e passe no chocolate granulado."
+    ],
+    "resumo": [
+      "Cozinhe e amasse a batata-doce.",
+      "Cozinhe com cacau, café, açúcar mascavo e leite.",
+      "Esfrie, enrole e passe no granulado."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/197373-brigadeiro-fit-de-batata-doce.html"
+    },
+    "foto": "fotos/brigadeiro-fit-de-batata-doce.jpg",
+    "descricaoFoto": "Small dark chocolate sweet potato truffles rolled in semi-sweet chocolate sprinkles, in a ceramic dish, a halved sweet potato and a small bowl of cocoa powder nearby.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
+    "id": "brigadeiro-fit-de-pasta-de-amendoim",
+    "titulo": "Brigadeiro Fit de Pasta de Amendoim",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "rendimento": "18 unidades",
+    "nutrientes": [
+      "Proteína do whey e do amendoim",
+      "Gorduras boas do amendoim",
+      "Antioxidantes do cacau"
+    ],
+    "ingredientes": [
+      "3 colheres (sopa) de pasta de amendoim",
+      "50 g de whey protein de chocolate",
+      "1 colher (sopa) de cacau em pó",
+      "3 colheres (sopa) de água, mais um pouco para dar o ponto",
+      "Amendoim triturado para enrolar"
+    ],
+    "utensilios": [
+      "Recipiente que vá ao micro-ondas",
+      "Colher"
+    ],
+    "antesDeComecar": "",
+    "calor": "Micro-ondas por 1 minuto",
+    "passos": [
+      "Misture a pasta de amendoim com as 3 colheres de água e leve ao micro-ondas por 1 minuto.",
+      "Deixe esfriar um pouco e junte o whey e o cacau, misturando até virar uma farofinha.",
+      "Acrescente água aos poucos, mexendo, até dar o ponto.",
+      "Enrole bolinhas e passe no amendoim triturado."
+    ],
+    "resumo": [
+      "Aqueça a pasta de amendoim com água.",
+      "Misture whey e cacau e dê o ponto com água.",
+      "Enrole e passe no amendoim."
+    ],
+    "substituicoes": "Para enrolar, também dá para usar coco ralado ou chocolate em pó.",
+    "dica": "O whey já adoça; se quiser mais doce, junte um pouco de mel.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/brigadeiro-fit-de-pasta-de-amendoim/"
+    },
+    "foto": "fotos/brigadeiro-fit-de-pasta-de-amendoim.jpg",
+    "descricaoFoto": "Round chocolate peanut butter truffles rolled in crushed peanuts, arranged in small paper cups on a plate, a jar of peanut butter and a few peanuts nearby.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "brocolis-gratinado-fit",
@@ -1955,6 +2267,54 @@
     "descricaoFoto": "A glass jar of smooth chocolate hazelnut spread, a spoon with spread, whole hazelnuts around.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "creme-de-pacoca-fit",
+    "titulo": "Creme de Paçoca Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 20,
+    "tempoAtivo": null,
+    "rendimento": "1 taça grande",
+    "nutrientes": [
+      "Energia da batata-doce",
+      "Proteína e gorduras boas do amendoim",
+      "Cálcio do iogurte"
+    ],
+    "ingredientes": [
+      "100 g de batata-doce cozida",
+      "5 colheres (sopa) de amendoim moído",
+      "2 colheres (sopa) de mel (ou 30 g de whey dissolvido em 80 ml de água)",
+      "1 pote de iogurte natural",
+      "Amendoim torrado para decorar"
+    ],
+    "utensilios": [
+      "Processador",
+      "Taça"
+    ],
+    "antesDeComecar": "Cozinhe a batata-doce antes de começar.",
+    "calor": "Geladeira para gelar (a fonte não diz quanto tempo)",
+    "passos": [
+      "Bata no processador a batata-doce, o amendoim moído e o mel até formar uma pasta.",
+      "Passe para uma taça e acomode bem.",
+      "Cubra com o iogurte e leve à geladeira para gelar.",
+      "Salpique amendoim torrado e sirva."
+    ],
+    "resumo": [
+      "Bata batata-doce, amendoim e mel.",
+      "Cubra com iogurte e gele.",
+      "Finalize com amendoim torrado."
+    ],
+    "substituicoes": "O mel pode ser trocado por 30 g de whey dissolvido em 80 ml de água.",
+    "dica": null,
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/creme-de-pacoca-fit/"
+    },
+    "foto": "fotos/creme-de-pacoca-fit.jpg",
+    "descricaoFoto": "A glass dessert cup with a layer of creamy peanut paste at the bottom and white yogurt on top, sprinkled with chopped roasted peanuts, a small bowl of peanuts beside it.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "crepioca-fit",
@@ -2825,6 +3185,52 @@
     "origemPreparo": "nutriflow"
   },
   {
+    "id": "gelatina-com-iogurte-fit",
+    "titulo": "Gelatina com Iogurte Fit",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 240,
+    "tempoAtivo": 5,
+    "rendimento": "450 g",
+    "nutrientes": [
+      "Proteína do iogurte",
+      "Cálcio do iogurte"
+    ],
+    "ingredientes": [
+      "1 pacote de gelatina de morango light (12 g)",
+      "1 xícara (chá) de água fervente (240 ml)",
+      "250 g de iogurte natural gelado"
+    ],
+    "utensilios": [
+      "Panela",
+      "Liquidificador",
+      "Refratário"
+    ],
+    "antesDeComecar": "Deixe o iogurte bem gelado.",
+    "calor": "Geladeira por cerca de 4 horas, até firmar",
+    "passos": [
+      "Ferva a água, junte a gelatina e mexa até dissolver por completo.",
+      "Deixe esfriar de 3 a 5 minutos.",
+      "Bata no liquidificador com o iogurte gelado por cerca de 2 minutos.",
+      "Passe para um refratário e leve à geladeira por cerca de 4 horas, até firmar."
+    ],
+    "resumo": [
+      "Dissolva a gelatina na água fervente.",
+      "Bata com iogurte gelado.",
+      "Gele por 4 horas."
+    ],
+    "substituicoes": "Pode usar gelatina de outro sabor. Se achar o iogurte azedinho, junte 1 colher de mel.",
+    "dica": "Mexa bem ao dissolver a gelatina e deixe amornar antes de juntar o iogurte, para não empelotar.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/gelatina-com-iogurte-fit/"
+    },
+    "foto": "fotos/gelatina-com-iogurte-fit.jpg",
+    "descricaoFoto": "Creamy pastel pink strawberry yogurt gelatin dessert set in a glass dish, a square portion served in a small bowl, fresh strawberries beside it.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "gelatina-unicornio",
     "titulo": "Gelatina Unicórnio",
     "categoria": "doces",
@@ -3181,6 +3587,62 @@
     "origemPreparo": "nutriflow"
   },
   {
+    "id": "macarrao-fitness",
+    "titulo": "Macarrão Fitness",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 35,
+    "tempoAtivo": 10,
+    "rendimento": "1,6 kg",
+    "nutrientes": [
+      "Fibras do macarrão integral",
+      "Proteína do atum",
+      "Vitamina A da cenoura"
+    ],
+    "ingredientes": [
+      "250 g de macarrão integral (a fonte usa fusilli)",
+      "2 latas de atum sem óleo (240 g)",
+      "14 folhas de alface-americana",
+      "1 cenoura média (150 g)",
+      "1 lata de milho (170 g)",
+      "2 colheres (sopa) de requeijão light (40 g)",
+      "4 colheres (sopa) de maionese light (80 g)",
+      "Sal a gosto",
+      "Pimenta-do-reino a gosto"
+    ],
+    "utensilios": [
+      "Panela",
+      "Escorredor",
+      "Ralador",
+      "Tigela grande"
+    ],
+    "antesDeComecar": "Corte a alface em tirinhas e rale a cenoura bem fininha.",
+    "calor": "Macarrão em água fervente por 8 minutos (ou o tempo da embalagem)",
+    "passos": [
+      "Corte a alface em tirinhas e rale a cenoura bem fina.",
+      "Cozinhe o macarrão por 8 minutos, ou conforme a embalagem.",
+      "Escorra e deixe esfriar.",
+      "Numa tigela, junte o macarrão, o atum, a alface, a cenoura, o milho, o requeijão e a maionese.",
+      "Tempere com sal e pimenta e misture bem.",
+      "Sirva."
+    ],
+    "resumo": [
+      "Cozinhe o macarrão integral e deixe esfriar.",
+      "Misture com atum, alface, cenoura e milho.",
+      "Una tudo com requeijão e maionese light."
+    ],
+    "substituicoes": "Dá para juntar tomate-cereja, ervilha, cebola-roxa picada ou cubinhos de queijo branco.",
+    "dica": "Misture um pouco de mostarda à maionese para um molho levemente picante.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/macarrao-fitness/"
+    },
+    "foto": "fotos/macarrao-fitness.jpg",
+    "descricaoFoto": "Cold whole wheat fusilli pasta salad with tuna flakes, shredded carrot, sweet corn and thin strips of iceberg lettuce in a light creamy dressing, in a large white bowl.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "maria-mole-funcional",
     "titulo": "Maria-Mole Funcional",
     "categoria": "doces",
@@ -3274,6 +3736,61 @@
     "descricaoFoto": "",
     "adicionadaEm": null,
     "amostra": true
+  },
+  {
+    "id": "massa-de-pizza-fit",
+    "titulo": "Massa de Pizza Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "rendimento": "1 porção",
+    "nutrientes": [
+      "Energia e fibras da batata-doce",
+      "Proteína da quinoa",
+      "Gorduras boas do azeite"
+    ],
+    "ingredientes": [
+      "1 batata-doce",
+      "1 xícara (chá) de farinha de quinoa",
+      "Pimenta calabresa a gosto",
+      "Alecrim fresco a gosto",
+      "Orégano seco a gosto",
+      "Tomilho seco a gosto",
+      "1 colher (chá) de sal",
+      "1 colher (sopa) de azeite",
+      "Recheio a gosto"
+    ],
+    "utensilios": [
+      "Panela",
+      "Tigela grande",
+      "Forma com papel-manteiga"
+    ],
+    "antesDeComecar": "Preaqueça o forno a 180 °C.",
+    "calor": "Forno a 180 °C por 18 minutos; depois, de novo com o recheio até o queijo derreter",
+    "passos": [
+      "Descasque a batata-doce, corte em cubinhos e cozinhe.",
+      "Amasse bem até virar purê.",
+      "Numa tigela grande, misture o purê com todos os outros ingredientes até formar uma massa uniforme.",
+      "Espalhe numa forma com papel-manteiga, com no máximo 1,5 cm de espessura.",
+      "Asse no forno preaquecido a 180 °C por 18 minutos.",
+      "Deixe esfriar um pouco, recheie como preferir e volte ao forno até o queijo derreter."
+    ],
+    "resumo": [
+      "Faça um purê de batata-doce.",
+      "Misture com farinha de quinoa, ervas, sal e azeite.",
+      "Asse a massa e depois recheie."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/301730-massa-de-pizza-fit.html"
+    },
+    "foto": "fotos/massa-de-pizza-fit.jpg",
+    "descricaoFoto": "A rustic round sweet potato and quinoa pizza crust topped with tomato sauce, melted cheese and fresh basil, on parchment paper, a sweet potato and rosemary sprig beside it.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "milk-shake-de-acai-com-banana",
@@ -3770,6 +4287,64 @@
     "adicionadaEm": null
   },
   {
+    "id": "muffin-de-frango-fit",
+    "titulo": "Muffin de Frango Fit",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 65,
+    "tempoAtivo": 25,
+    "rendimento": "6 unidades",
+    "nutrientes": [
+      "Proteína do frango e dos ovos",
+      "Fibras da farinha integral e da aveia",
+      "Vitamina A da cenoura"
+    ],
+    "ingredientes": [
+      "2 ovos",
+      "1 colher (sopa) de óleo de girassol (15 ml)",
+      "1/2 xícara (chá) de água (120 ml)",
+      "1 cenoura pequena (60 g)",
+      "1/4 de cebola média (25 g)",
+      "Sal a gosto",
+      "1/2 xícara (chá) de frango desfiado (70 g)",
+      "1 colher (sopa) de aveia em flocos (6 g)",
+      "1/2 xícara (chá) de farinha integral (60 g)",
+      "1 colher (sopa) de fermento em pó (12 g)",
+      "Tomates-cereja para decorar"
+    ],
+    "utensilios": [
+      "Tigela grande",
+      "Fouet",
+      "Forminhas de muffin untadas"
+    ],
+    "antesDeComecar": "Deixe prontos a cenoura ralada, a cebola picada e o frango desfiado. Preaqueça o forno a 180 °C.",
+    "calor": "Forno a 180 °C por cerca de 40 minutos, até dourar e firmar",
+    "passos": [
+      "Bata os ovos com o fouet e junte o óleo e a água, misturando bem.",
+      "Acrescente a cenoura ralada e a cebola picada.",
+      "Tempere com sal e junte o frango, a aveia e a farinha integral, misturando até incorporar.",
+      "Junte o fermento e mexa delicadamente.",
+      "Encha cerca de 3/4 de cada forminha untada.",
+      "Ponha os tomates-cereja por cima e asse a 180 °C por cerca de 40 minutos.",
+      "Espere amornar e sirva quente ou em temperatura ambiente."
+    ],
+    "resumo": [
+      "Misture ovos, óleo, água, cenoura e cebola.",
+      "Junte frango, aveia, farinha integral e fermento.",
+      "Asse em forminhas a 180 °C por 40 minutos."
+    ],
+    "substituicoes": "Troque o frango por carne moída magra, atum escorrido ou ricota com ervas; a cenoura por abobrinha, brócolis ou espinafre. Sem glúten: farinha de arroz ou mix sem glúten.",
+    "dica": "Guarde até 3 dias na geladeira em pote fechado, ou congele por até 3 meses, já frios e embalados um a um.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/muffin-de-frango-fit/"
+    },
+    "foto": "fotos/muffin-de-frango-fit.jpg",
+    "descricaoFoto": "Savory chicken and carrot muffins with golden tops, each topped with a halved cherry tomato, some on a cooling rack and one broken open showing shredded chicken inside.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "nhoque-pratico",
     "titulo": "Nhoque Prático",
     "categoria": "salgadas",
@@ -3812,6 +4387,59 @@
     "descricaoFoto": "A plate of soft pillow-shaped potato gnocchi with ridged surfaces, covered in smooth red tomato sauce, topped with grated parmesan and a few basil leaves.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "omelete-de-flocao-de-milho-na-airfryer",
+    "titulo": "Omelete de Flocão de Milho na Airfryer",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 15,
+    "tempoAtivo": 5,
+    "rendimento": "210 g",
+    "nutrientes": [
+      "Proteína dos ovos e do frango",
+      "Energia do milho",
+      "Cálcio da mussarela"
+    ],
+    "ingredientes": [
+      "3 colheres (sopa) de flocão de milho (45 g)",
+      "2 ovos",
+      "1 colher (sopa) de tapioca (20 g)",
+      "1 colher (chá) de sal (5 g)",
+      "1 fatia de queijo mussarela (20 g)",
+      "Frango desfiado (50 g)"
+    ],
+    "utensilios": [
+      "Tigela",
+      "Recipiente de 16 x 16 cm que vá na airfryer",
+      "Airfryer"
+    ],
+    "antesDeComecar": "Deixe o frango desfiado pronto. Preaqueça a airfryer a 200 °C.",
+    "calor": "Airfryer a 200 °C por cerca de 10 minutos",
+    "passos": [
+      "Preaqueça a airfryer a 200 °C.",
+      "Misture os ovos, o flocão e a tapioca até ficar uniforme.",
+      "Tempere com o sal.",
+      "Espalhe a mistura no recipiente que vai à airfryer.",
+      "Cubra com o frango desfiado e ponha a fatia de mussarela por cima.",
+      "Asse por cerca de 10 minutos, até firmar e dourar de leve.",
+      "Espere 2 minutos antes de cortar e sirva quente."
+    ],
+    "resumo": [
+      "Misture ovos, flocão e tapioca.",
+      "Cubra com frango desfiado e mussarela.",
+      "Asse na airfryer a 200 °C por 10 minutos."
+    ],
+    "substituicoes": "Varie o tempero do frango com orégano, páprica doce, pimenta-do-reino ou cheiro-verde.",
+    "dica": "Para ficar mais macia, hidrate o flocão com um pouco de água por 5 minutos antes de misturar.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/omelete-de-flocao-de-milho-na-airfryer/"
+    },
+    "foto": "fotos/omelete-de-flocao-de-milho-na-airfryer.jpg",
+    "descricaoFoto": "A thick golden cornmeal omelette baked in a small square dish, topped with shredded chicken and a slice of melted mozzarella, one square piece cut out.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "omelete-de-legumes",
@@ -4433,6 +5061,52 @@
     "origemPreparo": "nutriflow"
   },
   {
+    "id": "pao-de-aveia-fit-na-sanduicheira",
+    "titulo": "Pão de Aveia Fit na Sanduicheira",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 10,
+    "tempoAtivo": null,
+    "rendimento": "4 unidades",
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Fibras da aveia e da chia"
+    ],
+    "ingredientes": [
+      "2 ovos",
+      "4 colheres (sopa) de aveia em flocos finos",
+      "1 colher (chá) de chia",
+      "1 pitada de sal",
+      "1 pitada de fermento químico em pó",
+      "Óleo de coco para untar"
+    ],
+    "utensilios": [
+      "Tigela",
+      "Sanduicheira (ou frigideira)"
+    ],
+    "antesDeComecar": "",
+    "calor": "Sanduicheira untada até dourar bem",
+    "passos": [
+      "Misture os ovos, a aveia, a chia, o sal e o fermento até formar uma massa uniforme.",
+      "Despeje na sanduicheira untada com óleo de coco e espere dourar bem.",
+      "Se preferir, faça na frigideira."
+    ],
+    "resumo": [
+      "Misture ovos, aveia, chia, sal e fermento.",
+      "Asse na sanduicheira untada até dourar."
+    ],
+    "substituicoes": "Pode ser feito na frigideira.",
+    "dica": null,
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/pao-de-aveia-fit-na-sanduicheira/"
+    },
+    "foto": "fotos/pao-de-aveia-fit-na-sanduicheira.jpg",
+    "descricaoFoto": "Golden oat breads shaped by a sandwich maker, with the typical triangular pressed marks, stacked on a wooden board, one cut open showing a soft inside with tiny chia seeds.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "pao-de-aveia-na-airfryer",
     "titulo": "Pão de Aveia na Airfryer",
     "categoria": "salgadas",
@@ -4522,6 +5196,100 @@
     "descricaoFoto": "A dark spiced chocolate mug cake in a ceramic mug, topped with melted dark chocolate.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "pao-de-micro-ondas",
+    "titulo": "Pão de Micro-ondas",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 3,
+    "tempoAtivo": null,
+    "rendimento": "1 porção",
+    "nutrientes": [
+      "Proteína do ovo",
+      "Fibras do farelo de aveia"
+    ],
+    "ingredientes": [
+      "1 ovo",
+      "2 colheres de farelo de aveia",
+      "2 colheres de iogurte desnatado ou água",
+      "1 colher (chá) de fermento"
+    ],
+    "utensilios": [
+      "Recipiente que vá ao micro-ondas"
+    ],
+    "antesDeComecar": "",
+    "calor": "Micro-ondas por 2 minutos e 20 segundos",
+    "passos": [
+      "Misture todos os ingredientes num recipiente que vá ao micro-ondas.",
+      "Leve ao micro-ondas por 2 minutos e 20 segundos.",
+      "Recheie a gosto: frango desfiado, ricota, tomate ou peito de peru."
+    ],
+    "resumo": [
+      "Misture ovo, farelo de aveia, iogurte e fermento.",
+      "Micro-ondas por 2 minutos e 20 segundos.",
+      "Recheie como quiser."
+    ],
+    "substituicoes": "O iogurte pode ser trocado por água.",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/176329-pao-de-micro-ondas.html"
+    },
+    "foto": "fotos/pao-de-micro-ondas.jpg",
+    "descricaoFoto": "A small round fluffy oat bran mug bread sliced in half and filled with shredded chicken, ricotta and tomato slices, on a small plate next to a ceramic mug.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
+    "id": "pao-de-queijo-de-frigideira-fitness",
+    "titulo": "Pão de Queijo de Frigideira Fitness",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 15,
+    "tempoAtivo": null,
+    "rendimento": "1 porção",
+    "nutrientes": [
+      "Proteína do ovo e da clara",
+      "Cálcio do queijo"
+    ],
+    "ingredientes": [
+      "1 colher de aveia",
+      "1 ovo",
+      "1 clara",
+      "1 colher (sopa) de água",
+      "2 colheres (sopa) de polvilho doce",
+      "1 colher (sopa) de polvilho azedo",
+      "1 colher (sopa) do queijo de sua preferência (a fonte usa cream cheese)",
+      "1 pitada de sal"
+    ],
+    "utensilios": [
+      "Liquidificador",
+      "Frigideira antiaderente",
+      "Espátula"
+    ],
+    "antesDeComecar": "",
+    "calor": "Frigideira antiaderente em fogo baixo, dos dois lados",
+    "passos": [
+      "Bata todos os ingredientes no liquidificador.",
+      "Despeje numa frigideira antiaderente em fogo baixo e deixe cozinhar até soltar do fundo.",
+      "Vire para dourar o outro lado."
+    ],
+    "resumo": [
+      "Bata tudo no liquidificador.",
+      "Cozinhe na frigideira em fogo baixo.",
+      "Vire e doure o outro lado."
+    ],
+    "substituicoes": "Use o queijo que preferir.",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/175512-pao-de-queijo-de-frigideira-fitness.html"
+    },
+    "foto": "fotos/pao-de-queijo-de-frigideira-fitness.jpg",
+    "descricaoFoto": "A round golden cheese bread pancake cooked in a nonstick skillet, slightly puffed with a chewy texture, folded in half on a plate with a small dish of cream cheese.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "pao-de-queijo-de-inhame",
@@ -4661,6 +5429,102 @@
     "descricaoFoto": "A small round golden oat flatbread sliced in half like a sandwich bun.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "pao-fit-low-carb",
+    "titulo": "Pão Fit Low Carb",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 5,
+    "tempoAtivo": null,
+    "rendimento": "1 porção",
+    "nutrientes": [
+      "Proteína do ovo",
+      "Cálcio do parmesão e do requeijão"
+    ],
+    "ingredientes": [
+      "1 colher (sopa) de fermento em pó",
+      "1 colher (sopa) de queijo parmesão ralado",
+      "1 ovo",
+      "2 colheres de requeijão"
+    ],
+    "utensilios": [
+      "Refratário de vidro retangular"
+    ],
+    "antesDeComecar": "",
+    "calor": "Micro-ondas por 3 minutos; depois, grill para dourar",
+    "passos": [
+      "Bata tudo num refratário de vidro retangular.",
+      "Leve ao micro-ondas por 3 minutos.",
+      "Retire, recheie a gosto e leve ao grill para dourar e ficar crocante."
+    ],
+    "resumo": [
+      "Bata ovo, requeijão, parmesão e fermento.",
+      "Micro-ondas por 3 minutos.",
+      "Recheie e doure no grill."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/189046-pao-fit-low-carb.html"
+    },
+    "foto": "fotos/pao-fit-low-carb.jpg",
+    "descricaoFoto": "A small rectangular golden egg and cheese low carb bread, lightly crisp on top, cut into two pieces on a plate, grated parmesan beside it.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
+    "id": "pasta-de-grao-de-bico",
+    "titulo": "Pasta de Grão-de-Bico (Homus)",
+    "categoria": "salgadas",
+    "momento": "lanche",
+    "tempoTotal": 50,
+    "tempoAtivo": null,
+    "rendimento": "15 porções",
+    "nutrientes": [
+      "Proteína vegetal do grão-de-bico",
+      "Fibras do grão-de-bico",
+      "Vitamina C do limão"
+    ],
+    "ingredientes": [
+      "500 g de grão-de-bico",
+      "1 cebola grande ralada",
+      "Suco de 1 limão",
+      "1/5 de colher (sopa) de sal",
+      "Pimenta-branca a gosto",
+      "Água do cozimento",
+      "Azeite de oliva para servir"
+    ],
+    "utensilios": [
+      "Panela de pressão",
+      "Liquidificador",
+      "Tigela"
+    ],
+    "antesDeComecar": "",
+    "calor": "Panela de pressão até o grão-de-bico ficar macio",
+    "passos": [
+      "Cozinhe o grão-de-bico na panela de pressão até ficar macio.",
+      "Bata no liquidificador com duas conchas da água do cozimento.",
+      "Misture com a cebola, o limão, o sal e a pimenta.",
+      "Se precisar, junte mais água do cozimento até ficar com textura de patê.",
+      "Sirva com um fio de azeite e pão sírio."
+    ],
+    "resumo": [
+      "Cozinhe o grão-de-bico até amaciar.",
+      "Bata com a água do cozimento.",
+      "Tempere com cebola, limão, sal e pimenta."
+    ],
+    "substituicoes": "",
+    "dica": "Vai bem como acompanhamento de quibe.",
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/22048-pasta-de-grao-de-bico-homus.html"
+    },
+    "foto": "fotos/pasta-de-grao-de-bico.jpg",
+    "descricaoFoto": "Creamy chickpea hummus in a shallow bowl with a swirl and a drizzle of olive oil, warm pita bread wedges and a halved lemon beside it, a few whole chickpeas scattered.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "pasta-de-pistache-pura",
@@ -4929,6 +5793,50 @@
     "foto": "fotos/peixe-na-airfryer-com-limao.webp",
     "descricaoFoto": "",
     "adicionadaEm": null
+  },
+  {
+    "id": "picole-de-frutas-vermelhas",
+    "titulo": "Picolé de Frutas Vermelhas",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 10,
+    "tempoAtivo": null,
+    "rendimento": "4 porções",
+    "nutrientes": [
+      "Vitamina C das frutas vermelhas",
+      "Antioxidantes das frutas vermelhas"
+    ],
+    "ingredientes": [
+      "1 xícara (chá) de framboesas congeladas",
+      "1 xícara (chá) de morangos congelados",
+      "1/2 xícara (chá) de suco de uva gelado",
+      "1/2 xícara (chá) de água gelada"
+    ],
+    "utensilios": [
+      "Liquidificador",
+      "Forminhas de picolé"
+    ],
+    "antesDeComecar": "",
+    "calor": "Congelador até firmar (a fonte não diz quanto tempo; o tempo de 10 min é só o preparo)",
+    "passos": [
+      "Bata todos os ingredientes no liquidificador até ficar uniforme.",
+      "Distribua nas forminhas de picolé e leve ao congelador até firmar."
+    ],
+    "resumo": [
+      "Bata framboesas, morangos, suco de uva e água.",
+      "Coloque nas forminhas.",
+      "Congele até firmar."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/184000-picole-de-frutas-vermelhas.html"
+    },
+    "foto": "fotos/picole-de-frutas-vermelhas.jpg",
+    "descricaoFoto": "Deep red mixed berry popsicles on wooden sticks resting on crushed ice, fresh raspberries and strawberries scattered around.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "pizza-de-frigideira-fit-facil",
@@ -5295,6 +6203,66 @@
     "descricaoFoto": "A baking dish of orange pumpkin kibbeh with bulgur, scored in diamonds and golden on top, fresh mint beside it.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "quiche-de-palmito-fit",
+    "titulo": "Quiche de Palmito Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 40,
+    "tempoAtivo": null,
+    "rendimento": "1 quiche",
+    "nutrientes": [
+      "Proteína dos ovos",
+      "Gorduras boas das castanhas",
+      "Fibras do palmito"
+    ],
+    "ingredientes": [
+      "Massa: 1 ovo",
+      "Massa: 200 g de farinha de castanha",
+      "Massa: 100 g de farinha de amêndoas (ou farelo de aveia)",
+      "Massa: 2 colheres (sopa) de óleo de coco",
+      "Massa: sal e pimenta a gosto",
+      "Recheio: 1 xícara de palmito",
+      "Recheio: 1/2 cebola picada",
+      "Recheio: 2 colheres (sopa) de azeite",
+      "Recheio: 1 dente de alho amassado",
+      "Recheio: 1/2 xícara de tomate-cereja picado",
+      "Recheio: sal e temperos a gosto",
+      "Recheio: 4 ovos",
+      "Recheio: 3 colheres de queijo cottage",
+      "Para finalizar: queijo ralado e orégano"
+    ],
+    "utensilios": [
+      "Forma redonda de fundo removível",
+      "Frigideira",
+      "Tigela"
+    ],
+    "antesDeComecar": "Preaqueça o forno em temperatura média.",
+    "calor": "Forno médio: 15 min só a massa e mais 20 a 30 min com o recheio (a fonte não diz os graus)",
+    "passos": [
+      "Misture todos os ingredientes da massa e forre a forma de fundo removível.",
+      "Asse a massa por 15 minutos em forno médio.",
+      "Refogue em fogo baixo o alho, a cebola, o palmito e os tomates; tempere e reserve.",
+      "Bata os ovos e misture com o queijo cottage e o refogado de palmito.",
+      "Despeje sobre a massa assada e leve ao forno por 20 a 30 minutos, até dourar.",
+      "Finalize com queijo ralado e orégano."
+    ],
+    "resumo": [
+      "Asse a massa de farinha de castanha e amêndoas.",
+      "Refogue o palmito com tomate e misture com ovos e cottage.",
+      "Recheie e volte ao forno até dourar."
+    ],
+    "substituicoes": "A farinha de amêndoas pode ser trocada por farelo de aveia.",
+    "dica": null,
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/quiche-de-palmito-fit/"
+    },
+    "foto": "fotos/quiche-de-palmito-fit.jpg",
+    "descricaoFoto": "A golden hearts of palm quiche with a nutty crust in a round tart pan, one slice cut showing egg filling with palm hearts and cherry tomatoes, sprinkled with oregano.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "quiche-de-queijo",
@@ -6586,6 +7554,58 @@
     "origemPreparo": "nutriflow"
   },
   {
+    "id": "sufle-de-chuchu-com-farinha-de-aveia",
+    "titulo": "Suflê de Chuchu com Farinha de Aveia",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "rendimento": "4 porções",
+    "nutrientes": [
+      "Fibras do chuchu e da aveia",
+      "Proteína dos ovos",
+      "Cálcio do leite e do parmesão"
+    ],
+    "ingredientes": [
+      "2 chuchus",
+      "2 ovos",
+      "1/2 xícara de leite",
+      "2 colheres (sopa) de farinha de aveia",
+      "2 colheres (sopa) de queijo parmesão",
+      "1 colher (sopa) de margarina (também para untar)",
+      "Sal para a água do cozimento"
+    ],
+    "utensilios": [
+      "Panela",
+      "Liquidificador",
+      "Refratário untado"
+    ],
+    "antesDeComecar": "Cozinhe os chuchus em água com sal antes de começar.",
+    "calor": "Forno a 180 °C por 30 minutos",
+    "passos": [
+      "Cozinhe os chuchus em água com sal e reserve.",
+      "Bata no liquidificador os ovos, o leite, a farinha de aveia e o parmesão.",
+      "Por último, junte o chuchu cozido e bata até misturar bem.",
+      "Unte um refratário com margarina e despeje a mistura.",
+      "Asse a 180 °C por 30 minutos."
+    ],
+    "resumo": [
+      "Cozinhe o chuchu.",
+      "Bata com ovos, leite, aveia e parmesão.",
+      "Asse em refratário a 180 °C."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/300140-sufle-de-chuchu-com-farinha-de-aveia.html"
+    },
+    "foto": "fotos/sufle-de-chuchu-com-farinha-de-aveia.jpg",
+    "descricaoFoto": "A light golden chayote souffle baked in a white ceramic dish, puffed and lightly browned on top, a spoonful taken out showing the soft pale green interior.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "sufle-de-legumes-fit",
     "titulo": "Suflê de Legumes Fit",
     "categoria": "salgadas",
@@ -6853,6 +7873,60 @@
     "descricaoFoto": "A baking dish of golden low-carb ground beef pie, one square slice served showing the meat inside.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "torta-de-frango-fit-de-liquidificador",
+    "titulo": "Torta de Frango Fit de Liquidificador",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 50,
+    "tempoAtivo": null,
+    "rendimento": "10 porções",
+    "nutrientes": [
+      "Proteína do frango e dos ovos",
+      "Fibras da aveia",
+      "Cálcio do iogurte e da ricota"
+    ],
+    "ingredientes": [
+      "Frango desfiado e temperado a gosto, para o recheio (a fonte usa filezinho sassami)",
+      "4 ovos",
+      "2 colheres (sopa) de azeite",
+      "1 potinho de iogurte natural (170 g)",
+      "Sal e pimenta-do-reino a gosto",
+      "1 xícara (chá) de farinha de aveia",
+      "1 colher (sopa) de fermento químico em pó",
+      "150 g de creme de ricota",
+      "Parmesão ralado para decorar"
+    ],
+    "utensilios": [
+      "Liquidificador",
+      "Assadeira retangular de 15 x 20 cm, untada e enfarinhada"
+    ],
+    "antesDeComecar": "Deixe o frango já cozido, desfiado e temperado. Preaqueça o forno a 180 °C.",
+    "calor": "Forno a 180 °C por 30 a 40 minutos, até dourar",
+    "passos": [
+      "Bata no liquidificador os ovos, o azeite, o iogurte, o sal, a pimenta e a farinha de aveia por cerca de 3 minutos.",
+      "Junte o fermento e use o modo pulsar só para misturar.",
+      "Espalhe metade da massa na assadeira untada e enfarinhada.",
+      "Cubra com o frango e distribua o creme de ricota por cima.",
+      "Despeje o resto da massa e salpique parmesão.",
+      "Asse no forno preaquecido a 180 °C por 30 a 40 minutos, até dourar."
+    ],
+    "resumo": [
+      "Bata a massa de ovos, iogurte e aveia no liquidificador.",
+      "Intercale massa, frango e creme de ricota na assadeira.",
+      "Salpique parmesão e asse a 180 °C."
+    ],
+    "substituicoes": "",
+    "dica": "Para ficar mais cremosa, junte mussarela ao recheio. Vai bem com salada ou tomate recheado.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/torta-de-frango-fit-de-liquidificador/"
+    },
+    "foto": "fotos/torta-de-frango-fit-de-liquidificador.jpg",
+    "descricaoFoto": "A slice of golden blender chicken pie with a fluffy oat batter and a creamy shredded chicken and ricotta layer, on a small plate next to the rectangular baking dish with the rest of the pie, grated parmesan on top.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "torta-de-legumes-fit",
