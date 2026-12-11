@@ -1031,5 +1031,272 @@
         ]
       }
     ]
+  },
+  {
+    "id": "semana-5",
+    "titulo": "Semana da torta de frango de liquidificador e dos pães rápidos",
+    "resumo": "No domingo saem do forno a torta de frango de liquidificador e os muffins de frango; no dia a dia, pães de preparo rápido no café, strogonoff, quiche de palmito e pizza de batata-doce.",
+    "preparo": [
+      "Cozinhe e desfie o peito de frango. Ele vai no recheio da torta, nos muffins, na omelete de terça e no recheio do pão de segunda. Separe o da torta e o dos muffins e guarde o resto num pote na geladeira.",
+      "Faça a torta de frango fit de liquidificador (receita do app) e os muffins de frango fit (receita do app). Os dois assam a 180 °C: se couber, vão juntos ao forno.",
+      "Quando a torta esfriar, separe 3 porções em potes com tampa, com o dia escrito: segunda (almoço), quarta (jantar) e sexta (almoço). Dos 6 muffins, separe os de segunda, quarta e sexta.",
+      "Geladeira: os potes e os muffins de segunda e de quarta. Congelador: o pote e o muffin de sexta. Frango cozido dura de 3 a 4 dias na geladeira e de 2 a 6 meses no congelador. Na quinta à noite, passe o pote e o muffin de sexta para a geladeira. A torta rende 10 porções e sobram 3 muffins: o que sobrar pode ir para o congelador.",
+      "Lembretes da semana: na segunda, o suflê de chuchu rende 4 porções: guarde uma para o jantar de terça. Na segunda à noite, faça a gelatina com iogurte, que precisa de cerca de 4 horas na geladeira. Na terça, o macarrão fitness rende bastante: guarde uma porção para o almoço de quarta. Na quinta, cozinhe a batata-doce do creme de paçoca; o strogonoff rende 4 porções: guarde uma para o jantar de sexta. No sábado, faça os picolés para domingo; a quiche e o pão de queijo de inhame sobram para o jantar de sábado e o café de domingo."
+    ],
+    "fontes": [
+      {
+        "nome": "FoodSafety.gov, tabela de conservação na geladeira e no congelador (governo dos EUA)",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      }
+    ],
+    "dias": [
+      {
+        "dia": "segunda",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-micro-ondas",
+            "nota": "Recheie com o frango desfiado do domingo."
+          },
+          {
+            "momento": "almoço",
+            "receita": "torta-de-frango-fit-de-liquidificador",
+            "nota": "O pote de segunda, feito no domingo."
+          },
+          {
+            "momento": "lanche",
+            "receita": "muffin-de-frango-fit",
+            "nota": "Um muffin do domingo de preparo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "sufle-de-chuchu-com-farinha-de-aveia",
+            "nota": "Rende 4 porções: guarde uma para o jantar de terça."
+          }
+        ]
+      },
+      {
+        "dia": "terça",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "omelete-de-flocao-de-milho-na-airfryer",
+            "nota": "Use o frango desfiado do domingo."
+          },
+          {
+            "momento": "almoço",
+            "receita": "macarrao-fitness",
+            "nota": "Rende bastante: guarde uma porção para o almoço de quarta."
+          },
+          {
+            "momento": "lanche",
+            "receita": "gelatina-com-iogurte-fit",
+            "nota": "Feita na noite de segunda."
+          },
+          {
+            "momento": "jantar",
+            "receita": "sufle-de-chuchu-com-farinha-de-aveia",
+            "nota": "A porção guardada na segunda."
+          }
+        ]
+      },
+      {
+        "dia": "quarta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-aveia-fit-na-sanduicheira"
+          },
+          {
+            "momento": "almoço",
+            "receita": "macarrao-fitness",
+            "nota": "A porção guardada na terça."
+          },
+          {
+            "momento": "lanche",
+            "receita": "muffin-de-frango-fit",
+            "nota": "Um muffin do domingo de preparo."
+          },
+          {
+            "momento": "jantar",
+            "receita": "torta-de-frango-fit-de-liquidificador",
+            "nota": "O pote de quarta, feito no domingo."
+          }
+        ]
+      },
+      {
+        "dia": "quinta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-fit-low-carb"
+          },
+          {
+            "momento": "almoço",
+            "receita": "strogonoff-de-frango-fit",
+            "nota": "Rende 4 porções: guarde uma para o jantar de sexta."
+          },
+          {
+            "momento": "lanche",
+            "receita": "creme-de-pacoca-fit"
+          },
+          {
+            "momento": "jantar",
+            "receita": "salada-verde-com-frango"
+          }
+        ]
+      },
+      {
+        "dia": "sexta",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-queijo-de-frigideira-fitness"
+          },
+          {
+            "momento": "almoço",
+            "receita": "torta-de-frango-fit-de-liquidificador",
+            "nota": "O pote do congelador: passe para a geladeira na quinta à noite."
+          },
+          {
+            "momento": "lanche",
+            "receita": "muffin-de-frango-fit",
+            "nota": "O muffin do congelador: passe para a geladeira na quinta à noite."
+          },
+          {
+            "momento": "jantar",
+            "receita": "strogonoff-de-frango-fit",
+            "nota": "A porção guardada na quinta."
+          }
+        ]
+      },
+      {
+        "dia": "sábado",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-queijo-de-inhame",
+            "nota": "Rende 10 porções: guarde o que sobrar na geladeira para o café de domingo."
+          },
+          {
+            "momento": "almoço",
+            "receita": "quiche-de-palmito-fit"
+          },
+          {
+            "momento": "lanche",
+            "receita": "brigadeiro-fit-de-pasta-de-amendoim"
+          },
+          {
+            "momento": "jantar",
+            "receita": "quiche-de-palmito-fit",
+            "nota": "O que sobrou da quiche do almoço."
+          }
+        ]
+      },
+      {
+        "dia": "domingo",
+        "refeicoes": [
+          {
+            "momento": "café",
+            "receita": "pao-de-queijo-de-inhame",
+            "nota": "O que sobrou do sábado."
+          },
+          {
+            "momento": "almoço",
+            "receita": "massa-de-pizza-fit",
+            "nota": "Recheie como preferir: a receita não define o recheio."
+          },
+          {
+            "momento": "lanche",
+            "receita": "picole-de-frutas-vermelhas",
+            "nota": "Feito no sábado."
+          },
+          {
+            "momento": "jantar",
+            "receita": "salada-verde-com-frango"
+          }
+        ]
+      }
+    ],
+    "compras": [
+      {
+        "secao": "Carnes, peixes e ovos",
+        "itens": [
+          "Peito de frango para cozinhar e desfiar: o suficiente para a torta (a fonte não diz a quantidade), mais 70 g (muffins), 50 g (omelete) e o recheio do pão de segunda",
+          "Peito ou filé de frango: 500 g (strogonoff) e 250 g (salada verde)",
+          "Atum sem óleo: 2 latas (macarrão)",
+          "Ovos: 21 (9 receitas)"
+        ]
+      },
+      {
+        "secao": "Hortifrúti",
+        "itens": [
+          "Chuchus: 2 (suflê)",
+          "Alface-americana: 14 folhas (macarrão); alface romana: 2 pés (salada verde, que aparece 2 vezes)",
+          "Cenouras: 1 média (macarrão) e 1 pequena (muffins)",
+          "Cebola: 1 (muffins e quiche)",
+          "Tomates-cereja: ½ xícara picados (quiche), mais alguns para decorar os muffins",
+          "Alho: cerca de 5 dentes (quiche e molho da salada, 2 vezes)",
+          "Batata-doce: 1 (pizza) e 100 g (creme de paçoca)",
+          "Inhames: 2 (pão de queijo)",
+          "Limões: 2 (salada verde, 2 vezes)",
+          "Alecrim fresco (pizza)"
+        ]
+      },
+      {
+        "secao": "Congelados",
+        "itens": [
+          "Framboesas congeladas: 1 xícara; morangos congelados: 1 xícara (picolé)"
+        ]
+      },
+      {
+        "secao": "Laticínios",
+        "itens": [
+          "Iogurte natural: 170 g (torta), 250 g (gelatina) e 1 pote (creme de paçoca); 2 colheres de iogurte desnatado (pão de segunda, ou água)",
+          "Creme de ricota: 150 g (torta) e 1 pote light de 180 g (strogonoff)",
+          "Queijo parmesão ralado: 60 g (molho da salada, 2 vezes), mais 3 colheres de sopa (suflê e pão low carb) e um pouco para a torta",
+          "Requeijão: 2 colheres (pão low carb) e 2 colheres de sopa light (macarrão)",
+          "Queijo minas padrão: 100 g (pão de queijo de inhame)",
+          "Queijo cottage: 3 colheres (quiche), mais queijo ralado para finalizar",
+          "Queijo muçarela: 1 fatia (omelete)",
+          "Cream cheese ou outro queijo: 1 colher de sopa (pão de queijo de frigideira)",
+          "Leite: ½ xícara (suflê)",
+          "Margarina: 1 colher de sopa (suflê)"
+        ]
+      },
+      {
+        "secao": "Mercearia",
+        "itens": [
+          "Macarrão integral: 250 g; milho em lata: 1; maionese light: 80 g (macarrão)",
+          "Farinha de aveia: 1 xícara + 2 colheres de sopa (torta e suflê)",
+          "Aveia em flocos: 1 colher de sopa (muffins), 4 colheres de sopa de flocos finos (pão de sanduicheira) e 1 colher (pão de queijo de frigideira)",
+          "Farelo de aveia: 2 colheres (pão de segunda)",
+          "Farinha integral: ½ xícara (muffins)",
+          "Farinha de castanha: 200 g e farinha de amêndoas: 100 g (massa da quiche)",
+          "Farinha de quinoa: 1 xícara (pizza)",
+          "Flocão de milho: 3 colheres de sopa; tapioca: 1 colher de sopa (omelete)",
+          "Polvilho doce: 1½ xícara + 2 colheres de sopa; polvilho azedo: 1 xícara + 1 colher de sopa (2 pães de queijo)",
+          "Palmito: 1 xícara (quiche)",
+          "Chia: 1 colher de sopa + 1 colher de chá (2 pães)",
+          "Fermento químico em pó: 3 colheres de sopa + 1 colher de chá, mais 1 pitada (5 receitas)",
+          "Gelatina de morango light: 1 pacote de 12 g",
+          "Suco de uva: ½ xícara (picolé)",
+          "Pasta de amendoim: 3 colheres de sopa; whey protein de chocolate: 50 g; cacau em pó: 1 colher de sopa (brigadeiro)",
+          "Amendoim: 5 colheres de sopa moído (creme de paçoca), mais amendoim torrado e triturado para decorar e enrolar",
+          "Mel: 2 colheres de sopa (creme de paçoca)",
+          "Molho de tomate zero: 60 ml (strogonoff)",
+          "Croutons: 2 xícaras; mostarda e molho inglês (salada verde, 2 vezes)",
+          "Óleo: ½ xícara (pão de queijo de inhame) e 1 colher de sopa de óleo de girassol (muffins)",
+          "Azeite de oliva (bastante: o molho da salada leva 200 ml) e óleo de coco",
+          "Recheio da pizza, a seu gosto"
+        ]
+      },
+      {
+        "secao": "Temperos",
+        "itens": [
+          "Sal, pimenta-do-reino, páprica, ervas secas, orégano, tomilho e pimenta calabresa"
+        ]
+      }
+    ]
   }
 ]
