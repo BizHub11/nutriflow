@@ -20,6 +20,26 @@
     "amostra": false
   },
   {
+    "id": "almondega-de-grao-de-bico",
+    "titulo": "Almôndega de Grão-de-Bico",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 90,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína vegetal do grão-de-bico",
+      "Fibras do grão-de-bico",
+      "Vitamina A da cenoura"
+    ],
+    "resumo": [
+      "Cozinhe o grão-de-bico e bata com refogado, ovo e farinha de rosca.",
+      "Descanse a massa e modele as bolinhas.",
+      "Sele e termine no forno; sirva com molho de tomate."
+    ],
+    "foto": "fotos/almondega-de-grao-de-bico.jpg",
+    "amostra": false
+  },
+  {
     "id": "almondegas-de-frango-fit-com-aveia",
     "titulo": "Almôndegas de Frango Fit com Aveia",
     "categoria": "salgadas",
@@ -324,6 +344,26 @@
       "Asse a 190 °C por 25 minutos, virando na metade."
     ],
     "foto": "fotos/bolinho-de-quinoa.jpg",
+    "amostra": false
+  },
+  {
+    "id": "bolo-de-banana-sem-farinha-e-sem-acucar",
+    "titulo": "Bolo de Banana sem Farinha e sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras da aveia",
+      "Potássio da banana",
+      "Proteína dos ovos"
+    ],
+    "resumo": [
+      "Bata ovos, óleo, banana e uvas-passas.",
+      "Misture com aveia, fermento e canela.",
+      "Asse em forno médio por 30 minutos."
+    ],
+    "foto": "fotos/bolo-de-banana-sem-farinha-e-sem-acucar.jpg",
     "amostra": false
   },
   {
@@ -1141,6 +1181,26 @@
       "Gratine com parmesão a 200 °C."
     ],
     "foto": "fotos/escondidinho-com-batata-doce.jpg",
+    "amostra": false
+  },
+  {
+    "id": "escondidinho-de-frango-fit",
+    "titulo": "Escondidinho de Frango Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 45,
+    "tempoAtivo": 5,
+    "nutrientes": [
+      "Proteína do frango",
+      "Proteína do ovo",
+      "Cálcio do iogurte e da mussarela"
+    ],
+    "resumo": [
+      "Misture o frango desfiado com molho, temperos e milho.",
+      "Cubra com um creme de iogurte e ovo.",
+      "Finalize com mussarela e gratine no forno."
+    ],
+    "foto": "fotos/escondidinho-de-frango-fit.jpg",
     "amostra": false
   },
   {
@@ -2094,6 +2154,26 @@
     "amostra": false
   },
   {
+    "id": "pao-de-queijo-de-inhame",
+    "titulo": "Pão de Queijo de Inhame",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 40,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Fibras do inhame",
+      "Fibras da chia",
+      "Cálcio do queijo"
+    ],
+    "resumo": [
+      "Misture os polvilhos com queijo, sal e óleo.",
+      "Junte água, purê de inhame e chia.",
+      "Modele bolinhas e asse a 200 °C."
+    ],
+    "foto": "fotos/pao-de-queijo-de-inhame.jpg",
+    "amostra": false
+  },
+  {
     "id": "pao-de-queijo-fit-de-tapioca",
     "titulo": "Pão de Queijo Fit de Tapioca",
     "categoria": "salgadas",
@@ -2698,6 +2778,26 @@
     "amostra": false
   },
   {
+    "id": "salada-verde-com-frango",
+    "titulo": "Salada Verde com Frango",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína do frango",
+      "Fibras da alface",
+      "Gorduras boas do azeite"
+    ],
+    "resumo": [
+      "Tempere e doure o peito de frango; fatie.",
+      "Bata o molho de limão, mostarda e parmesão com azeite.",
+      "Monte com alface romana e croutons."
+    ],
+    "foto": "fotos/salada-verde-com-frango.jpg",
+    "amostra": false
+  },
+  {
     "id": "salgadinho-fit-de-batata-doce-com-frango-e-queijo",
     "titulo": "Salgadinho Fit de Batata-Doce com Frango e Queijo",
     "categoria": "salgadas",
@@ -2915,6 +3015,26 @@
       "Sirva na hora ou congele para firmar."
     ],
     "foto": "fotos/sorvete-fit-de-banana-com-pasta-de-amendoim.jpg",
+    "amostra": false
+  },
+  {
+    "id": "strogonoff-de-frango-fit",
+    "titulo": "Strogonoff de Frango Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 20,
+    "tempoAtivo": null,
+    "nutrientes": [
+      "Proteína do frango",
+      "Cálcio da ricota",
+      "Licopeno do tomate"
+    ],
+    "resumo": [
+      "Tempere o frango em pedaços com sal, ervas e páprica.",
+      "Doure na frigideira.",
+      "Finalize com creme de ricota e molho de tomate."
+    ],
+    "foto": "fotos/strogonoff-de-frango-fit.jpg",
     "amostra": false
   },
   {

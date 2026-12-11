@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { criarD1Falso } from './apoio/d1-falso.js';
 import { PRODUTOS_KIWIFY } from '../servidor/produtos.js';
@@ -197,11 +198,12 @@ test('sair: apaga a sessão e o cookie', async () => {
   assert.equal(await contar(env, 'sessoes'), 0);
 });
 
-test('receitas: venda desligada e sem cookie -> 200 com 154 itens', async () => {
+test('receitas: venda desligada e sem cookie -> 200 com todas as receitas', async () => {
   const env = ambiente({ VENDA_LIGADA: 'nao' });
   const r = await receitas.onRequestGet({ request: new Request('https://x.test/api/receitas'), env });
   assert.equal(r.status, 200);
-  assert.equal((await r.json()).length, 154);
+  const total = JSON.parse(readFileSync(new URL('../dados/receitas.json', import.meta.url), 'utf8')).length;
+  assert.equal((await r.json()).length, total);
   assert.equal(r.headers.get('Cache-Control'), 'private, no-store');
 });
 

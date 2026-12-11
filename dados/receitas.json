@@ -44,6 +44,67 @@
     "origemPreparo": "nutriflow"
   },
   {
+    "id": "almondega-de-grao-de-bico",
+    "titulo": "Almôndega de Grão-de-Bico",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 90,
+    "tempoAtivo": null,
+    "rendimento": "6 porções",
+    "nutrientes": [
+      "Proteína vegetal do grão-de-bico",
+      "Fibras do grão-de-bico",
+      "Vitamina A da cenoura"
+    ],
+    "ingredientes": [
+      "1 xícara de grão-de-bico",
+      "2 colheres (sopa) de azeite",
+      "1/2 cebola",
+      "2 dentes de alho",
+      "Sal a gosto",
+      "Pimenta-do-reino a gosto",
+      "1 colher (chá) de cominho em pó",
+      "1/2 xícara de cenoura",
+      "1 ovo",
+      "1 xícara de farinha de rosca",
+      "1/4 de xícara de cheiro-verde"
+    ],
+    "utensilios": [
+      "Panela de pressão",
+      "Panela",
+      "Processador",
+      "Travessa que vá ao forno"
+    ],
+    "antesDeComecar": "Deixe o grão-de-bico de molho por 12 horas (esse tempo não entra no total). A massa ainda descansa 1 hora na geladeira.",
+    "calor": "Pressão por 20 min; massa 1 h na geladeira; seladas no azeite e forno a 200 °C por cerca de 10 min",
+    "passos": [
+      "Cozinhe o grão-de-bico já demolhado por 20 minutos na panela de pressão e escorra.",
+      "Aqueça o azeite numa panela e refogue a cebola e o alho.",
+      "Junte o sal, a pimenta-do-reino, o cominho e a cenoura.",
+      "Passe o refogado para o processador e junte o grão-de-bico, o ovo, a farinha de rosca e o cheiro-verde.",
+      "Bata até formar uma massa lisa.",
+      "Leve a massa à geladeira por 1 hora.",
+      "Faça bolinhas e sele numa panela com azeite.",
+      "Passe para uma travessa e asse no forno preaquecido a 200 °C por cerca de 10 minutos.",
+      "Sirva com molho de tomate."
+    ],
+    "resumo": [
+      "Cozinhe o grão-de-bico e bata com refogado, ovo e farinha de rosca.",
+      "Descanse a massa e modele as bolinhas.",
+      "Sele e termine no forno; sirva com molho de tomate."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/300407-almondega-de-grao-de-bico.html"
+    },
+    "foto": "fotos/almondega-de-grao-de-bico.jpg",
+    "descricaoFoto": "Golden chickpea meatballs in red tomato sauce in a shallow dish, sprinkled with chopped parsley, a small bowl of cooked chickpeas nearby.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "almondegas-de-frango-fit-com-aveia",
     "titulo": "Almôndegas de Frango Fit com Aveia",
     "categoria": "salgadas",
@@ -685,6 +746,57 @@
     "descricaoFoto": "Golden baked quinoa patties with visible grated carrot and green leek, on a plate with a small salad.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "bolo-de-banana-sem-farinha-e-sem-acucar",
+    "titulo": "Bolo de Banana sem Farinha e sem Açúcar",
+    "categoria": "doces",
+    "momento": "lanche",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "rendimento": "15 porções",
+    "nutrientes": [
+      "Fibras da aveia",
+      "Potássio da banana",
+      "Proteína dos ovos"
+    ],
+    "ingredientes": [
+      "4 bananas",
+      "1 xícara de uvas-passas",
+      "3 ovos",
+      "1/3 de xícara de óleo",
+      "2 xícaras de aveia",
+      "2 colheres de fermento",
+      "Canela a gosto"
+    ],
+    "utensilios": [
+      "Liquidificador",
+      "Tigela",
+      "Assadeira untada"
+    ],
+    "antesDeComecar": "Unte a assadeira e preaqueça o forno em temperatura média.",
+    "calor": "Forno médio por 30 minutos (a fonte não diz os graus)",
+    "passos": [
+      "No liquidificador, bata os ovos, o óleo, as bananas e as uvas-passas.",
+      "Numa tigela, misture a aveia, o fermento e a canela.",
+      "Junte a mistura seca à massa batida e misture.",
+      "Despeje na assadeira untada e asse em forno médio por 30 minutos."
+    ],
+    "resumo": [
+      "Bata ovos, óleo, banana e uvas-passas.",
+      "Misture com aveia, fermento e canela.",
+      "Asse em forno médio por 30 minutos."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/173267-bolo-diet-de-banana-sem-farinha-e-sem-acucar.html"
+    },
+    "foto": "fotos/bolo-de-banana-sem-farinha-e-sem-acucar.jpg",
+    "descricaoFoto": "Moist oat and banana cake cut into squares in a baking pan, raisins visible in the crumb, a ripe banana and a cinnamon stick beside it.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "bolo-de-chocolate-com-farinha-de-amendoas",
@@ -2472,6 +2584,62 @@
     "descricaoFoto": "A ramekin of sweet potato mash baked with golden parmesan crust, a spoonful scooped out showing ground beef underneath.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "escondidinho-de-frango-fit",
+    "titulo": "Escondidinho de Frango Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 45,
+    "tempoAtivo": 5,
+    "rendimento": "2 porções",
+    "nutrientes": [
+      "Proteína do frango",
+      "Proteína do ovo",
+      "Cálcio do iogurte e da mussarela"
+    ],
+    "ingredientes": [
+      "1 xícara (chá) de frango cozido, desfiado e refogado (150 g)",
+      "2 colheres (sopa) de molho de tomate (30 g)",
+      "1/2 colher (chá) de páprica",
+      "1/2 colher (chá) de orégano",
+      "Cebolinha a gosto",
+      "3 colheres (sopa) de milho (35 g)",
+      "1/2 xícara (chá) de iogurte natural desnatado (140 g)",
+      "1 ovo",
+      "50 g de mussarela light",
+      "1 pitada de sal"
+    ],
+    "utensilios": [
+      "2 tigelas",
+      "Refratário pequeno",
+      "Ralador"
+    ],
+    "antesDeComecar": "Se o frango ainda não estiver pronto, cozinhe e desfie com dois garfos. Rale a mussarela e preaqueça o forno a 180 °C.",
+    "calor": "Forno a 180 °C por cerca de 40 minutos, até gratinar",
+    "passos": [
+      "Preaqueça o forno a 180 °C e rale a mussarela.",
+      "Numa tigela, misture o frango com o molho de tomate, a páprica, o orégano, a cebolinha e o milho.",
+      "Espalhe essa mistura no fundo do refratário.",
+      "Em outra tigela, bata o ovo com o iogurte e a pitada de sal até virar um creme liso.",
+      "Despeje o creme sobre o frango, cobrindo tudo.",
+      "Cubra com a mussarela e asse por cerca de 40 minutos, até gratinar."
+    ],
+    "resumo": [
+      "Misture o frango desfiado com molho, temperos e milho.",
+      "Cubra com um creme de iogurte e ovo.",
+      "Finalize com mussarela e gratine no forno."
+    ],
+    "substituicoes": "Troque o milho por ervilha, ou deixe sem. Dá para fazer com carne de panela desfiada.",
+    "dica": "Sirva com salada fresca ou legumes assados.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/escondidinho-de-frango-fit/"
+    },
+    "foto": "fotos/escondidinho-de-frango-fit.jpg",
+    "descricaoFoto": "Chicken casserole in a small ceramic baking dish with a golden bubbly melted mozzarella top, one portion scooped out showing shredded chicken with corn underneath, chopped chives nearby.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "esfiha-aberta-fit",
@@ -4356,6 +4524,58 @@
     "origemPreparo": "nutriflow"
   },
   {
+    "id": "pao-de-queijo-de-inhame",
+    "titulo": "Pão de Queijo de Inhame",
+    "categoria": "salgadas",
+    "momento": "café",
+    "tempoTotal": 40,
+    "tempoAtivo": null,
+    "rendimento": "10 porções",
+    "nutrientes": [
+      "Fibras do inhame",
+      "Fibras da chia",
+      "Cálcio do queijo"
+    ],
+    "ingredientes": [
+      "1 e 1/2 xícara de polvilho doce",
+      "1 xícara de polvilho azedo",
+      "100 g de queijo minas padrão",
+      "Sal a gosto",
+      "1/2 xícara de óleo",
+      "1/2 xícara de água",
+      "2 inhames cozidos e amassados como purê",
+      "1 colher (sopa) de chia"
+    ],
+    "utensilios": [
+      "Tigela grande",
+      "Forma untada com óleo"
+    ],
+    "antesDeComecar": "Cozinhe os inhames e amasse como um purê antes de começar.",
+    "calor": "Forno preaquecido a 200 °C por cerca de 30 minutos",
+    "passos": [
+      "Numa tigela, misture o polvilho doce, o polvilho azedo, o queijo, o sal e o óleo.",
+      "Junte a água, o purê de inhame e a chia.",
+      "Misture até formar uma massa lisa.",
+      "Faça bolinhas e coloque numa forma untada com óleo.",
+      "Asse no forno preaquecido a 200 °C por cerca de 30 minutos."
+    ],
+    "resumo": [
+      "Misture os polvilhos com queijo, sal e óleo.",
+      "Junte água, purê de inhame e chia.",
+      "Modele bolinhas e asse a 200 °C."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/301005-pao-de-queijo-de-inhame.html"
+    },
+    "foto": "fotos/pao-de-queijo-de-inhame.jpg",
+    "descricaoFoto": "Brazilian pao de queijo: small bite-size round cheese puffs with a crackly uneven golden crust, piled in a small ceramic bowl on a light wooden table, one torn open showing a soft stretchy white cheesy inside with a few tiny black chia seeds, a small wedge of white fresh cheese beside it.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "pao-de-queijo-fit-de-tapioca",
     "titulo": "Pão de Queijo Fit de Tapioca",
     "categoria": "salgadas",
@@ -5730,6 +5950,64 @@
     "origemPreparo": "nutriflow"
   },
   {
+    "id": "salada-verde-com-frango",
+    "titulo": "Salada Verde com Frango",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 30,
+    "tempoAtivo": null,
+    "rendimento": "",
+    "nutrientes": [
+      "Proteína do frango",
+      "Fibras da alface",
+      "Gorduras boas do azeite"
+    ],
+    "ingredientes": [
+      "1 alface romana",
+      "1 xícara de croutons",
+      "Frango: 250 g de peito de frango",
+      "Frango: sal e pimenta-do-reino a gosto",
+      "Frango: 1 fio de azeite",
+      "Molho: suco de 1 limão",
+      "Molho: 1 colher (chá) de mostarda",
+      "Molho: 1 colher (chá) de molho inglês",
+      "Molho: 30 g de parmesão ralado",
+      "Molho: 2 dentes de alho",
+      "Molho: sal e pimenta-do-reino a gosto",
+      "Molho: 200 ml de azeite"
+    ],
+    "utensilios": [
+      "Frigideira",
+      "Liquidificador",
+      "Tábua e faca"
+    ],
+    "antesDeComecar": "Lave e seque bem as folhas de alface.",
+    "calor": "Frigideira com um fio de azeite para o frango",
+    "passos": [
+      "Tempere o peito de frango com sal e pimenta-do-reino.",
+      "Cozinhe numa frigideira com um fio de azeite.",
+      "Fatie o frango e reserve.",
+      "Para o molho, bata no liquidificador o suco de limão, a mostarda, o molho inglês, o parmesão, o alho, o sal e a pimenta.",
+      "Com o liquidificador ligado, junte o azeite aos poucos até o molho engrossar.",
+      "Sirva a alface com o frango fatiado, os croutons e o molho."
+    ],
+    "resumo": [
+      "Tempere e doure o peito de frango; fatie.",
+      "Bata o molho de limão, mostarda e parmesão com azeite.",
+      "Monte com alface romana e croutons."
+    ],
+    "substituicoes": "",
+    "dica": null,
+    "fonte": {
+      "nome": "TudoGostoso",
+      "url": "https://www.tudogostoso.com.br/receita/300030-salada-verde-com-frango.html"
+    },
+    "foto": "fotos/salada-verde-com-frango.jpg",
+    "descricaoFoto": "Fresh romaine lettuce salad topped with sliced golden grilled chicken breast, croutons and shaved parmesan, a small jar of creamy lemon dressing and a halved lemon beside it.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
+  },
+  {
     "id": "salgadinho-fit-de-batata-doce-com-frango-e-queijo",
     "titulo": "Salgadinho Fit de Batata-Doce com Frango e Queijo",
     "categoria": "salgadas",
@@ -6213,6 +6491,58 @@
     "descricaoFoto": "Scoops of creamy banana nice cream swirled with peanut butter in a bowl.",
     "adicionadaEm": null,
     "origemPreparo": "nutriflow"
+  },
+  {
+    "id": "strogonoff-de-frango-fit",
+    "titulo": "Strogonoff de Frango Fit",
+    "categoria": "salgadas",
+    "momento": "almoço/jantar",
+    "tempoTotal": 20,
+    "tempoAtivo": null,
+    "rendimento": "4 porções",
+    "nutrientes": [
+      "Proteína do frango",
+      "Cálcio da ricota",
+      "Licopeno do tomate"
+    ],
+    "ingredientes": [
+      "500 g de peito ou filé de frango",
+      "1 e 1/2 colher (chá) de páprica (ou a gosto)",
+      "1 colher (chá) de sal (ou a gosto)",
+      "1 colher (chá) de ervas secas (ou a gosto)",
+      "1 pote de creme de ricota light (180 g)",
+      "1/4 de xícara (chá) de molho de tomate zero (60 ml)"
+    ],
+    "utensilios": [
+      "Tábua e faca",
+      "Tigela",
+      "Frigideira grande"
+    ],
+    "antesDeComecar": "Corte o frango em pedaços do mesmo tamanho para dourarem por igual.",
+    "calor": "Frigideira em fogo médio para alto, até o frango dourar",
+    "passos": [
+      "Corte o frango em pedaços e coloque numa tigela.",
+      "Tempere com o sal, as ervas secas e a páprica, mexendo até todos os pedaços pegarem o tempero.",
+      "Leve a frigideira ao fogo médio para alto, junte o frango e mexa até dourar.",
+      "Acrescente o creme de ricota light e misture.",
+      "Junte o molho de tomate zero e mexa até o creme ganhar a cor rosada do strogonoff.",
+      "Sirva com arroz e batata palha."
+    ],
+    "resumo": [
+      "Tempere o frango em pedaços com sal, ervas e páprica.",
+      "Doure na frigideira.",
+      "Finalize com creme de ricota e molho de tomate."
+    ],
+    "substituicoes": "No lugar do molho pronto, use tomates frescos ou pelados. Para mais receita: 2 potes (400 g) de creme de ricota para cada 1 kg de frango.",
+    "dica": "Para um sabor mais picante, junte 1 colher (sopa) de mostarda Dijon; 2 colheres (sopa) de vinho branco no fim do cozimento do frango também vão bem.",
+    "fonte": {
+      "nome": "Receiteria",
+      "url": "https://www.receiteria.com.br/receita/strogonoff-de-frango-fit/"
+    },
+    "foto": "fotos/strogonoff-de-frango-fit.jpg",
+    "descricaoFoto": "Creamy pink chicken stroganoff with tender chicken pieces in a white bowl, served next to white rice, a small dish of paprika and fresh herbs nearby.",
+    "adicionadaEm": "2026-12-11",
+    "origemPreparo": "fonte"
   },
   {
     "id": "suco-verde-com-ora-pro-nobis",
