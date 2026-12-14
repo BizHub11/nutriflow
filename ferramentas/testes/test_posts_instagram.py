@@ -118,3 +118,48 @@ class TestTextos(unittest.TestCase):
         self.assertIn("Pronta em 4 h", pi.legenda(receita("a", tempoTotal=240), False))
         self.assertIn("Pronta em 1 h 5 min", pi.legenda(receita("a", tempoTotal=65), False))
         self.assertIn("Pronta em 20 min", pi.legenda(receita("a"), False))
+
+
+class TestPaginas(unittest.TestCase):
+    SITE = Path("/tmp/site-falso")
+
+    def test_tres_paginas(self):
+        paginas = pi.paginas_html(receita("a"), False, self.SITE)
+        self.assertEqual(len(paginas), 3)
+        for p in paginas:
+            self.assertIn("1080px", p)
+            self.assertIn("1350px", p)
+
+    def test_escapa_texto(self):
+        r = receita("a", ingredientes=["Sal & <pimenta>"])
+        pagina = pi.paginas_html(r, False, self.SITE)[1]
+        self.assertIn("Sal &amp; &lt;pimenta&gt;", pagina)
+        self.assertNotIn("<pimenta>", pagina)
+
+    def test_titulo_longo_usa_fonte_menor(self):
+        r = receita("a", titulo="X" * 45)
+        self.assertIn("titulo-pequeno", pi.paginas_html(r, False, self.SITE)[0])
+        self.assertIn("titulo-grande", pi.paginas_html(receita("a"), False, self.SITE)[0])
+
+    def test_sem_preparo_quando_nao_completa(self):
+        for p in pi.paginas_html(receita("a"), False, self.SITE):
+            self.assertNotIn("Bata tudo muito bem.", p)
+            self.assertNotIn("Bata e asse.", p)
+
+    def test_resumo_quando_completa(self):
+        pagina = pi.paginas_html(receita("a", amostra=True), True, self.SITE)[2]
+        self.assertIn("Bata e asse.", pagina)
+        self.assertIn("Em resumo", pagina)
+
+    def test_fechamento_convida_para_o_app(self):
+        pagina = pi.paginas_html(receita("a"), False, self.SITE)[2]
+        self.assertIn("Modo de preparo completo no app FitCulinary", pagina)
+        self.assertIn("Link na bio", pagina)
+
+    def test_foto_da_receita(self):
+        pagina = pi.paginas_html(receita("a"), False, self.SITE)[0]
+        self.assertIn((self.SITE / "fotos/a.jpg").as_uri(), pagina)
+
+    def test_ingredientes_que_sobram(self):
+        r = receita("a", ingredientes=[f"item {i}" for i in range(15)])
+        self.assertIn("e mais 3 no app", pi.paginas_html(r, False, self.SITE)[1])
