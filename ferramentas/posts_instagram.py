@@ -9,8 +9,23 @@ Uso:
   python3 -m ferramentas.posts_instagram pacote [--dias 14] [--inicio AAAA-MM-DD]
   python3 -m ferramentas.posts_instagram confirmar rascunhos/instagram/<data>
 """
+import argparse
 import datetime
+import json
+import shutil
+import subprocess
+import sys
+import tempfile
 from html import escape as _e
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+RECEITAS = RAIZ / "dados" / "receitas.json"
+POSTADOS = RAIZ / "dados" / "instagram-postados.json"
+PASTA_SITE = RAIZ / "site"
+PASTA_SAIDA = RAIZ / "rascunhos" / "instagram"
+CHROME = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
+HORARIO = "12:00"
 
 FOTOS_RESERVA = ("fotos/_padrao-salgadas.webp", "fotos/_padrao-doces.webp")
 INTERVALO_AMOSTRA = 7
@@ -199,3 +214,99 @@ def paginas_html(receita, completa, pasta_site):
         f'<div class="rodape"><span></span>{MARCA}</div></div>'
     )
     return [capa, ingredientes, fechamento]
+
+
+# ---------- Fotografar, montar o pacote e confirmar ----------
+
+def fotografar(html, destino):
+    """Desenha o HTML no Chrome sem janela (1080 x 1350) e grava um JPEG em `destino`."""
+    if not Path(CHROME).exists():
+        raise SystemExit("Chrome não encontrado: instale o Google Chrome para gerar as imagens.")
+    with tempfile.TemporaryDirectory() as tmp:
+        pagina, png = Path(tmp) / "pagina.html", Path(tmp) / "imagem.png"
+        pagina.write_text(html, encoding="utf-8")
+        subprocess.run([str(CHROME), "--headless=new", "--disable-gpu", "--hide-scrollbars",
+                        "--force-device-scale-factor=1", "--window-size=1080,1350",
+                        "--virtual-time-budget=5000", f"--screenshot={png}", pagina.as_uri()],
+                       check=True, capture_output=True, timeout=120)
+        subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "85", str(png),
+                        "--out", str(destino)], check=True, capture_output=True)
+
+
+def montar_pacote(receitas, postados, dias, inicio, pasta_saida, pasta_site, fotografar=fotografar):
+    """Gera rascunhos/instagram/<inicio>/ com uma pasta por dia e o agenda.txt.
+
+    Monta tudo numa pasta temporária e só põe no lugar no fim: nunca fica pacote pela metade.
+    Não mexe no registro de postados (isso é do `confirmar`).
+    """
+    pasta_saida = Path(pasta_saida)
+    final = pasta_saida / inicio.isoformat()
+    if final.exists():
+        raise SystemExit(f"Já existe um pacote em {final}: apague a pasta ou escolha outra data (--inicio).")
+    por_id = {r["id"]: r for r in receitas}
+    escolhas = escolher(receitas, postados, dias, inicio)
+    pasta_saida.mkdir(parents=True, exist_ok=True)
+    tmp = Path(tempfile.mkdtemp(prefix=".gerando-", dir=pasta_saida))
+    try:
+        agenda = []
+        for n, item in enumerate(escolhas, 1):
+            r = por_id[item["id"]]
+            nome = f"{n:02d}-{r['id']}"
+            dia = tmp / nome
+            dia.mkdir()
+            for i, html in enumerate(paginas_html(r, item["completa"], Path(pasta_site)), 1):
+                fotografar(html, dia / f"{i}.jpg")
+            (dia / "legenda.txt").write_text(legenda(r, item["completa"]), encoding="utf-8")
+            agenda.append(f"{item['data']} {HORARIO}  {r['titulo']}  ({nome})")
+        (tmp / "agenda.txt").write_text("\n".join(agenda) + "\n", encoding="utf-8")
+        tmp.rename(final)
+    except BaseException:
+        shutil.rmtree(tmp, ignore_errors=True)
+        raise
+    return final
+
+
+def confirmar(pasta, arquivo_postados):
+    """Marca no registro as receitas do agenda.txt do pacote. Devolve quantas entraram."""
+    registro = json.loads(Path(arquivo_postados).read_text(encoding="utf-8"))
+    ja = {(p["id"], p["data"]) for p in registro}
+    novos = 0
+    for linha in (Path(pasta) / "agenda.txt").read_text(encoding="utf-8").splitlines():
+        if not linha.strip():
+            continue
+        data = linha.split()[0]
+        id_ = linha.rsplit("(", 1)[1].rstrip(")").split("-", 1)[1]
+        if (id_, data) not in ja:
+            registro.append({"id": id_, "data": data})
+            ja.add((id_, data))
+            novos += 1
+    registro.sort(key=lambda p: (p["data"], p["id"]))
+    Path(arquivo_postados).write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n",
+                                      encoding="utf-8")
+    return novos
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(prog="python3 -m ferramentas.posts_instagram")
+    sub = parser.add_subparsers(dest="comando", required=True)
+    p = sub.add_parser("pacote", help="gera um pacote de posts para agendar")
+    p.add_argument("--dias", type=int, default=14)
+    p.add_argument("--inicio", type=datetime.date.fromisoformat,
+                   default=datetime.date.today() + datetime.timedelta(days=1))
+    c = sub.add_parser("confirmar", help="marca como postadas as receitas de um pacote agendado")
+    c.add_argument("pasta", type=Path)
+    args = parser.parse_args(argv)
+
+    if args.comando == "pacote":
+        receitas = json.loads(RECEITAS.read_text(encoding="utf-8"))
+        postados = json.loads(POSTADOS.read_text(encoding="utf-8"))
+        pasta = montar_pacote(receitas, postados, args.dias, args.inicio, PASTA_SAIDA, PASTA_SITE)
+        total = len([d for d in pasta.iterdir() if d.is_dir()])
+        print(f"pacote: {total} dias em {pasta}")
+    else:
+        novos = confirmar(args.pasta, POSTADOS)
+        print(f"confirmado: {novos} receitas marcadas como postadas")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

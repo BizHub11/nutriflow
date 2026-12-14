@@ -163,3 +163,60 @@ class TestPaginas(unittest.TestCase):
     def test_ingredientes_que_sobram(self):
         r = receita("a", ingredientes=[f"item {i}" for i in range(15)])
         self.assertIn("e mais 3 no app", pi.paginas_html(r, False, self.SITE)[1])
+
+
+def fotografar_falso(html, destino):
+    destino.write_bytes(b"jpg")
+
+
+class TestPacote(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.saida = self.tmp / "instagram"
+        self.registro = self.tmp / "postados.json"
+        self.registro.write_text("[]\n", encoding="utf-8")
+        self.rs = [receita("a"), receita("b", "doces")]
+
+    def montar(self, dias=2):
+        return pi.montar_pacote(self.rs, [], dias, INICIO, self.saida, self.tmp, fotografar=fotografar_falso)
+
+    def test_pacote_cria_pastas_e_agenda(self):
+        pasta = self.montar()
+        self.assertEqual(pasta, self.saida / "2026-12-15")
+        dias = sorted(p.name for p in pasta.iterdir() if p.is_dir())
+        self.assertEqual(dias, ["01-a", "02-b"])
+        for d in dias:
+            for nome in ("1.jpg", "2.jpg", "3.jpg", "legenda.txt"):
+                self.assertTrue((pasta / d / nome).exists(), f"{d}/{nome}")
+        linhas = (pasta / "agenda.txt").read_text(encoding="utf-8").strip().splitlines()
+        self.assertEqual(len(linhas), 2)
+        self.assertTrue(linhas[0].startswith("2026-12-15 12:00"))
+        self.assertIn("(01-a)", linhas[0])
+
+    def test_pacote_nao_mexe_no_registro(self):
+        self.montar()
+        self.assertEqual(self.registro.read_text(encoding="utf-8"), "[]\n")
+
+    def test_confirmar_grava(self):
+        pasta = self.montar()
+        self.assertEqual(pi.confirmar(pasta, self.registro), 2)
+        dados = json.loads(self.registro.read_text(encoding="utf-8"))
+        self.assertEqual(dados, [{"id": "a", "data": "2026-12-15"}, {"id": "b", "data": "2026-12-16"}])
+
+    def test_confirmar_duas_vezes(self):
+        pasta = self.montar()
+        pi.confirmar(pasta, self.registro)
+        self.assertEqual(pi.confirmar(pasta, self.registro), 0)
+        self.assertEqual(len(json.loads(self.registro.read_text(encoding="utf-8"))), 2)
+
+    def test_sem_chrome_para_com_mensagem(self):
+        with mock.patch.object(pi, "CHROME", self.tmp / "nao-existe"):
+            with self.assertRaises(SystemExit) as erro:
+                pi.montar_pacote(self.rs, [], 2, INICIO, self.saida, self.tmp)
+        self.assertIn("Chrome não encontrado", str(erro.exception))
+        self.assertFalse((self.saida / "2026-12-15").exists())
+
+    def test_pacote_existente_nao_e_apagado(self):
+        self.montar()
+        with self.assertRaises(SystemExit):
+            self.montar()
