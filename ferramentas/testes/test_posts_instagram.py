@@ -70,7 +70,14 @@ class TestEscolher(unittest.TestCase):
     def test_evita_mesmo_momento_seguido(self):
         rs = [receita("a", momento="café"), receita("b", momento="café"), receita("c", momento="lanche")]
         saida = pi.escolher(rs, [], 2, INICIO)
-        self.assertEqual([d["id"] for d in saida], ["a", "c"])
+        momentos = [next(r["momento"] for r in rs if r["id"] == d["id"]) for d in saida]
+        self.assertNotEqual(momentos[0], momentos[1])
+
+    def test_ordem_misturada_e_fixa(self):
+        rs = [receita(c) for c in "abcdefghijklmnopqrstuvwxyz"]
+        uma = [d["id"] for d in pi.escolher(rs, [], 5, INICIO)]
+        self.assertNotEqual(uma, list("abcde"))
+        self.assertEqual(uma, [d["id"] for d in pi.escolher(list(reversed(rs)), [], 5, INICIO)])
 
     def test_nunca_postada_vale_mais_que_alternar(self):
         rs = [receita("a"), receita("b"), receita("z", "doces")]
@@ -159,6 +166,11 @@ class TestPaginas(unittest.TestCase):
     def test_foto_da_receita(self):
         pagina = pi.paginas_html(receita("a"), False, self.SITE)[0]
         self.assertIn((self.SITE / "fotos/a.jpg").as_uri(), pagina)
+
+    def test_poucos_ingredientes_letra_maior(self):
+        self.assertIn('class="lista curta"', pi.paginas_html(receita("a"), False, self.SITE)[1])
+        r = receita("a", ingredientes=[f"item {i}" for i in range(9)])
+        self.assertIn('<ul class="lista">', pi.paginas_html(r, False, self.SITE)[1])
 
     def test_ingredientes_que_sobram(self):
         r = receita("a", ingredientes=[f"item {i}" for i in range(15)])

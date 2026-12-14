@@ -11,6 +11,7 @@ Uso:
 """
 import argparse
 import datetime
+import hashlib
 import json
 import shutil
 import subprocess
@@ -44,7 +45,8 @@ def escolher(receitas, postados, dias, inicio):
     restantes = [r for r in receitas if r.get("foto") not in FOTOS_RESERVA]
 
     def base(r):
-        return (r["id"] in ultima, ultima.get(r["id"], ""), r["id"])
+        # Desempate por um "embaralhar" fixo do id: dá variedade sem sorteio (mesmo resultado sempre).
+        return (r["id"] in ultima, ultima.get(r["id"], ""), hashlib.sha1(r["id"].encode()).hexdigest())
 
     def amostra_nova(r):
         return r.get("amostra") is True and r["id"] not in ultima
@@ -75,6 +77,7 @@ def escolher(receitas, postados, dias, inicio):
     return saida
 
 LIMITE_INGREDIENTES = 12
+LISTA_CURTA = 7
 HASHTAGS = "#receitasfit #comidadeverdade #receitasaudavel #fitculinary"
 
 
@@ -152,6 +155,9 @@ html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#fff;co
 .lista{list-style:none;margin:0;padding:0;font-size:35px;line-height:1.3}
 .lista li{position:relative;padding-left:44px;margin-bottom:16px}
 .lista li::before{content:"";position:absolute;left:4px;top:15px;width:16px;height:16px;border-radius:50%;background:#d62b21}
+.lista.curta{font-size:44px;line-height:1.3}
+.lista.curta li{margin-bottom:24px}
+.lista.curta li::before{top:20px;width:18px;height:18px}
 .mais{font:600 34px/1.3 Figtree,sans-serif;color:#6a4a3c;margin-top:6px}
 .rodape{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .rodape .selos{display:flex;gap:16px;flex-wrap:wrap}
@@ -192,13 +198,14 @@ def paginas_html(receita, completa, pasta_site):
 
     itens, resto = ingredientes_para_imagem(receita)
     lista = "".join(f"<li>{_e(i)}</li>" for i in itens)
+    classe_lista = "lista curta" if len(itens) <= LISTA_CURTA else "lista"
     mais = f'<div class="mais">e mais {resto} no app</div>' if resto else ""
     selos = f'<span class="selo">⏱ {_e(tempo)}</span>'
     if receita.get("rendimento"):
         selos += f'<span class="selo">{_e(receita["rendimento"])}</span>'
     ingredientes = _doc(
         f'<div class="pagina"><h1 class="t">Ingredientes</h1><div class="sub">{_e(titulo)}</div>'
-        f'<ul class="lista">{lista}</ul>{mais}'
+        f'<ul class="{classe_lista}">{lista}</ul>{mais}'
         f'<div class="rodape"><div class="selos">{selos}</div>{MARCA}</div></div>'
     )
 
