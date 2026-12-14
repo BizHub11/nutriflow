@@ -76,3 +76,45 @@ class TestEscolher(unittest.TestCase):
         rs = [receita("a"), receita("b"), receita("z", "doces")]
         saida = pi.escolher(rs, [{"id": "z", "data": "2026-12-01"}], 2, INICIO)
         self.assertEqual([d["id"] for d in saida], ["a", "b"])
+
+
+class TestTextos(unittest.TestCase):
+    def test_ingredientes_corta_em_12(self):
+        r = receita("a", ingredientes=[f"item {i}" for i in range(15)])
+        itens, resto = pi.ingredientes_para_imagem(r)
+        self.assertEqual(len(itens), 12)
+        self.assertEqual(resto, 3)
+
+    def test_ingredientes_poucos(self):
+        r = receita("a", ingredientes=["a", "b", "c", "d"])
+        self.assertEqual(pi.ingredientes_para_imagem(r), (["a", "b", "c", "d"], 0))
+
+    def test_legenda_tem_avisos(self):
+        texto = pi.legenda(receita("a"), False)
+        self.assertIn("Receita completa no app: link na bio", texto)
+        self.assertIn("Foto ilustrativa feita com IA.", texto)
+        self.assertIn("Receita a", texto)
+        self.assertIn("proteína dos ovos", texto)
+
+    def test_legenda_credita_fonte(self):
+        r = receita("a", fonte={"nome": "Receiteria", "url": "https://www.receiteria.com.br/x/"})
+        self.assertIn("Receita adaptada de Receiteria", pi.legenda(r, False))
+
+    def test_legenda_sem_fonte(self):
+        self.assertNotIn("adaptada", pi.legenda(receita("a"), False))
+
+    def test_legenda_nao_mostra_passos(self):
+        texto = pi.legenda(receita("a"), False)
+        self.assertNotIn("Bata tudo muito bem.", texto)
+        self.assertNotIn("Bata e asse.", texto)
+        self.assertNotIn("Resumo do preparo", texto)
+
+    def test_legenda_completa_avisa_resumo(self):
+        texto = pi.legenda(receita("a", amostra=True), True)
+        self.assertIn("Resumo do preparo nas imagens.", texto)
+        self.assertIn("Receita completa no app: link na bio", texto)
+
+    def test_tempo_em_horas(self):
+        self.assertIn("Pronta em 4 h", pi.legenda(receita("a", tempoTotal=240), False))
+        self.assertIn("Pronta em 1 h 5 min", pi.legenda(receita("a", tempoTotal=65), False))
+        self.assertIn("Pronta em 20 min", pi.legenda(receita("a"), False))

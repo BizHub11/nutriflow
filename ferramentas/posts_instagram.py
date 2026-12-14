@@ -57,3 +57,41 @@ def escolher(receitas, postados, dias, inicio):
         })
         anterior = escolhida
     return saida
+
+LIMITE_INGREDIENTES = 12
+HASHTAGS = "#receitasfit #comidadeverdade #receitasaudavel #fitculinary"
+
+
+def ingredientes_para_imagem(receita, limite=LIMITE_INGREDIENTES):
+    """Devolve (ingredientes que cabem na imagem, quantos ficaram de fora)."""
+    todos = list(receita.get("ingredientes") or [])
+    return todos[:limite], max(0, len(todos) - limite)
+
+
+def tempo_texto(minutos):
+    if minutos < 60:
+        return f"{minutos} min"
+    horas, resto = divmod(minutos, 60)
+    return f"{horas} h {resto} min" if resto else f"{horas} h"
+
+
+def _minuscula(texto):
+    return texto[:1].lower() + texto[1:]
+
+
+def legenda(receita, completa):
+    """Legenda do post: nada do modo de preparo, sempre os avisos do app e da IA."""
+    partes = [receita["titulo"]]
+    nutrientes = [_minuscula(n) for n in (receita.get("nutrientes") or [])[:2]]
+    if nutrientes:
+        partes.append("Com " + " e ".join(nutrientes) + ".")
+    partes.append(f"Pronta em {tempo_texto(receita['tempoTotal'])}.")
+    if completa:
+        partes.append("Resumo do preparo nas imagens.")
+    partes.append("Receita completa no app: link na bio")
+    fonte = receita.get("fonte")
+    if isinstance(fonte, dict) and fonte.get("nome"):
+        partes.append(f"Receita adaptada de {fonte['nome']}")
+    partes.append("Foto ilustrativa feita com IA.")
+    partes.append(HASHTAGS)
+    return "\n\n".join(partes) + "\n"
