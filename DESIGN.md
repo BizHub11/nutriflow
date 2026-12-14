@@ -54,3 +54,9 @@ Atualize este arquivo e o `CLAUDE.md`. Ao trocar CSS/JS, suba o `?v=N` em `site/
 - "Domingo de preparo" (bloco manga-claro) e "Lista de compras" (bloco com borda) abrem e fecham, com "+"/"–" em tomate.
 - Cada dia é um bloco com borda e o nome do dia em verde-couve; refeições em duas colunas (momento em tom de apoio, nome da receita sublinhado em tomate, nota em itálico). 1 coluna no celular, 2 no tablet, 3 no computador.
 - Quem não tem acesso vê o bloco creme da tela trancada (mesmo da receita trancada) e o dia de exemplo num bloco com borda.
+
+## Posts do Instagram (14/12/2026)
+Carrossel 1080×1350 (`ferramentas/posts_instagram.py`), sempre 3 imagens:
+1. **Capa:** foto da receita cobrindo tudo, emblema redondo branco com o grão no canto de cima, faixa tomate embaixo com selo manga do tempo e o título em Bricolage Grotesque 800 (88/72/58 px conforme o tamanho do título).
+2. **Ingredientes:** fundo branco, título tomate, nome da receita em apoio, lista com bolinhas tomate (até 12 itens; até 7 itens usam letra maior), selos manga de tempo e rendimento e a marca no rodapé.
+3. **Fechamento:** fundo creme; amostras mostram "Em resumo" com passos numerados em círculos tomate; as outras dizem "Modo de preparo completo no app FitCulinary"; botão couve "Link na bio" e a marca no rodapé.
