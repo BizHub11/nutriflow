@@ -240,6 +240,15 @@ def fotografar(html, destino):
                         "--out", str(destino)], check=True, capture_output=True)
 
 
+def proximo_inicio(postados, hoje):
+    """Primeiro dia livre: amanhã, ou o dia seguinte ao último post já agendado, se for depois."""
+    inicio = hoje + datetime.timedelta(days=1)
+    datas = [datetime.date.fromisoformat(p["data"]) for p in postados if p.get("data")]
+    if datas and max(datas) >= inicio:
+        inicio = max(datas) + datetime.timedelta(days=1)
+    return inicio
+
+
 def montar_pacote(receitas, postados, dias, inicio, pasta_saida, pasta_site, fotografar=fotografar):
     """Gera rascunhos/instagram/<inicio>/ com uma pasta por dia e o agenda.txt.
 
@@ -298,8 +307,8 @@ def main(argv=None):
     sub = parser.add_subparsers(dest="comando", required=True)
     p = sub.add_parser("pacote", help="gera um pacote de posts para agendar")
     p.add_argument("--dias", type=int, default=14)
-    p.add_argument("--inicio", type=datetime.date.fromisoformat,
-                   default=datetime.date.today() + datetime.timedelta(days=1))
+    p.add_argument("--inicio", type=datetime.date.fromisoformat, default=None,
+                   help="padrão: amanhã ou o dia seguinte ao último post já agendado")
     c = sub.add_parser("confirmar", help="marca como postadas as receitas de um pacote agendado")
     c.add_argument("pasta", type=Path)
     args = parser.parse_args(argv)
@@ -307,6 +316,9 @@ def main(argv=None):
     if args.comando == "pacote":
         receitas = json.loads(RECEITAS.read_text(encoding="utf-8"))
         postados = json.loads(POSTADOS.read_text(encoding="utf-8"))
+        if args.inicio is None:
+            args.inicio = proximo_inicio(postados, datetime.date.today())
+        print(f"primeiro dia do pacote: {args.inicio.isoformat()}")
         pasta = montar_pacote(receitas, postados, args.dias, args.inicio, PASTA_SAIDA, PASTA_SITE)
         total = len([d for d in pasta.iterdir() if d.is_dir()])
         print(f"pacote: {total} dias em {pasta}")

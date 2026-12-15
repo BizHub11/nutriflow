@@ -232,3 +232,18 @@ class TestPacote(unittest.TestCase):
         self.montar()
         with self.assertRaises(SystemExit):
             self.montar()
+
+
+class TestInicio(unittest.TestCase):
+    HOJE = datetime.date(2026, 12, 27)
+
+    def test_sem_postados_comeca_amanha(self):
+        self.assertEqual(pi.proximo_inicio([], self.HOJE), datetime.date(2026, 12, 28))
+
+    def test_continua_depois_do_ultimo_agendado(self):
+        postados = [{"id": "a", "data": "2026-12-16"}, {"id": "b", "data": "2026-12-29"}]
+        self.assertEqual(pi.proximo_inicio(postados, self.HOJE), datetime.date(2026, 12, 30))
+
+    def test_agendados_antigos_nao_atrasam(self):
+        self.assertEqual(pi.proximo_inicio([{"id": "a", "data": "2026-12-01"}], self.HOJE),
+                         datetime.date(2026, 12, 28))
