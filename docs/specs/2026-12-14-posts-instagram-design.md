@@ -2,6 +2,8 @@
 
 Aprovado pelo dono em 14/12/2026 ("faz sentido assim").
 
+> Atualização de 16/12/2026: a publicação passa a ser automática pelo robô (`2026-12-16-robo-instagram-design.md`); o agendamento manual fica como reserva.
+
 ## Por quê
 Criar audiência de graça no Instagram do FitCulinary para vender o app (R$ 37, 1 ano) e o Cardápio Semanal. O app ganha receitas novas pelo menos 2 vezes por mês, então sempre há o que mostrar.
 
