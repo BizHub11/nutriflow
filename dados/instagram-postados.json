@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": "pasta-de-pistache-pura",
+    "data": "2026-12-17"
+  },
+  {
+    "id": "quiche-de-shimeji-fit",
+    "data": "2026-12-18"
+  },
+  {
+    "id": "milk-shake-de-acai-com-banana",
+    "data": "2026-12-19"
+  },
+  {
+    "id": "pao-de-aveia-com-iogurte",
+    "data": "2026-12-20"
+  },
+  {
+    "id": "bolo-de-limao-fit",
+    "data": "2026-12-21"
+  },
+  {
+    "id": "peixe-na-airfryer-com-limao",
+    "data": "2026-12-22"
+  },
+  {
+    "id": "banana-quente-com-tahine",
+    "data": "2026-12-23"
+  },
+  {
+    "id": "salada-de-quinoa",
+    "data": "2026-12-24"
+  },
+  {
+    "id": "sorvete-fit-de-banana-com-pasta-de-amendoim",
+    "data": "2026-12-25"
+  },
+  {
+    "id": "escondidinho-de-frango-fit",
+    "data": "2026-12-26"
+  },
+  {
+    "id": "doce-de-banana-sem-acucar",
+    "data": "2026-12-27"
+  },
+  {
+    "id": "pizza-low-carb-de-couve-flor",
+    "data": "2026-12-28"
+  },
+  {
+    "id": "beijinho-de-coco-e-chocolate-fit",
+    "data": "2026-12-29"
+  }
+]
