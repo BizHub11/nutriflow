@@ -18,6 +18,9 @@ from ferramentas.gerar_foto import CHAVES_CLOUDFLARE, CONTEXTO_SSL, ler_env
 RAIZ = Path(__file__).resolve().parent.parent
 CONFIG = RAIZ / "robo" / "wrangler.toml"
 API = "https://graph.instagram.com/v26.0"
+API_FACEBOOK = "https://graph.facebook.com/v26.0"
+# Número da conta profissional @fitculinary.app no Instagram (não é segredo; aparece no painel da Meta).
+CONTA_IG = "17841420153352290"
 FUSO = datetime.timezone(datetime.timedelta(hours=-3))  # Brasília, sem horário de verão
 DIAS_GUARDADA = 30
 
@@ -210,13 +213,24 @@ def buscar_json(url):
 
 
 def guardar_chave(token, wrangler, buscar=buscar_json):
-    """Confere a chave no Instagram e guarda no robô. Devolve só o @ da conta."""
-    q = urllib.parse.urlencode({"fields": "user_id,username", "access_token": token})
+    """Confere a chave no Instagram e guarda no robô. Devolve só o @ da conta.
+
+    Aceita os dois tipos de chave da Meta: a do "Unified login" (usuário do sistema, nunca vence,
+    endereço graph.facebook.com) e a do login do Instagram (vale 60 dias, renovada pelo robô).
+    """
+    agora = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     try:
-        eu = buscar(f"{API}/me?{q}")
-    except ErroRobo as erro:
-        raise SystemExit(f"O Instagram não aceitou a chave: {str(erro).replace(token, '***')}") from None
-    chave = {"token": token, "usuario": str(eu["user_id"]),
-             "renovadaEm": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        q = urllib.parse.urlencode({"fields": "id,username", "access_token": token})
+        eu = buscar(f"{API_FACEBOOK}/{CONTA_IG}?{q}")
+        chave = {"token": token, "usuario": str(eu["id"]), "api": API_FACEBOOK,
+                 "renovavel": False, "renovadaEm": agora}
+    except ErroRobo:
+        q = urllib.parse.urlencode({"fields": "user_id,username", "access_token": token})
+        try:
+            eu = buscar(f"{API}/me?{q}")
+        except ErroRobo as erro:
+            raise SystemExit(f"O Instagram não aceitou a chave: {str(erro).replace(token, '***')}") from None
+        chave = {"token": token, "usuario": str(eu["user_id"]), "api": API,
+                 "renovavel": True, "renovadaEm": agora}
     wrangler.gravar("chave", texto=json.dumps(chave))
     return f"@{eu['username']}"

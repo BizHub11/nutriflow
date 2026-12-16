@@ -1,7 +1,7 @@
 // Robô do Instagram: todo dia às 12:00 (Brasília) publica o post do dia que está na fila.
 // Tudo fica no KV ROBO: fila, imagens (img/...), chave, pausado e avisos.
 import { hojeBrasilia, postDeHoje, marcarPerdidos, diasRestantes, precisaAvisar, registrarAviso, precisaRenovar } from './fila.js';
-import { criarCarrossel, estadoContainer, publicar, renovar, ErroInstagram } from './instagram.js';
+import { API, criarCarrossel, estadoContainer, publicar, renovar, ErroInstagram } from './instagram.js';
 import { enviarAviso } from './email.js';
 
 const CONSULTAS = 5;
@@ -40,7 +40,7 @@ export async function rodar({ env, agora, fetch: buscar = fetch, esperar }) {
       `Estes posts não saíram no dia certo e não serão publicados atrasados:\n\n${lista}\n\nAs receitas podem voltar num próximo pacote.`);
   }
 
-  if (precisaRenovar(chave, agora)) {
+  if (chave.renovavel !== false && precisaRenovar(chave, agora)) {
     try {
       const nova = await renovar({ token: chave.token, fetch: buscar });
       chave = { ...chave, token: nova.token, expiraEm: nova.expiraEm, renovadaEm: agora.toISOString() };
@@ -58,7 +58,7 @@ export async function rodar({ env, agora, fetch: buscar = fetch, esperar }) {
     const i = fila.indexOf(post);
     const atualizar = async (mudanca) => { fila[i] = { ...fila[i], ...mudanca }; await salvar(); };
     try {
-      const base = { token: chave.token, usuario: chave.usuario, fetch: buscar };
+      const base = { token: chave.token, usuario: chave.usuario, api: chave.api ?? API, fetch: buscar };
       let estado = post.container ? await estadoContainer({ ...base, container: post.container }) : null;
       if (estado === 'PUBLISHED') {
         await atualizar({ estado: 'publicado', erro: null });

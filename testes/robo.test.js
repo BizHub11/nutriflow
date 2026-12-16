@@ -167,3 +167,16 @@ test('rota pública serve só as imagens', async () => {
     assert.equal((await robo.fetch(new Request(`${ENDERECO}${caminho}`), env)).status, 404, caminho);
   }
 });
+
+test('chave do Unified login (nunca vence): usa graph.facebook.com e não tenta renovar', async () => {
+  const chave = { token: 'TOKEN-SISTEMA', usuario: '17841420153352290', api: 'https://graph.facebook.com/v26.0', renovavel: false, renovadaEm: '2026-11-01T00:00:00Z' };
+  const kv = kvFalso({ fila: [post('2026-12-16'), ...['17', '18', '19', '20'].map((d) => post(`2026-12-${d}`))], chave });
+  const rede = redeFalsa();
+  await rodar({ env: ambiente(kv), agora: HOJE, fetch: rede, esperar });
+  assert.equal(kv.json('fila')[0].estado, 'publicado');
+  assert.equal(rede.chamadas.filter((c) => c.url.includes('refresh_access_token')).length, 0);
+  const instagram = rede.chamadas.filter((c) => !c.url.startsWith('https://api.resend.com'));
+  assert.ok(instagram.length > 0);
+  assert.ok(instagram.every((c) => c.url.startsWith('https://graph.facebook.com/v26.0/')), instagram.map((c) => c.url).join(' '));
+  assert.equal(rede.emails().length, 0);
+});

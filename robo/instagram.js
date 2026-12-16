@@ -1,5 +1,7 @@
 // Conversa com a API do Instagram (login do Instagram). Nunca põe o token em mensagens de erro.
 export const API = 'https://graph.instagram.com/v26.0';
+// Token do "Unified login" (usuário do sistema, nunca vence) usa o endereço do Facebook.
+export const API_FACEBOOK = 'https://graph.facebook.com/v26.0';
 
 export class ErroInstagram extends Error {
   constructor(mensagem, status = 0) {
@@ -27,26 +29,26 @@ async function chamar(buscar, url, opcoes) {
 
 const postar = (buscar, url, campos) => chamar(buscar, url, { method: 'POST', body: new URLSearchParams(campos) });
 
-export async function criarCarrossel({ token, usuario, urls, legenda, fetch: buscar = fetch }) {
+export async function criarCarrossel({ token, usuario, urls, legenda, api = API, fetch: buscar = fetch }) {
   const filhos = [];
   for (const url of urls) {
-    const d = await postar(buscar, `${API}/${usuario}/media`, { image_url: url, is_carousel_item: 'true', access_token: token });
+    const d = await postar(buscar, `${api}/${usuario}/media`, { image_url: url, is_carousel_item: 'true', access_token: token });
     filhos.push(d.id);
   }
-  const d = await postar(buscar, `${API}/${usuario}/media`, {
+  const d = await postar(buscar, `${api}/${usuario}/media`, {
     media_type: 'CAROUSEL', children: filhos.join(','), caption: legenda, is_ai_generated: 'true', access_token: token,
   });
   return d.id;
 }
 
-export async function estadoContainer({ token, container, fetch: buscar = fetch }) {
+export async function estadoContainer({ token, container, api = API, fetch: buscar = fetch }) {
   const q = new URLSearchParams({ fields: 'status_code', access_token: token });
-  const d = await chamar(buscar, `${API}/${container}?${q}`, { method: 'GET' });
+  const d = await chamar(buscar, `${api}/${container}?${q}`, { method: 'GET' });
   return d.status_code;
 }
 
-export async function publicar({ token, usuario, container, fetch: buscar = fetch }) {
-  const d = await postar(buscar, `${API}/${usuario}/media_publish`, { creation_id: container, access_token: token });
+export async function publicar({ token, usuario, container, api = API, fetch: buscar = fetch }) {
+  const d = await postar(buscar, `${api}/${usuario}/media_publish`, { creation_id: container, access_token: token });
   return d.id;
 }
 

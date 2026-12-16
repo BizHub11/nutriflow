@@ -171,16 +171,38 @@ class TestChave(unittest.TestCase):
 
         def buscar(url):
             urls.append(url)
+            if url.startswith("https://graph.facebook.com"):
+                raise robo.ErroRobo("Invalid OAuth access token")
             return {"user_id": "1789", "username": "fitculinary.app"}
 
         r = robo.guardar_chave("TOKEN-SECRETO", w, buscar)
         self.assertEqual(r, "@fitculinary.app")
         self.assertNotIn("TOKEN-SECRETO", r)
-        self.assertIn("/me?fields=user_id%2Cusername", urls[0].replace(",", "%2C"))
+        self.assertIn("/me?fields=user_id%2Cusername", urls[-1].replace(",", "%2C"))
         chave = json.loads(w.dados["chave"])
         self.assertEqual(chave["token"], "TOKEN-SECRETO")
         self.assertEqual(chave["usuario"], "1789")
         self.assertIn("renovadaEm", chave)
+        self.assertEqual(chave["api"], "https://graph.instagram.com/v26.0")
+        self.assertTrue(chave["renovavel"])
+
+    def test_chave_do_unified_login_usa_graph_facebook(self):
+        w = WranglerFalso()
+        urls = []
+
+        def buscar(url):
+            urls.append(url)
+            if url.startswith("https://graph.facebook.com/v26.0/17841420153352290?"):
+                return {"id": "17841420153352290", "username": "fitculinary.app"}
+            raise robo.ErroRobo("não devia chamar")
+
+        r = robo.guardar_chave("TOKEN-SISTEMA", w, buscar)
+        self.assertEqual(r, "@fitculinary.app")
+        chave = json.loads(w.dados["chave"])
+        self.assertEqual(chave["usuario"], "17841420153352290")
+        self.assertEqual(chave["api"], "https://graph.facebook.com/v26.0")
+        self.assertFalse(chave["renovavel"])
+        self.assertEqual(len(urls), 1)
 
     def test_chave_recusada_nao_mostra_token(self):
         def buscar(url):
