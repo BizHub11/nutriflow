@@ -50,7 +50,7 @@ class Wrangler:
     def ler(self, chave):
         r = self._rodar("get", chave, "--text")
         saida = (r.stdout or "") + (r.stderr or "")
-        if "Value not found" in saida:
+        if "Value not found" in saida or "404: Not Found" in saida:
             return None
         if r.returncode != 0:
             raise SystemExit(f"Não consegui ler '{chave}' no robô: {(r.stderr or '').strip()[-300:]}")
@@ -137,8 +137,19 @@ def _registrar_postados(arquivo, posts):
     Path(arquivo).write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def enviar(pasta, wrangler, hoje, arquivo_postados):
-    """Manda o pacote aprovado para a fila do robô e marca as receitas como postadas."""
+JANELA_DO_ROBO = (datetime.time(11, 50), datetime.time(12, 45))
+
+
+def enviar(pasta, wrangler, hoje, arquivo_postados, agora=None):
+    """Manda o pacote aprovado para a fila do robô e marca as receitas como postadas.
+
+    Recusa perto do meio-dia (o robô pode estar gravando a fila) e, antes de gravar, lê a fila de
+    novo para não apagar o que o robô escreveu enquanto as imagens subiam.
+    """
+    if agora is not None:
+        hora = agora.astimezone(FUSO).time()
+        if JANELA_DO_ROBO[0] <= hora <= JANELA_DO_ROBO[1]:
+            raise SystemExit("O robô posta por volta do meio-dia: envie o pacote antes das 11:50 ou depois das 12:45.")
     atual = json.loads(wrangler.ler("fila") or "[]")
     fila, enviados, pulados = montar_fila(pasta, atual, hoje)
     linhas = [f"pulado: {p}" for p in pulados]
@@ -147,8 +158,10 @@ def enviar(pasta, wrangler, hoje, arquivo_postados):
     for post in enviados:
         for chave, arquivo in zip(post["imagens"], post["arquivos"]):
             wrangler.gravar(chave, arquivo=arquivo, expira_em=_validade(post["data"]))
-    for post in fila:
-        post.pop("arquivos", None)
+    fresca = json.loads(wrangler.ler("fila") or "[]")
+    datas = {p["data"] for p in fresca}
+    novos = [{k: v for k, v in p.items() if k != "arquivos"} for p in enviados if p["data"] not in datas]
+    fila = sorted(fresca + novos, key=lambda p: p["data"])
     wrangler.gravar("fila", texto=json.dumps(fila, ensure_ascii=False))
     _registrar_postados(arquivo_postados, enviados)
     primeiro, ultimo = enviados[0]["data"], enviados[-1]["data"]

@@ -102,6 +102,46 @@ class TestEnviar(unittest.TestCase):
             self.assertIn("nada", resumo.lower())
 
 
+class TestEnviarComRobo(unittest.TestCase):
+    def test_nao_apaga_o_que_o_robo_gravou_durante_o_envio(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pacote(d, ["2026-12-17"])
+            postados = Path(d) / "postados.json"
+            postados.write_text("[]", encoding="utf-8")
+            antigo = {"data": "2026-12-16", "id": "x", "titulo": "X", "legenda": "", "imagens": [],
+                      "estado": "esperando", "tentativas": 0}
+            w = WranglerFalso({"fila": json.dumps([antigo])})
+            gravar = w.gravar
+
+            def gravar_e_robo_roda(chave, **kw):
+                if chave.startswith("img/") and "robo" not in w.dados:
+                    w.dados["robo"] = 1
+                    w.dados["fila"] = json.dumps([{**antigo, "container": "car", "tentativas": 1}])
+                gravar(chave, **kw)
+
+            w.gravar = gravar_e_robo_roda
+            robo.enviar(p, w, HOJE, postados)
+            fila = json.loads(w.dados["fila"])
+            self.assertEqual([x["data"] for x in fila], ["2026-12-16", "2026-12-17"])
+            self.assertEqual(fila[0]["container"], "car")
+            self.assertEqual(fila[0]["tentativas"], 1)
+
+    def test_recusa_enviar_perto_do_meio_dia(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pacote(d, ["2026-12-17"])
+            postados = Path(d) / "postados.json"
+            postados.write_text("[]", encoding="utf-8")
+            w = WranglerFalso()
+            for hora, minuto in ((11, 50), (12, 10), (12, 45)):
+                agora = datetime.datetime(2026, 12, 16, hora, minuto, tzinfo=robo.FUSO)
+                with self.assertRaises(SystemExit):
+                    robo.enviar(p, w, HOJE, postados, agora=agora)
+            self.assertEqual(w.ops, [])
+            agora = datetime.datetime(2026, 12, 16, 13, 0, tzinfo=robo.FUSO)
+            robo.enviar(p, w, HOJE, postados, agora=agora)
+            self.assertIn("fila", w.dados)
+
+
 class TestSituacao(unittest.TestCase):
     def test_mostra_estados_e_pausa(self):
         fila = [
@@ -177,6 +217,14 @@ class TestWrangler(unittest.TestCase):
     def test_ler_chave_ausente_devolve_none(self):
         def executar(args, **kw):
             return subprocess.CompletedProcess(args, 0, "Value not found\n", "")
+
+        w = robo.Wrangler(executar=executar, env={})
+        self.assertIsNone(w.ler("fila"))
+
+    def test_ler_chave_ausente_no_remoto_devolve_none(self):
+        def executar(args, **kw):
+            return subprocess.CompletedProcess(
+                args, 1, "", "✘ [ERROR] A request to the Cloudflare API (/accounts/x/storage/kv/namespaces/y/values/fila) failed.\n  Failed to fetch ... - 404: Not Found")
 
         w = robo.Wrangler(executar=executar, env={})
         self.assertIsNone(w.ler("fila"))

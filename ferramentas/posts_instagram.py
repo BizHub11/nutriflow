@@ -324,7 +324,7 @@ def main(argv=None):
         w = robo.Wrangler()
         hoje = datetime.datetime.now(robo.FUSO).date()
         if args.comando == "enviar":
-            print(robo.enviar(args.pasta, w, hoje, POSTADOS))
+            print(robo.enviar(args.pasta, w, hoje, POSTADOS, agora=datetime.datetime.now(robo.FUSO)))
         elif args.comando == "situacao":
             print(robo.situacao(w, hoje))
         elif args.comando == "pausar":
