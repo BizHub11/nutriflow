@@ -1,0 +1,18 @@
+# Robô do Instagram (Worker separado do site). Publica o post do dia às 12:00 de Brasília.
+# Desenho: docs/specs/2026-12-16-robo-instagram-design.md
+name = "fitculinary-robo-instagram"
+main = "index.js"
+compatibility_date = "2026-12-08"
+
+[triggers]
+# Horário em UTC: 15:00 = 12:00 em Brasília; 15:30 = nova tentativa.
+crons = ["0 15 * * *", "30 15 * * *"]
+
+[vars]
+# Endereço público do robô (o Instagram busca as imagens aqui). Preenchido no primeiro deploy.
+ENDERECO = "https://fitculinary-robo-instagram.PREENCHER.workers.dev"
+
+[[kv_namespaces]]
+binding = "ROBO"
+# Id provisório: criar com `wrangler kv namespace create ROBO` e trocar aqui.
+id = "00000000000000000000000000000000"
