@@ -316,7 +316,8 @@ def main(argv=None):
     sub.add_parser("situacao", help="mostra a fila do robô")
     sub.add_parser("pausar", help="o robô para de postar")
     sub.add_parser("retomar", help="o robô volta a postar")
-    sub.add_parser("chave", help="guarda a chave do Instagram no robô (digitada sem aparecer)")
+    k = sub.add_parser("chave", help="guarda a chave do Instagram no robô (digitada sem aparecer)")
+    k.add_argument("--do-env", action="store_true", help="lê a chave da linha INSTAGRAM_TOKEN= do .env")
     args = parser.parse_args(argv)
 
     if args.comando in ("enviar", "situacao", "pausar", "retomar", "chave"):
@@ -334,6 +335,11 @@ def main(argv=None):
             robo.retomar(w)
             print("Robô retomado: volta a postar no próximo meio-dia.")
         else:
+            if args.do_env:
+                from ferramentas.gerar_foto import ler_env
+                print(f"Chave guardada no robô para a conta {robo.guardar_chave(robo.token_do_env(ler_env()), w)}.")
+                print("Pronto. Se quiser, pode apagar a linha INSTAGRAM_TOKEN do .env (o robô já tem a chave).")
+                return
             import getpass
             token = getpass.getpass("Cole a chave do Instagram (não aparece na tela) e aperte Enter: ").strip()
             if not token:

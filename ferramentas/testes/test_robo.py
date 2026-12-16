@@ -276,3 +276,13 @@ class TestComandos(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestChaveDoEnv(unittest.TestCase):
+    def test_le_instagram_token_do_env(self):
+        self.assertEqual(robo.token_do_env({"INSTAGRAM_TOKEN": "  ABC123  "}), "ABC123")
+
+    def test_sem_a_linha_explica_o_que_fazer(self):
+        with self.assertRaises(SystemExit) as erro:
+            robo.token_do_env({"OUTRA": "x"})
+        self.assertIn("INSTAGRAM_TOKEN=", str(erro.exception))

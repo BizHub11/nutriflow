@@ -34,7 +34,7 @@ python3 -m ferramentas.posts_instagram pacote [--dias 14] [--inicio AAAA-MM-DD] 
 python3 -m ferramentas.posts_instagram confirmar rascunhos/instagram/<data>          # depois que o dono agendou: marca como postadas
 python3 -m ferramentas.posts_instagram enviar rascunhos/instagram/<data>            # manda o pacote aprovado para a fila do robô (e marca como postadas)
 python3 -m ferramentas.posts_instagram situacao | pausar | retomar                  # fila do robô; pausar/voltar a postar
-python3 -m ferramentas.posts_instagram chave                                        # o dono cola a chave do Instagram (não aparece na tela)
+python3 -m ferramentas.posts_instagram chave [--do-env]                             # guarda a chave do Instagram no robô (digitada sem aparecer, ou da linha INSTAGRAM_TOKEN= do .env)
 ferramentas/publicar_robo.sh [segredo-resend]                                       # publica o robô do Instagram (só com OK do dono)
 npx wrangler d1 migrations apply DB --local                  # cria o banco local de teste (uma vez)
 ```

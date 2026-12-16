@@ -212,6 +212,15 @@ def buscar_json(url):
         raise ErroRobo("sem conexão com o Instagram") from None
 
 
+def token_do_env(env):
+    """A chave do Instagram colada pelo dono no .env (linha INSTAGRAM_TOKEN=...)."""
+    token = (env.get("INSTAGRAM_TOKEN") or "").strip()
+    if not token:
+        raise SystemExit("Não achei a linha INSTAGRAM_TOKEN= no .env. Abra o .env, adicione "
+                         "INSTAGRAM_TOKEN=<a chave> numa linha nova, salve e rode de novo.")
+    return token
+
+
 def guardar_chave(token, wrangler, buscar=buscar_json):
     """Confere a chave no Instagram e guarda no robô. Devolve só o @ da conta.
 
