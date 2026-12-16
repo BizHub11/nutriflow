@@ -3,16 +3,19 @@
 name = "fitculinary-robo-instagram"
 main = "index.js"
 compatibility_date = "2026-12-08"
+# Endereço workers.dev ligado (o Instagram busca as imagens nele); sem endereços de prévia.
+workers_dev = true
+preview_urls = false
 
 [triggers]
 # Horário em UTC: 15:00 = 12:00 em Brasília; 15:30 = nova tentativa.
 crons = ["0 15 * * *", "30 15 * * *"]
 
 [vars]
-# Endereço público do robô (o Instagram busca as imagens aqui). Preenchido no primeiro deploy.
-ENDERECO = "https://fitculinary-robo-instagram.PREENCHER.workers.dev"
+# Endereço público do robô (o Instagram busca as imagens aqui).
+ENDERECO = "https://fitculinary-robo-instagram.bruno-ortolan.workers.dev"
 
 [[kv_namespaces]]
 binding = "ROBO"
-# Id provisório: criar com `wrangler kv namespace create ROBO` e trocar aqui.
-id = "00000000000000000000000000000000"
+# Criado em 16/12/2026 (wrangler kv namespace create ROBO).
+id = "3fa6a25793d84689abaf011013d0175f"
