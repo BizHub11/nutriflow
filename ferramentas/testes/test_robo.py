@@ -1,0 +1,208 @@
+import datetime
+import json
+import os
+import stat
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+from ferramentas import robo
+
+HOJE = datetime.date(2026, 12, 16)
+
+
+class WranglerFalso:
+    def __init__(self, dados=None):
+        self.dados = dict(dados or {})
+        self.ops = []
+
+    def ler(self, chave):
+        return self.dados.get(chave)
+
+    def gravar(self, chave, texto=None, arquivo=None, expira_em=None):
+        self.ops.append(("gravar", chave, expira_em))
+        self.dados[chave] = texto if texto is not None else Path(arquivo).read_bytes()
+
+    def apagar(self, chave):
+        self.ops.append(("apagar", chave))
+        self.dados.pop(chave, None)
+
+
+def pacote(raiz, datas):
+    pasta = Path(raiz) / "pacote"
+    linhas = []
+    for n, data in enumerate(datas, 1):
+        nome = f"{n:02d}-receita-{n}"
+        dia = pasta / nome
+        dia.mkdir(parents=True)
+        for i in (1, 2, 3):
+            (dia / f"{i}.jpg").write_bytes(b"\xff\xd8" + bytes([n, i]))
+        (dia / "legenda.txt").write_text(f"Legenda {n}\n\n#fitculinary\n", encoding="utf-8")
+        linhas.append(f"{data} 12:00  Receita {n}  ({nome})")
+    (pasta / "agenda.txt").write_text("\n".join(linhas) + "\n", encoding="utf-8")
+    return pasta
+
+
+class TestMontarFila(unittest.TestCase):
+    def test_pula_dias_passados(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pacote(d, ["2026-12-16", "2026-12-17", "2026-12-18"])
+            fila, enviados, pulados = robo.montar_fila(p, [], HOJE)
+        self.assertEqual([x["data"] for x in fila], ["2026-12-17", "2026-12-18"])
+        self.assertEqual([x["id"] for x in enviados], ["receita-2", "receita-3"])
+        self.assertEqual(len(pulados), 1)
+        self.assertIn("16/12", pulados[0])
+        post = fila[0]
+        self.assertEqual(post["titulo"], "Receita 2")
+        self.assertEqual(post["legenda"], "Legenda 2\n\n#fitculinary")
+        self.assertEqual(post["imagens"], [f"img/2026-12-17-{i}.jpg" for i in (1, 2, 3)])
+        self.assertEqual(post["estado"], "esperando")
+        self.assertEqual(post["tentativas"], 0)
+
+
+class TestEnviar(unittest.TestCase):
+    def test_envia_imagens_antes_da_fila_e_registra(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pacote(d, ["2026-12-17", "2026-12-18"])
+            postados = Path(d) / "postados.json"
+            postados.write_text("[]", encoding="utf-8")
+            w = WranglerFalso()
+            resumo = robo.enviar(p, w, HOJE, postados)
+            chaves = [op[1] for op in w.ops]
+            self.assertEqual(chaves[-1], "fila")
+            self.assertEqual(len([c for c in chaves if c.startswith("img/")]), 6)
+            self.assertEqual(w.dados["img/2026-12-17-2.jpg"], b"\xff\xd8\x01\x02")
+            # validade: fim do dia 17/12 em Brasília (18/12 03:00 UTC) + 30 dias
+            esperado = int(datetime.datetime(2027, 1, 17, 3, 0, tzinfo=datetime.timezone.utc).timestamp())
+            self.assertEqual([op[2] for op in w.ops if op[1] == "img/2026-12-17-1.jpg"], [esperado])
+            self.assertEqual(json.loads(postados.read_text()), [
+                {"id": "receita-1", "data": "2026-12-17"}, {"id": "receita-2", "data": "2026-12-18"}])
+            self.assertIn("2", resumo)
+
+    def test_enviar_duas_vezes_nao_duplica(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pacote(d, ["2026-12-17", "2026-12-18"])
+            postados = Path(d) / "postados.json"
+            postados.write_text("[]", encoding="utf-8")
+            w = WranglerFalso()
+            robo.enviar(p, w, HOJE, postados)
+            robo.enviar(p, w, HOJE, postados)
+            self.assertEqual(len(json.loads(w.dados["fila"])), 2)
+            self.assertEqual(len(json.loads(postados.read_text())), 2)
+
+    def test_pacote_todo_no_passado_nao_grava_nada(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pacote(d, ["2026-12-15", "2026-12-16"])
+            postados = Path(d) / "postados.json"
+            postados.write_text("[]", encoding="utf-8")
+            w = WranglerFalso()
+            resumo = robo.enviar(p, w, HOJE, postados)
+            self.assertEqual(w.ops, [])
+            self.assertIn("nada", resumo.lower())
+
+
+class TestSituacao(unittest.TestCase):
+    def test_mostra_estados_e_pausa(self):
+        fila = [
+            {"data": "2026-12-16", "titulo": "Omelete", "estado": "publicado"},
+            {"data": "2026-12-17", "titulo": "Bolo", "estado": "falhou", "erro": "Imagem inválida"},
+            {"data": "2026-12-18", "titulo": "Pão", "estado": "esperando"},
+        ]
+        w = WranglerFalso({"fila": json.dumps(fila), "pausado": "sim"})
+        texto = robo.situacao(w, HOJE)
+        self.assertIn("pausado", texto.lower())
+        self.assertIn("16/12", texto)
+        self.assertIn("Imagem inválida", texto)
+        self.assertIn("Pão", texto)
+
+    def test_pausar_e_retomar(self):
+        w = WranglerFalso()
+        robo.pausar(w)
+        self.assertEqual(w.dados["pausado"], "sim")
+        robo.retomar(w)
+        self.assertNotIn("pausado", w.dados)
+
+
+class TestChave(unittest.TestCase):
+    def test_guarda_e_devolve_so_o_usuario(self):
+        w = WranglerFalso()
+        urls = []
+
+        def buscar(url):
+            urls.append(url)
+            return {"user_id": "1789", "username": "fitculinary.app"}
+
+        r = robo.guardar_chave("TOKEN-SECRETO", w, buscar)
+        self.assertEqual(r, "@fitculinary.app")
+        self.assertNotIn("TOKEN-SECRETO", r)
+        self.assertIn("/me?fields=user_id%2Cusername", urls[0].replace(",", "%2C"))
+        chave = json.loads(w.dados["chave"])
+        self.assertEqual(chave["token"], "TOKEN-SECRETO")
+        self.assertEqual(chave["usuario"], "1789")
+        self.assertIn("renovadaEm", chave)
+
+    def test_chave_recusada_nao_mostra_token(self):
+        def buscar(url):
+            raise robo.ErroRobo("o Instagram não aceitou a chave")
+
+        with self.assertRaises(SystemExit) as erro:
+            robo.guardar_chave("TOKEN-SECRETO", WranglerFalso(), buscar)
+        self.assertNotIn("TOKEN-SECRETO", str(erro.exception))
+
+
+class TestWrangler(unittest.TestCase):
+    def test_grava_por_arquivo_temporario_que_some(self):
+        vistos = {}
+
+        def executar(args, **kw):
+            caminho = args[args.index("--path") + 1]
+            vistos["args"] = args
+            vistos["existia"] = os.path.exists(caminho)
+            vistos["modo"] = stat.S_IMODE(os.stat(caminho).st_mode)
+            vistos["caminho"] = caminho
+            vistos["env"] = kw.get("env", {})
+            return subprocess.CompletedProcess(args, 0, "", "")
+
+        w = robo.Wrangler(executar=executar, env={"CLOUDFLARE_API_TOKEN": "cf", "CLOUDFLARE_ACCOUNT_ID": "id"})
+        w.gravar("chave", texto='{"token":"TOKEN-SECRETO"}', expira_em=123)
+        self.assertTrue(vistos["existia"])
+        self.assertEqual(vistos["modo"], 0o600)
+        self.assertFalse(os.path.exists(vistos["caminho"]))
+        self.assertNotIn("TOKEN-SECRETO", " ".join(vistos["args"]))
+        self.assertIn("--remote", vistos["args"])
+        self.assertIn("--expiration", vistos["args"])
+        self.assertEqual(vistos["env"]["CLOUDFLARE_API_TOKEN"], "cf")
+
+    def test_ler_chave_ausente_devolve_none(self):
+        def executar(args, **kw):
+            return subprocess.CompletedProcess(args, 0, "Value not found\n", "")
+
+        w = robo.Wrangler(executar=executar, env={})
+        self.assertIsNone(w.ler("fila"))
+
+    def test_erro_do_wrangler_vira_mensagem_simples(self):
+        def executar(args, **kw):
+            return subprocess.CompletedProcess(args, 1, "", "Authentication error [code: 10000]")
+
+        w = robo.Wrangler(executar=executar, env={})
+        with self.assertRaises(SystemExit) as erro:
+            w.gravar("pausado", texto="sim")
+        self.assertIn("Authentication error", str(erro.exception))
+
+
+class TestComandos(unittest.TestCase):
+    def test_subcomandos_chamam_o_robo(self):
+        from unittest import mock
+        from ferramentas import posts_instagram as pi
+        w = WranglerFalso()
+        with mock.patch.object(robo, "Wrangler", return_value=w), mock.patch("builtins.print"):
+            pi.main(["pausar"])
+            self.assertEqual(w.dados.get("pausado"), "sim")
+            pi.main(["retomar"])
+            self.assertNotIn("pausado", w.dados)
+            pi.main(["situacao"])
+
+
+if __name__ == "__main__":
+    unittest.main()

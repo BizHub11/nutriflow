@@ -311,7 +311,35 @@ def main(argv=None):
                    help="padrão: amanhã ou o dia seguinte ao último post já agendado")
     c = sub.add_parser("confirmar", help="marca como postadas as receitas de um pacote agendado")
     c.add_argument("pasta", type=Path)
+    e = sub.add_parser("enviar", help="manda um pacote aprovado para a fila do robô")
+    e.add_argument("pasta", type=Path)
+    sub.add_parser("situacao", help="mostra a fila do robô")
+    sub.add_parser("pausar", help="o robô para de postar")
+    sub.add_parser("retomar", help="o robô volta a postar")
+    sub.add_parser("chave", help="guarda a chave do Instagram no robô (digitada sem aparecer)")
     args = parser.parse_args(argv)
+
+    if args.comando in ("enviar", "situacao", "pausar", "retomar", "chave"):
+        from ferramentas import robo
+        w = robo.Wrangler()
+        hoje = datetime.datetime.now(robo.FUSO).date()
+        if args.comando == "enviar":
+            print(robo.enviar(args.pasta, w, hoje, POSTADOS))
+        elif args.comando == "situacao":
+            print(robo.situacao(w, hoje))
+        elif args.comando == "pausar":
+            robo.pausar(w)
+            print("Robô pausado: nada sai até 'retomar'.")
+        elif args.comando == "retomar":
+            robo.retomar(w)
+            print("Robô retomado: volta a postar no próximo meio-dia.")
+        else:
+            import getpass
+            token = getpass.getpass("Cole a chave do Instagram (não aparece na tela) e aperte Enter: ").strip()
+            if not token:
+                raise SystemExit("Nenhuma chave digitada.")
+            print(f"Chave guardada no robô para a conta {robo.guardar_chave(token, w)}.")
+        return
 
     if args.comando == "pacote":
         receitas = json.loads(RECEITAS.read_text(encoding="utf-8"))
