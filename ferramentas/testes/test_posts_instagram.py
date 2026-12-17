@@ -228,6 +228,26 @@ class TestPacote(unittest.TestCase):
         self.assertIn("Chrome não encontrado", str(erro.exception))
         self.assertFalse((self.saida / "2026-12-15").exists())
 
+    def test_refazer_regera_dia_com_receita_atual(self):
+        pasta = self.montar()
+        fotos = []
+        self.rs[1]["ingredientes"] = ["3 ovos"]
+        self.rs[1]["titulo"] = "Receita b corrigida"
+        refeitos = pi.refazer(pasta, ["b"], self.rs, self.tmp,
+                              fotografar=lambda html, destino: (fotos.append(html), destino.write_bytes(b"novo")))
+        self.assertEqual(refeitos, ["02-b"])
+        self.assertEqual(len(fotos), 3)
+        self.assertIn("3 ovos", fotos[1])
+        self.assertEqual((pasta / "02-b" / "2.jpg").read_bytes(), b"novo")
+        self.assertEqual((pasta / "01-a" / "2.jpg").read_bytes(), b"jpg")
+        self.assertTrue((pasta / "02-b" / "legenda.txt").read_text(encoding="utf-8").startswith("Receita b corrigida"))
+
+    def test_refazer_id_fora_do_pacote_avisa(self):
+        pasta = self.montar()
+        with self.assertRaises(SystemExit) as erro:
+            pi.refazer(pasta, ["zzz"], self.rs, self.tmp, fotografar=fotografar_falso)
+        self.assertIn("zzz", str(erro.exception))
+
     def test_pacote_existente_nao_e_apagado(self):
         self.montar()
         with self.assertRaises(SystemExit):

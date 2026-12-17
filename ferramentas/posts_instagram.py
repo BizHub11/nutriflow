@@ -282,6 +282,28 @@ def montar_pacote(receitas, postados, dias, inicio, pasta_saida, pasta_site, fot
     return final
 
 
+def refazer(pasta, ids, receitas, pasta_site, fotografar=fotografar):
+    """Refaz imagens e legenda dos dias do pacote com essas receitas, usando a receita atual.
+
+    Serve para quando uma receita foi corrigida depois de o pacote estar pronto. Devolve as pastas refeitas.
+    """
+    pasta = Path(pasta)
+    por_id = {r["id"]: r for r in receitas}
+    dias = {d.name.split("-", 1)[1]: d for d in pasta.iterdir() if d.is_dir() and "-" in d.name}
+    faltam = [i for i in ids if i not in dias or i not in por_id]
+    if faltam:
+        raise SystemExit(f"Não achei no pacote (ou nas receitas): {', '.join(faltam)}")
+    refeitos = []
+    for id_ in ids:
+        r, dia = por_id[id_], dias[id_]
+        completa = r.get("amostra") is True
+        for i, html in enumerate(paginas_html(r, completa, Path(pasta_site)), 1):
+            fotografar(html, dia / f"{i}.jpg")
+        (dia / "legenda.txt").write_text(legenda(r, completa), encoding="utf-8")
+        refeitos.append(dia.name)
+    return refeitos
+
+
 def confirmar(pasta, arquivo_postados):
     """Marca no registro as receitas do agenda.txt do pacote. Devolve quantas entraram."""
     registro = json.loads(Path(arquivo_postados).read_text(encoding="utf-8"))
@@ -313,6 +335,11 @@ def main(argv=None):
     c.add_argument("pasta", type=Path)
     e = sub.add_parser("enviar", help="manda um pacote aprovado para a fila do robô")
     e.add_argument("pasta", type=Path)
+    e.add_argument("--trocar", action="store_true",
+                   help="troca na fila os dias que ainda não saíram pela versão do pacote")
+    r = sub.add_parser("refazer", help="refaz imagens e legenda de receitas corrigidas num pacote")
+    r.add_argument("pasta", type=Path)
+    r.add_argument("ids", nargs="+")
     sub.add_parser("situacao", help="mostra a fila do robô")
     sub.add_parser("pausar", help="o robô para de postar")
     sub.add_parser("retomar", help="o robô volta a postar")
@@ -325,7 +352,8 @@ def main(argv=None):
         w = robo.Wrangler()
         hoje = datetime.datetime.now(robo.FUSO).date()
         if args.comando == "enviar":
-            print(robo.enviar(args.pasta, w, hoje, POSTADOS, agora=datetime.datetime.now(robo.FUSO)))
+            print(robo.enviar(args.pasta, w, hoje, POSTADOS, agora=datetime.datetime.now(robo.FUSO),
+                              trocar=args.trocar))
         elif args.comando == "situacao":
             print(robo.situacao(w, hoje))
         elif args.comando == "pausar":
@@ -345,6 +373,12 @@ def main(argv=None):
             if not token:
                 raise SystemExit("Nenhuma chave digitada.")
             print(f"Chave guardada no robô para a conta {robo.guardar_chave(token, w)}.")
+        return
+
+    if args.comando == "refazer":
+        receitas = json.loads(RECEITAS.read_text(encoding="utf-8"))
+        for nome in refazer(args.pasta, args.ids, receitas, PASTA_SITE):
+            print(f"refeito: {nome}")
         return
 
     if args.comando == "pacote":

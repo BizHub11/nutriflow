@@ -92,10 +92,14 @@ def _ler_agenda(pasta):
         yield data, titulo.strip(), nome
 
 
-def montar_fila(pasta, fila_atual, hoje):
-    """Junta os dias do pacote à fila. Pula dias de hoje para trás e datas que já estão na fila."""
+def montar_fila(pasta, fila_atual, hoje, trocar=False):
+    """Junta os dias do pacote à fila. Pula dias de hoje para trás e datas que já estão na fila.
+
+    Com `trocar`, um dia que ainda espera na fila é substituído pela versão do pacote (ex.: receita
+    corrigida); dia já publicado nunca é trocado.
+    """
     pasta = Path(pasta)
-    na_fila = {p["data"] for p in fila_atual}
+    na_fila = {p["data"]: p for p in fila_atual}
     fila = [dict(p) for p in fila_atual]
     enviados, pulados = [], []
     for data, titulo, nome in _ler_agenda(pasta):
@@ -103,8 +107,12 @@ def montar_fila(pasta, fila_atual, hoje):
             pulados.append(f"{_dm(data)} {titulo}: o dia já passou")
             continue
         if data in na_fila:
-            pulados.append(f"{_dm(data)} {titulo}: esse dia já está na fila")
-            continue
+            if not trocar:
+                pulados.append(f"{_dm(data)} {titulo}: esse dia já está na fila")
+                continue
+            if na_fila[data].get("estado") != "esperando":
+                pulados.append(f"{_dm(data)} {titulo}: já publicado, não dá para trocar")
+                continue
         imagens = sorted((pasta / nome).glob("*.jpg"), key=lambda p: int(p.stem))
         post = {
             "data": data,
@@ -116,8 +124,8 @@ def montar_fila(pasta, fila_atual, hoje):
             "estado": "esperando",
             "tentativas": 0,
         }
-        fila.append(post)
-        na_fila.add(data)
+        fila = [p for p in fila if p["data"] != data] + [post]
+        na_fila[data] = post
         enviados.append(post)
     fila.sort(key=lambda p: p["data"])
     return fila, enviados, pulados
@@ -143,7 +151,7 @@ def _registrar_postados(arquivo, posts):
 JANELA_DO_ROBO = (datetime.time(11, 50), datetime.time(12, 45))
 
 
-def enviar(pasta, wrangler, hoje, arquivo_postados, agora=None):
+def enviar(pasta, wrangler, hoje, arquivo_postados, agora=None, trocar=False):
     """Manda o pacote aprovado para a fila do robô e marca as receitas como postadas.
 
     Recusa perto do meio-dia (o robô pode estar gravando a fila) e, antes de gravar, lê a fila de
@@ -154,21 +162,29 @@ def enviar(pasta, wrangler, hoje, arquivo_postados, agora=None):
         if JANELA_DO_ROBO[0] <= hora <= JANELA_DO_ROBO[1]:
             raise SystemExit("O robô posta por volta do meio-dia: envie o pacote antes das 11:50 ou depois das 12:45.")
     atual = json.loads(wrangler.ler("fila") or "[]")
-    fila, enviados, pulados = montar_fila(pasta, atual, hoje)
+    fila, enviados, pulados = montar_fila(pasta, atual, hoje, trocar)
     linhas = [f"pulado: {p}" for p in pulados]
     if not enviados:
         return "\n".join(linhas + ["Nada enviado: nenhum dia novo neste pacote."])
     for post in enviados:
         for chave, arquivo in zip(post["imagens"], post["arquivos"]):
             wrangler.gravar(chave, arquivo=arquivo, expira_em=_validade(post["data"]))
-    fresca = json.loads(wrangler.ler("fila") or "[]")
-    datas = {p["data"] for p in fresca}
-    novos = [{k: v for k, v in p.items() if k != "arquivos"} for p in enviados if p["data"] not in datas]
-    fila = sorted(fresca + novos, key=lambda p: p["data"])
+    fresca = {p["data"]: p for p in json.loads(wrangler.ler("fila") or "[]")}
+    trocados = 0
+    for p in enviados:
+        antigo = fresca.get(p["data"])
+        if antigo is not None and not (trocar and antigo.get("estado") == "esperando"):
+            continue
+        trocados += antigo is not None
+        fresca[p["data"]] = {k: v for k, v in p.items() if k != "arquivos"}
+    fila = sorted(fresca.values(), key=lambda p: p["data"])
     wrangler.gravar("fila", texto=json.dumps(fila, ensure_ascii=False))
     _registrar_postados(arquivo_postados, enviados)
     primeiro, ultimo = enviados[0]["data"], enviados[-1]["data"]
-    linhas.append(f"Enviados {len(enviados)} posts para o robô ({_dm(primeiro)} a {_dm(ultimo)}).")
+    if trocados:
+        linhas.append(f"Trocados {trocados} posts na fila do robô ({_dm(primeiro)} a {_dm(ultimo)}).")
+    if len(enviados) > trocados:
+        linhas.append(f"Enviados {len(enviados) - trocados} posts novos para o robô ({_dm(primeiro)} a {_dm(ultimo)}).")
     return "\n".join(linhas)
 
 

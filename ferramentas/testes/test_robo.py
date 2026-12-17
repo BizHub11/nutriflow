@@ -142,6 +142,44 @@ class TestEnviarComRobo(unittest.TestCase):
             self.assertIn("fila", w.dados)
 
 
+class TestTrocar(unittest.TestCase):
+    def test_trocar_substitui_dias_na_fila_e_preserva_publicados(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pacote(d, ["2026-12-17", "2026-12-18"])
+            postados = Path(d) / "postados.json"
+            postados.write_text("[]", encoding="utf-8")
+            fila = [
+                {"data": "2026-12-17", "id": "receita-1", "titulo": "Velha 1", "legenda": "v",
+                 "imagens": ["img/2026-12-17-1.jpg"], "estado": "publicado", "tentativas": 0, "midia": "9"},
+                {"data": "2026-12-18", "id": "receita-2", "titulo": "Velha 2", "legenda": "v",
+                 "imagens": ["img/2026-12-18-1.jpg"], "estado": "esperando", "tentativas": 1},
+            ]
+            w = WranglerFalso({"fila": json.dumps(fila)})
+            resumo = robo.enviar(p, w, HOJE, postados, trocar=True)
+            nova = json.loads(w.dados["fila"])
+            self.assertEqual(nova[0], fila[0])
+            self.assertEqual(nova[1]["titulo"], "Receita 2")
+            self.assertEqual(nova[1]["legenda"], "Legenda 2\n\n#fitculinary")
+            self.assertEqual(nova[1]["estado"], "esperando")
+            self.assertEqual(nova[1]["tentativas"], 0)
+            self.assertNotIn("arquivos", nova[1])
+            self.assertEqual(w.dados["img/2026-12-18-2.jpg"], b"\xff\xd8\x02\x02")
+            self.assertNotIn("img/2026-12-17-2.jpg", w.dados)
+            self.assertIn("Trocados 1", resumo)
+            self.assertIn("já publicado", resumo)
+
+    def test_sem_trocar_continua_pulando_dias_na_fila(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = pacote(d, ["2026-12-18"])
+            postados = Path(d) / "postados.json"
+            postados.write_text("[]", encoding="utf-8")
+            fila = [{"data": "2026-12-18", "id": "receita-1", "titulo": "Velha", "legenda": "v",
+                     "imagens": [], "estado": "esperando", "tentativas": 0}]
+            w = WranglerFalso({"fila": json.dumps(fila)})
+            robo.enviar(p, w, HOJE, postados)
+            self.assertEqual(json.loads(w.dados["fila"]) if "fila" in w.dados else fila, fila)
+
+
 class TestSituacao(unittest.TestCase):
     def test_mostra_estados_e_pausa(self):
         fila = [
